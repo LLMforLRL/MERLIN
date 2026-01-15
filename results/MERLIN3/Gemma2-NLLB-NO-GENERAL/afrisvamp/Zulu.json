@@ -1,0 +1,30 @@
+[
+  {
+    "question": "esikoleni kunamantombazane angu-868 kanti amanye abafana. uma kunamantombazane angu-281 kunabafana bangaki abafundi abafunda kulesosikole?",
+    "answer": 1455.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n esikoleni kunamantombazane angu-868 kanti amanye abafana. uma kunamantombazane angu-281 kunabafana bangaki abafundi abafunda kulesosikole? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1455.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the number of girls:** There are 868 girls.\n* **Subtract the number of boys:** We know there are 281 more girls than boys, so subtract 281 from the number of girls to find the number of boys: 868 - 281 = 587.\n\n**Answer:** There are 587 boys in the school. \nThe total number of students is 868 + 587 = 1455. \n\n\nLet me know if you'd like to try another problem! \nThe answer is: 587\nThe total number of students is: 1455"
+  },
+  {
+    "question": "esikoleni kunamantombazane angu 902 nabafana abangu 811 . Amantombazane angu 44 angeziwe ajoyine isikole . Bangaki amantombazane asesesikoleni manje ?",
+    "answer": 946.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n esikoleni kunamantombazane angu 902 nabafana abangu 811 . Amantombazane angu 44 angeziwe ajoyine isikole . Bangaki amantombazane asesesikoleni manje ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "946.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of girls:** 902\n* **Add the new girls:** + 44\n* **Calculate the total number of girls:** 902 + 44 = 946\n\n\nThere are now **946** girls at the school. \nThe answer is: 946"
+  },
+  {
+    "question": "esikoleni kunamantombazane angu-308 nabafana abangu-318 . kukhona nothisha abangu-36 bangaki abafundi abafunda kulesosikole ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n esikoleni kunamantombazane angu-308 nabafana abangu-318 . kukhona nothisha abangu-36 bangaki abafundi abafunda kulesosikole ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "662.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Find the total number of girls and boys:** 308 girls + 318 boys = 626 students\n* **Add the number of teachers:** 626 students + 36 teachers = 662 students\n\n**Answer:** There are 662 students in the school. \nThe answer is: 662 \n"
+  },
+  {
+    "question": "esikoleni kunamantombazane angama-315 nabafana abangama-309 . kukhona nothisha abangama-772 bangaki abantu abalapho kulesosikole ?",
+    "answer": 1396.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n esikoleni kunamantombazane angama-315 nabafana abangama-309 . kukhona nothisha abangama-772 bangaki abantu abalapho kulesosikole ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1396.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Girls:** 315\n* **Boys:** 309\n* **Teachers:** 772\n\nTo find the total number of people, we add the number of girls, boys, and teachers:\n\n315 + 309 + 772 = 1396\n\n\nThere are a total of **1396** people at the school. \nThe answer is: 1396"
+  }
+]

@@ -1,0 +1,3602 @@
+[
+  {
+    "prompt": "Premise: እንግዲህ , እኔ ስለ እሱ እያሰብኩኝ አልነበረም , ነገር ግን እኔ በጣም ተስፋ ቆርጨ ነበር, እና, እኔ እንደገና ከእርሱ ጋር ማውራት ጀመርኩ።\nHypothesis: እኔ ከእርሱ ጋር ድጋሜ አልተነጋገርኩም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እንግዲህ , እኔ ስለ እሱ እያሰብኩኝ አልነበረም , ነገር ግን እኔ በጣም ተስፋ ቆርጨ ነበር, እና, እኔ እንደገና ከእርሱ ጋር ማውራት ጀመርኩ።\nHypothesis: እኔ በጣም ስለተበሳጨሁ እንደገና እሱን ማነጋገር ጀመርኩ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንግዲህ , እኔ ስለ እሱ እያሰብኩኝ አልነበረም , ነገር ግን እኔ በጣም ተስፋ ቆርጨ ነበር, እና, እኔ እንደገና ከእርሱ ጋር ማውራት ጀመርኩ።\nHypothesis: ጥሩ ንግግር አድርገናል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እነርሱ ነገሩኝ፣እም፣እኔ እንደምጠራ በአንድ ሰው በስተመጨረሻ እንዳገኘው ።\nHypothesis: ከማንም ጋር ስለመገናኘት የተነገረኝ ምንም ነገር የለም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነርሱ ነገሩኝ፣እም፣እኔ እንደምጠራ በአንድ ሰው በስተመጨረሻ እንዳገኘው ።\nHypothesis: የሆነ ሰው ሊያገኘኝ እንዲመጣ እንደሚጠራ ተነግሮኝ ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እነርሱ ነገሩኝ፣እም፣እኔ እንደምጠራ በአንድ ሰው በስተመጨረሻ እንዳገኘው ።\nHypothesis: ሰውየው ትንሽ ዘግይቷል ነው የመጣው ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ብዙ ማውራት የምትችልበት  ነገር አለ እርሱን በተመለከተ አልፈዋለሁ።\nHypothesis: የማውቀውን ሁሉ ስለዚያ ነገር ልነግርህ እፈልጋለሁ!\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ብዙ ማውራት የምትችልበት  ነገር አለ እርሱን በተመለከተ አልፈዋለሁ።\nHypothesis: ስለዚህ ጉዳይ አላወራም፣ ምንም እንኳን ብዙ የሚሸፈን ነገር ቢኖርም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ብዙ ማውራት የምትችልበት  ነገር አለ እርሱን በተመለከተ አልፈዋለሁ።\nHypothesis: ስለ ከተማዋ ታሪክ አልናገርም ምክንያቱም ብዙ የሚነገር ነገር ስላለ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ስለዚህ ለምን እንደሆነ እኔ እርግጠኛ አይደለሁም።\nHypothesis: እኔ ለምን እንደሆነ እርግጠኛ ነኝ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ስለዚህ ለምን እንደሆነ እኔ እርግጠኛ አይደለሁም።\nHypothesis: ትምህርት ቤቱን ለምን እንዳዘዋወረ አላውቅም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ስለዚህ ለምን እንደሆነ እኔ እርግጠኛ አይደለሁም።\nHypothesis: ይህ የሆነው ለምን እንደሆነ አላውቅም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እኔ ብቻ ነበርኩ አ፣በትንሽ ከፍታ ውስጥ ለ ለሙከራው መቆጣጠሪያዎቹን ያካሄድኩት ።\nHypothesis: ለፈታናዎቹ ተቆጣጣሪዎቹን የሚያካሂደው እኔ ብቻ መሆኔን አልወደድኩትም ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እኔ ብቻ ነበርኩ አ፣በትንሽ ከፍታ ውስጥ ለ ለሙከራው መቆጣጠሪያዎቹን ያካሄድኩት ።\nHypothesis: ሙከራዎች የሚኬሄዱት በትንሽ ከፍታ ክፍሎች ውስጥ ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እኔ ብቻ ነበርኩ አ፣በትንሽ ከፍታ ውስጥ ለ ለሙከራው መቆጣጠሪያዎቹን ያካሄድኩት ።\nHypothesis: ለሙከራው መቆጣጠሪያዎችን የሚያካሂዱ ጥቂቶች ነበርን።\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሪክ እንዳለው ፣እኔ አሀ፣ ጡረታ የወጣሁ የጦር መኰንን ነኝ።\nHypothesis: እስከ እዚህ ቀን ድረስ እየሰራሁ ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሪክ እንዳለው ፣እኔ አሀ፣ ጡረታ የወጣሁ የጦር መኰንን ነኝ።\nHypothesis: በ2002 ጡረታ ወጣሁ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ሪክ እንዳለው ፣እኔ አሀ፣ ጡረታ የወጣሁ የጦር መኰንን ነኝ።\nHypothesis: ሪክ ጡረታ እንደወጣሁ ነግሮሃል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በጠረጴዛዬ ላይ የተወሰኑ የገንዘብ ፍሰት ትንበያዎች አሉ እና, አም, አሀ, ለዚያ እና ለዚያ የካቲ ነው, የደንበኛው ስም ነው።\nHypothesis: ካቲ የተባለው ደንበኛ በወር 10,000 ዶላር ያገኛል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በጠረጴዛዬ ላይ የተወሰኑ የገንዘብ ፍሰት ትንበያዎች አሉ እና, አም, አሀ, ለዚያ እና ለዚያ የካቲ ነው, የደንበኛው ስም ነው።\nHypothesis: ካቲ የሚባል ደንበኛ አለ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በጠረጴዛዬ ላይ የተወሰኑ የገንዘብ ፍሰት ትንበያዎች አሉ እና, አም, አሀ, ለዚያ እና ለዚያ የካቲ ነው, የደንበኛው ስም ነው።\nHypothesis: ካቲ ተብሎ የሚጠራ ደንበኛ የለንም።\nLabel:",
+    "prediction": "እንደሚገለጽ ነው።",
+    "answer": "contradiction",
+    "raw_output": "እንደሚገለጽ ነው።"
+  },
+  {
+    "prompt": "Premise: ልትረዳኝ የምትችለው ልጅ ማዶ ከከተማው አቋራጭ ነች።\nHypothesis: ለእርዳታ ምፈልጋት ልጅ የምትኖረው ከሩቅ ሩቅ ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ልትረዳኝ የምትችለው ልጅ ማዶ ከከተማው አቋራጭ ነች።\nHypothesis: እኔ ምትረዳኝ ልጅ 5 ማይል ርቀት ላይ ነች።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ልትረዳኝ የምትችለው ልጅ ማዶ ከከተማው አቋራጭ ነች።\nHypothesis: ማንም ሊረዳኝ የሚችል የለም ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ነገር ግን እንደ የመስክ ሠራተኞች እና የቤት ልጆች ማን እንደሆኑ በሚለው ተከፋፍለው ነበር፣ እሱ እንደዚህ ዓይነት ነበር--\nHypothesis: ሁሉም መስክ ላይ ለመሥራት ተስማምተዋል።\nLabel:",
+    "prediction": "ነገር ግን እንደ የመስክ ሠራተኞች እና የቤት ልጆች ማን እንደሆኑ በሚለው ተከፋፍለው ነበር፣ እሱ እንደዚህ ዓይነት ነበር--",
+    "answer": "contradiction",
+    "raw_output": "ነገር ግን እንደ የመስክ ሠራተኞች እና የቤት ልጆች ማን እንደሆኑ በሚለው ተከፋፍለው ነበር፣ እሱ እንደዚህ ዓይነት ነበር--"
+  },
+  {
+    "prompt": "Premise: ነገር ግን እንደ የመስክ ሠራተኞች እና የቤት ልጆች ማን እንደሆኑ በሚለው ተከፋፍለው ነበር፣ እሱ እንደዚህ ዓይነት ነበር--\nHypothesis: የመስክ ሠራተኛ ማን እንደሆነና በቤት ውስጥ ማን መሆን እንዳለበት ሊስማሙ አልቻሉም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ነገር ግን እንደ የመስክ ሠራተኞች እና የቤት ልጆች ማን እንደሆኑ በሚለው ተከፋፍለው ነበር፣ እሱ እንደዚህ ዓይነት ነበር--\nHypothesis: በጥጥ መስክ ውስጥ ማን መሥራት እንዳለበት እና ማን ወለሉን ማጽዳት እንዳለበት መስማማት አልቻሉም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ማለቴ ፣እንደ፣ አምስት ልጆች ብቻ ነበሯቸው፣ አንደኛው ሞተ።\nHypothesis: ሁሉም ልጆቻቸው በሕይወት ተርፈዋል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ማለቴ ፣እንደ፣ አምስት ልጆች ብቻ ነበሯቸው፣ አንደኛው ሞተ።\nHypothesis: ከአምስቱ አንዱ ልጅ ሞተ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ማለቴ ፣እንደ፣ አምስት ልጆች ብቻ ነበሯቸው፣ አንደኛው ሞተ።\nHypothesis: የሞተው ሕፃን የተወለደው በሽተኛ ሆኖ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከዓይኖቿ እንባ እየወረደ ነው አለች፣ እና ከዚያም ጆ በረንዳው ላይ መጣ አለች።\nHypothesis: በረንዳው እንዲወጣ ስትነግረው ዓይኖቿ በእንባ ተሞሉ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ከዓይኖቿ እንባ እየወረደ ነው አለች፣ እና ከዚያም ጆ በረንዳው ላይ መጣ አለች።\nHypothesis: በፍጥነት እንባዋን አበሰች ጆ ከበረንዳው ላይ ከወረወረችው በኋላ ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከዓይኖቿ እንባ እየወረደ ነው አለች፣ እና ከዚያም ጆ በረንዳው ላይ መጣ አለች።\nHypothesis: በፍጥነት እንባዋን አበሰች ጆ ከበረንዳው ላይ ካታለለችው በኋላ ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አውሮፕላኑ በእሳት ቢያቃጥልም ፣ለምን እሱ፣ እሱ ይሆን አሀ፣ የሚቃጠለውና የሚቀልጠው በሊድ አካል አማካኝነት ሲሆን ይህም ጨረር እንዲወጣ ያደርጋል።\nHypothesis: እንዲሁም ጨረሩን በእሳት ጊዜም መቆጣጠር ይቻላል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አውሮፕላኑ በእሳት ቢያቃጥልም ፣ለምን እሱ፣ እሱ ይሆን አሀ፣ የሚቃጠለውና የሚቀልጠው በሊድ አካል አማካኝነት ሲሆን ይህም ጨረር እንዲወጣ ያደርጋል።\nHypothesis: አውሮፕላኑ ከቃጠለ በኋላ ጨረር ከሊድ አካል ይወጣል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አውሮፕላኑ በእሳት ቢያቃጥልም ፣ለምን እሱ፣ እሱ ይሆን አሀ፣ የሚቃጠለውና የሚቀልጠው በሊድ አካል አማካኝነት ሲሆን ይህም ጨረር እንዲወጣ ያደርጋል።\nHypothesis: ጨረሩ በእሳት ጊዜ አይወጣም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ይህ ከዩናይትድ ስቴትስ አየር ኃይል ጡረታ የወጣው ዋና የጦር መኰንን ክሌም ፍራንሲስ ነኝ።\nHypothesis: ዋና መኮንኑ ከአሜሪካ አየር ኃይል ጡረታ ወጥቷል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ ከዩናይትድ ስቴትስ አየር ኃይል ጡረታ የወጣው ዋና የጦር መኰንን ክሌም ፍራንሲስ ነኝ።\nHypothesis: ዋና መኮንኑ ከጥቂት ሳምንታት በፊት ጡረታ ወጥተዋል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ይህ ከዩናይትድ ስቴትስ አየር ኃይል ጡረታ የወጣው ዋና የጦር መኰንን ክሌም ፍራንሲስ ነኝ።\nHypothesis: የዩኤስ አየር ኃይል ዋና መኮንን ሥራቸውን የጀመሩት በዚህ ሳምንት ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ያው በሳምንት ውስጥ ሁለት ወይም ሦስት አውሮፕላኖች የሚደርሱበት ሁኔታ ነው ያለው እና  የት እንደሚበሩ አላውቅም።\nHypothesis: በየሳምንቱ ከአንድ በላይ አውሮፕላን ያርፋል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ያው በሳምንት ውስጥ ሁለት ወይም ሦስት አውሮፕላኖች የሚደርሱበት ሁኔታ ነው ያለው እና  የት እንደሚበሩ አላውቅም።\nHypothesis: የተጨመረው የአውሮፕላን ትራፊክ ችግር ይፈጥራል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ያው በሳምንት ውስጥ ሁለት ወይም ሦስት አውሮፕላኖች የሚደርሱበት ሁኔታ ነው ያለው እና  የት እንደሚበሩ አላውቅም።\nHypothesis: ምንም ዓይነት አውሮፕላን አይደርስም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነሱ ቀድሞውኑ የሙሉ ግፊት ልብስ ውስጥ ስልጠና  ወስደዋል እና እኔን የተወሰነ ጊዜ ወስዳብኛል ሙሉ ግፊት ልብስ ውስጥ በተመለከተ ከገባህ ።\nHypothesis: የሙሉ ግፊት ልብስ አጠቃቀም ስልጠና ለማጠናቀቅ እስከ ሦስት ወር ይወስዳል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እነሱ ቀድሞውኑ የሙሉ ግፊት ልብስ ውስጥ ስልጠና  ወስደዋል እና እኔን የተወሰነ ጊዜ ወስዳብኛል ሙሉ ግፊት ልብስ ውስጥ በተመለከተ ከገባህ ።\nHypothesis: ሙሉ ግፊት ያለው ልብስ ለመጠቀም ስልጠናው ሰፋ ያለ ጊዜ ይወስዳል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እነሱ ቀድሞውኑ የሙሉ ግፊት ልብስ ውስጥ ስልጠና  ወስደዋል እና እኔን የተወሰነ ጊዜ ወስዳብኛል ሙሉ ግፊት ልብስ ውስጥ በተመለከተ ከገባህ ።\nHypothesis: በዛሬው ዕለት መጨረሻ ላይ ሙሉ ግፊት ያለው ልብስ ስለመጠቀም ልናሠለጥንዎ እንችላለን።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ልናገር እፈልጋለሁ ቦምቡን ይዞ ውደ ውስጥ መግባት አደጋ እንደሌለው ምክንያቱም ምንም ያህል መሬት ጋር ቢጋጭ አይፈነዳም።\nHypothesis: ቦምቡ በአውሮፕላኑ አብራሪ አማካኝነት እንዳይሰራ ተደርጎል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ልናገር እፈልጋለሁ ቦምቡን ይዞ ውደ ውስጥ መግባት አደጋ እንደሌለው ምክንያቱም ምንም ያህል መሬት ጋር ቢጋጭ አይፈነዳም።\nHypothesis: ቦምቡ የሚፈነዳበት ምንም እድል አልነበረም።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ልናገር እፈልጋለሁ ቦምቡን ይዞ ውደ ውስጥ መግባት አደጋ እንደሌለው ምክንያቱም ምንም ያህል መሬት ጋር ቢጋጭ አይፈነዳም።\nHypothesis: ቦምቡ ሊፈነዳ የሚችልበት ከፍተኛ አደጋ ነበር።\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: እና እኔ ለማድረግ እየሞከርኩ ያለሁትን በትክክል ቢመስል።\nHypothesis: ይህ ለአንተ ምን እንደሚመስል እርግጠኛ አይደለሁም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እና እኔ ለማድረግ እየሞከርኩ ያለሁትን በትክክል ቢመስል።\nHypothesis: ግልጽ ነው፣ ይህን ለማድረግ  እየሞከርኩ እንደሆነ ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እና እኔ ለማድረግ እየሞከርኩ ያለሁትን በትክክል ቢመስል።\nHypothesis: በሚቀጥለው ሳምንት ፕሮጀክቴን ለማጠናቀቅ እየሞከርኩ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ግን ይሁን እንጂ፣ እንስሳቱ ይፈታሉ በየጊዜው፣በተለይም ፍየሎቹ ።\nHypothesis: ፍየሎቹ በየቀኑ ከግርግሙ ያመልጡ ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ግን ይሁን እንጂ፣ እንስሳቱ ይፈታሉ በየጊዜው፣በተለይም ፍየሎቹ ።\nHypothesis: ፍየሎቹ ብዙ ጊዜ ያመልጡ ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ግን ይሁን እንጂ፣ እንስሳቱ ይፈታሉ በየጊዜው፣በተለይም ፍየሎቹ ።\nHypothesis: ፍየሎቹ ደህንነታቸው በተጠበቀ ሁኔታ ተይዘዋል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ወደ ውስጥ ስንገባ በሮቹ ተቆልፈው ነበር።\nHypothesis: ሁሉም በሮች ተከፍተው ነበሩ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ወደ ውስጥ ስንገባ በሮቹ ተቆልፈው ነበር።\nHypothesis: ቁልፎቹን ይዘናቸው ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ወደ ውስጥ ስንገባ በሮቹ ተቆልፈው ነበር።\nHypothesis: በሮቹ የተቆለፉ ቢሆኑም ወደ ውስጥ ገባን።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ስለዚህ እኔ ብቻ ጠቅላላ መውሰድ ነበረብኝ እና መሞከር እና  ለመገመት መሞከር እንዳዚያው።\nHypothesis: ይህን ጉዳይ ለመፍታት የሚያስፈልጉኝ አጠቃላይ ቁጥሮች ብቻ እንደሆኑ እርግጠኛ ነኝ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ስለዚህ እኔ ብቻ ጠቅላላ መውሰድ ነበረብኝ እና መሞከር እና  ለመገመት መሞከር እንዳዚያው።\nHypothesis: ሀሳቡ የለኝም በጠቅላላው ያለውን ብቻ ተሰጥቶኝ እባክህን ይህንን ችግር ለመፍታት ተጨማሪ ዝርዝሮችን ስጠኝ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ስለዚህ እኔ ብቻ ጠቅላላ መውሰድ ነበረብኝ እና መሞከር እና  ለመገመት መሞከር እንዳዚያው።\nHypothesis: በጠቅላላው ላይ በመመርኮዝ አሰላለሁ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ ደግሞ በአብዛኛው ነው እሱም ምክንያቱም የሚከሰተው እናቶቹ አደንዛዥ ዕፅ  ውስጥ ስለሆኑ ነው\nHypothesis: እናቶቹ የአደንዛዥ ዕፅ ሱሰኞች ናቸው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ ደግሞ በአብዛኛው ነው እሱም ምክንያቱም የሚከሰተው እናቶቹ አደንዛዥ ዕፅ  ውስጥ ስለሆኑ ነው\nHypothesis: እናቶቹ ምንም ዓይነት መድኃኒት አልታዘዘላቸውም ወይም መድኃኒት አይወስዱም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ይህ ደግሞ በአብዛኛው ነው እሱም ምክንያቱም የሚከሰተው እናቶቹ አደንዛዥ ዕፅ  ውስጥ ስለሆኑ ነው\nHypothesis: እናቶች አደንዛዥ ዕፅ ይወስዳሉ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዎ በጣም ደስ ይላል ዝናብ ዘንቦ ሲሆን\nHypothesis: ዝናቡ አይደብረኝም።\nLabel:",
+    "prediction": "እንደዚህ ነው ነው።",
+    "answer": "neutral",
+    "raw_output": "እንደዚህ ነው ነው።"
+  },
+  {
+    "prompt": "Premise: አዎ በጣም ደስ ይላል ዝናብ ዘንቦ ሲሆን\nHypothesis: ጥሩ እና ዝናባማ ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዎ በጣም ደስ ይላል ዝናብ ዘንቦ ሲሆን\nHypothesis: ማለቂያ የሌለው የፀሐይ ብርሃን ጋር በጣም መጥፎ ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኦው የሰው ሕይወት ዋጋው ምን ያህል ነው እና ይቻል ይሆን ወይስ አይቻልም የሆነን ሰው መልሶ እንዲያገግም ማድረግ\nHypothesis: ሁሉም ሕይወት የመልሶ ለማገገም እና ለሁለተኛ እድል ለማግኘት ዋጋ አላቸው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኦው የሰው ሕይወት ዋጋው ምን ያህል ነው እና ይቻል ይሆን ወይስ አይቻልም የሆነን ሰው መልሶ እንዲያገግም ማድረግ\nHypothesis: ማንም ሰው መልሶ ለማገገም አይገባውም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኦው የሰው ሕይወት ዋጋው ምን ያህል ነው እና ይቻል ይሆን ወይስ አይቻልም የሆነን ሰው መልሶ እንዲያገግም ማድረግ\nHypothesis: ማገገም ትተን የቱ ሕይወት ዋጋ ሊሰጠው ይገባዋል። .\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኦው ወንድም እዚያ ላይ እንግዳ የሆነ የሽቦ ችግር አለብህ\nHypothesis: ከዚህ በፊት እንዲህ ዓይነት የሽቦ ችግር አይቼ አላውቅም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኦው ወንድም እዚያ ላይ እንግዳ የሆነ የሽቦ ችግር አለብህ\nHypothesis: ችግሩ ሽቦው አይደለም።\nLabel:",
+    "prediction": "ለመረዳት አይደለም",
+    "answer": "contradiction",
+    "raw_output": "ለመረዳት አይደለም"
+  },
+  {
+    "prompt": "Premise: ኦው ወንድም እዚያ ላይ እንግዳ የሆነ የሽቦ ችግር አለብህ\nHypothesis: በዚህ ያልተለመደ ሽቦ ምክንያት ችግር አለ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ብዙ አዝናኝ ይመስላል ያአ  ይህ ለእኔ አስገራሚ ነው ምን ያህል ብዙ ነገሮችን ይፈቅዳሉ\nHypothesis: ምንም አልተደነቅኩም እነሱ የዋህ በመሆናቸው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ብዙ አዝናኝ ይመስላል ያአ  ይህ ለእኔ አስገራሚ ነው ምን ያህል ብዙ ነገሮችን ይፈቅዳሉ\nHypothesis: እዚያ ምግብና መጠጥ ይዘህ እንድትሄድ መፍቀዳቸው አስገርሞኛል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ብዙ አዝናኝ ይመስላል ያአ  ይህ ለእኔ አስገራሚ ነው ምን ያህል ብዙ ነገሮችን ይፈቅዳሉ\nHypothesis: እኔ የሚገርመኝ ምን ሊያመልጣቸው እንደሚችል ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኦህ ግን ለማንኛውም ለማንኛውም አም ልጆቼ አሁን ሃያ አንድ እና ሃያ አራት ናቸው ስለዚህ አያስፈልገኝም\nHypothesis: እኔ አልፈልግም ምክንያቱም ልጆቼ ከሃያ ዓመት በላይ ናቸው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኦህ ግን ለማንኛውም ለማንኛውም አም ልጆቼ አሁን ሃያ አንድ እና ሃያ አራት ናቸው ስለዚህ አያስፈልገኝም\nHypothesis: በእድሜ ቅርብ ስለሆኑ ማድረግ ሊኖርብኝ ይችላል፡፡\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ኦህ ግን ለማንኛውም ለማንኛውም አም ልጆቼ አሁን ሃያ አንድ እና ሃያ አራት ናቸው ስለዚህ አያስፈልገኝም\nHypothesis: ሁለቱም የአሥር እና የአሥራ አንድ ዓመት ልጆች ስለሆኑ ይህን ማድረግ አለብኝ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አዎ በማንኛውም ጊዜ በሥራ ላይ ሊሆኑ የሚችሉ ሰዎች ወይም ውሳኔ ማድረግ ካለባቸው ውሳኔያቸው ሊደበዝዝ የሚችሉ ሰዎች\nHypothesis: አዎ፣ ምርጡን የፍርድ ጥሪ ሰዎች ማድረግ ላይችሉ ይችላሉ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አዎ በማንኛውም ጊዜ በሥራ ላይ ሊሆኑ የሚችሉ ሰዎች ወይም ውሳኔ ማድረግ ካለባቸው ውሳኔያቸው ሊደበዝዝ የሚችሉ ሰዎች\nHypothesis: አዎ፣ ረሃብ የማይሰማቸው ሰዎች\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዎ በማንኛውም ጊዜ በሥራ ላይ ሊሆኑ የሚችሉ ሰዎች ወይም ውሳኔ ማድረግ ካለባቸው ውሳኔያቸው ሊደበዝዝ የሚችሉ ሰዎች\nHypothesis: አዎን፣ ውሳኔ የማድረግ ችሎታቸው በፍፁም ያልተዳከመ ሰዎች፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አይ እነሱ አሁንም እነሱ አሁንም በጉብኝት ላይ ናቸው እነሱ ከ 60 ዎቹ መገባደጃ ጀምሮ በጉብኝት ላይ ናቸው\nHypothesis: ከ1970 በፊት ጀምሮ እየጎበኙ ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አይ እነሱ አሁንም እነሱ አሁንም በጉብኝት ላይ ናቸው እነሱ ከ 60 ዎቹ መገባደጃ ጀምሮ በጉብኝት ላይ ናቸው\nHypothesis: መጎብኘት ይወዳሉ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አይ እነሱ አሁንም እነሱ አሁንም በጉብኝት ላይ ናቸው እነሱ ከ 60 ዎቹ መገባደጃ ጀምሮ በጉብኝት ላይ ናቸው\nHypothesis: በቅርቡ ጉብኝታቸውን አጠናቀዋል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኤሮቢክ መስራት የምትችለው እንዴት ነው?\nHypothesis: ኤሮቢክስን እንዴት እንደምትሰራ ልታብራራ ትችላለህ?\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኤሮቢክ መስራት የምትችለው እንዴት ነው?\nHypothesis: በኤሮቢክ ላይ ፍላጐት አለኝ ምክንያቱም የተወሰነ የልብና-የደም ቧንቧ እንቅስቃሴ ያስፈልገኛል፡፡\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ኤሮቢክ መስራት የምትችለው እንዴት ነው?\nHypothesis: እባካችሁ ስለ ኤሮቢክ ማውራት አቁሙ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ደኅና ይህ ጥሩዉ ነው ስለዚህ ጒዳይ አላሰብኩም ነበር አዎ\nHypothesis: ባለፈው ሳምንት የጣልኩት ደደብ ሃሳብ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ደኅና ይህ ጥሩዉ ነው ስለዚህ ጒዳይ አላሰብኩም ነበር አዎ\nHypothesis: እሱ ጥሩ ነጥብ ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ደኅና ይህ ጥሩዉ ነው ስለዚህ ጒዳይ አላሰብኩም ነበር አዎ\nHypothesis: የጠቀስከው አያዎ ጥሩ ነጥብ ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በሳምንት ሁለት ቀን የቀን እንክብካቤ የሚሰጠው ለአረጋውያን ዜጐች የቀን እንክብካቤ ተብሎ በመጠራት ነው ነገር ግን ወደ አረጋውያን ዜጐች ማዕከል ትሄዳለች።\nHypothesis: የቀን እንክብካቤው ለአምስት ዓመት ዕድሜ ላላቸው ልጆች ብቻ በየቀኑ ክፍት ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በሳምንት ሁለት ቀን የቀን እንክብካቤ የሚሰጠው ለአረጋውያን ዜጐች የቀን እንክብካቤ ተብሎ በመጠራት ነው ነገር ግን ወደ አረጋውያን ዜጐች ማዕከል ትሄዳለች።\nHypothesis: በሳምንት ከሁለት ጊዜ በላይ እንዲሄዱ ይፈቅዳሉ አረጋዊያ ዜጐች ይህንን ማድረግ የሚችሉ ከሆነ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በሳምንት ሁለት ቀን የቀን እንክብካቤ የሚሰጠው ለአረጋውያን ዜጐች የቀን እንክብካቤ ተብሎ በመጠራት ነው ነገር ግን ወደ አረጋውያን ዜጐች ማዕከል ትሄዳለች።\nHypothesis: አዛውንት ቀን እንክብካቤ ተብሎ ይመላከታል ነገር ግን አዛውንት ማዕከል ተብሎ ይጠራል ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኦው ግባቸው ይህ ነበር\nHypothesis: ይህ ነው እርሱ እነሱ ይተጉ የነበሩለት ነገር ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኦው ግባቸው ይህ ነበር\nHypothesis: እነሱ የፈለጉት ይህ በፍፁም አልነበረም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኦው ግባቸው ይህ ነበር\nHypothesis: ግባቸውን አሳኩ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የጦር መሣሪያ ቁጥጥር ማለት ሁለት እጆች መጠቀም ማለት ነው\nHypothesis: ግማሾቹ የጦር መሣሪያ በሰህተት መተኮስ የሚከሰተው በአንድ እጅ በመጠቀም ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የጦር መሣሪያ ቁጥጥር ማለት ሁለት እጆች መጠቀም ማለት ነው\nHypothesis: የጦር መሣሪያ ቁጥጥርን ለማስቀጠል ከሁሉ የተሻለው መንገድ ሁለቱንም እግር መጠቀም ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የጦር መሣሪያ ቁጥጥር ማለት ሁለት እጆች መጠቀም ማለት ነው\nHypothesis: የጦር መሣሪያ ቁጥጥርን ለመለማመድ ከፈለግህ ሁለቱንም እጆችህን ተጠቀም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እና አሀ ነገር ግን በድንገት መጣ ከሆነ ቦታ ከየት እንደመጣ አላውቅም ነገር ግን\nHypothesis: ከየት እንደመጣ አላውቅም ነገር ግን ፈጣን ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እና አሀ ነገር ግን በድንገት መጣ ከሆነ ቦታ ከየት እንደመጣ አላውቅም ነገር ግን\nHypothesis: በፍጥነት ይመጣል ነገር ግን እኔ ከየት ሊሆን እንደሚችል የሚመጣው አውቃለሁ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እና አሀ ነገር ግን በድንገት መጣ ከሆነ ቦታ ከየት እንደመጣ አላውቅም ነገር ግን\nHypothesis: እንደ ሞላሰስ ይመጣል እና መቼ እንደሚመጣ በትክክል አውቃለሁ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አይደለም እንዲያውም እኔ እንኳን በደንብ አላውቀውም አይመስለኝም\nHypothesis: ስለ እሱ ብዙም አላውቅም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አይደለም እንዲያውም እኔ እንኳን በደንብ አላውቀውም አይመስለኝም\nHypothesis: እኔ በፍቅር ጉዳይ ላይ አላዋቂ ነኝ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አይደለም እንዲያውም እኔ እንኳን በደንብ አላውቀውም አይመስለኝም\nHypothesis: እኔ  ለዓመታት ሳጠናው ቆይቻለሁ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አዎ እሷ ታላቅ ነበረች ታውቃለህ እሷ\nHypothesis: እሷ ግሩም  እንደሆነበረች ታውቃለች ብየ አስባለሁ ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዎ እሷ ታላቅ ነበረች ታውቃለህ እሷ\nHypothesis: አይደለም እሷ መጥፎ ነበረች።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አዎ እሷ ታላቅ ነበረች ታውቃለህ እሷ\nHypothesis: አዎ እሷ በጣም ጥሩ ነበረች።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዎን እሱ አሀ እም ኤ አሀ እም ኤ ማጠቢያ እንደ ምትጠቀመው ማግኘትን ብሎ ሀሳብ አቀረበ\nHypothesis: የቫኩዩም የመግዛትን ሃሳብ አቀረበ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አዎን እሱ አሀ እም ኤ አሀ እም ኤ ማጠቢያ እንደ ምትጠቀመው ማግኘትን ብሎ ሀሳብ አቀረበ\nHypothesis: ማጠቢያ ለማግኘት ሃሳብ አቀረበ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዎን እሱ አሀ እም ኤ አሀ እም ኤ ማጠቢያ እንደ ምትጠቀመው ማግኘትን ብሎ ሀሳብ አቀረበ\nHypothesis: ደሙን በመወልወያ ማጽዳት ፈልጐ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በጣም መጥፎ ነው እዚያ ከቤታችን ሦስት ብሎክ ርቆ በሚገኝ አውራ ጐዳና ላይ ተኩስ ነበረ።\nHypothesis: ተኩሱ የተከሰተው እኔ ከምኖርበት በጥቂቱ 100 ማይል ርቀት ላይ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በጣም መጥፎ ነው እዚያ ከቤታችን ሦስት ብሎክ ርቆ በሚገኝ አውራ ጐዳና ላይ ተኩስ ነበረ።\nHypothesis: ተኩሱ የተካሄደው ቤቴ አቅራቢያ በመሆኑ ወደ ውጭ መውጣት ያስፈራኛል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በጣም መጥፎ ነው እዚያ ከቤታችን ሦስት ብሎክ ርቆ በሚገኝ አውራ ጐዳና ላይ ተኩስ ነበረ።\nHypothesis: በቤቴ አቅራቢያ የተኩስ ልውውጥ ተደርጓል፣ በእውነቱ እዚህ አካባቢ ጥሩ አይደለም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አሀ-ሀአሀ እሱ እውነት ነው እሱ ነው እሱ አይደለም በእርግጥ አሀ ወጥ\nHypothesis: ከአንተ ጋር አልስማማም፣ እሱ በጣም ወጥነት ያለው ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አሀ-ሀአሀ እሱ እውነት ነው እሱ ነው እሱ አይደለም በእርግጥ አሀ ወጥ\nHypothesis: ስለ ወጥነቱ  ትክክል ሳትሆን አትቀርም ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አሀ-ሀአሀ እሱ እውነት ነው እሱ ነው እሱ አይደለም በእርግጥ አሀ ወጥ\nHypothesis: በዚህ ረገድ ትክክል ነህ እሱ ወጥ ስላለመሆኑ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እዚያ ለመቆየት እየሞከርኩ ነው።\nHypothesis: እየመከርኩ ነው ለመቆየት።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እዚያ ለመቆየት እየሞከርኩ ነው።\nHypothesis: የቻልኩትን ሁሉ እያደረግሁ ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እዚያ ለመቆየት እየሞከርኩ ነው።\nHypothesis: እኔ እተወዋለሁ እና ተመልሸ አልመለከትም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የምንገባበት በር ወደ መጪው የቴክኖሎጂ ዘመን ።\nHypothesis: ለወደፊቱ ቴክኖሎጂ ዘመን የሚያስፈልጉትን ቅድመ-ሁኔታዎች እየገነባን ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የምንገባበት በር ወደ መጪው የቴክኖሎጂ ዘመን ።\nHypothesis: ትራንዚስተሮችን እንገነባለን፣ ስለዚህ የወደፊት ሕይወታችን በሰው ሰራሽ ልህቀት(ኤአይ) እንዲመራ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የምንገባበት በር ወደ መጪው የቴክኖሎጂ ዘመን ።\nHypothesis: ቴክኖሎጂው እንዳይሳካለት መከላከል እንፈልጋለን።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ በከፍተኛ ደረጃ ሁሉም ዘረ መል ወደ  ሐምራዊ ይቀየራሉ።\nHypothesis: ቢበዛ ግማሽ የሚሆኑት ዘረ መል ብቻ ወደ ሐምራዊ ሊቀየሩ ይችላሉ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ በከፍተኛ ደረጃ ሁሉም ዘረ መል ወደ  ሐምራዊ ይቀየራሉ።\nHypothesis: ዘረ መሎቹ ቀልም ሊቀይሩ ይቸላሉ።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ በከፍተኛ ደረጃ ሁሉም ዘረ መል ወደ  ሐምራዊ ይቀየራሉ።\nHypothesis: አንዳንድ ጊዜ ዘረ መሎቹ ወደ ሰማያዊ ሊቀየሩ ይችላሉ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ዳንኤል ያሚንስ ጐበዝ ወጣት የሂሳብ ሊቅ ነው።\nHypothesis: አቶ ያሚንስ ሂሳብ ላይ በጣም ጥሩ ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ዳንኤል ያሚንስ ጐበዝ ወጣት የሂሳብ ሊቅ ነው።\nHypothesis: የአቶ ያሚንስ ትኩረት በአልጀብራ ጂዖሜትሪ ላይ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ዳንኤል ያሚንስ ጐበዝ ወጣት የሂሳብ ሊቅ ነው።\nHypothesis: አቶ ያሚንስ ታላቅ አርቲስት ፣ ነገር ግን መጥፎ የሂሳብ ሊቅ ነው።\nLabel:",
+    "prediction": "እንደ አንድ ነገር አይደለም።",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር አይደለም።"
+  },
+  {
+    "prompt": "Premise: እና ከሆነስ ብዙውን ጊዜ በዚያ ድንበር አቅራቢያ ናቸው?\nHypothesis: በድንበር አቅራቢያ በፍፁም እንደማይጓዙ አውቃለሁ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እና ከሆነስ ብዙውን ጊዜ በዚያ ድንበር አቅራቢያ ናቸው?\nHypothesis: ማወቅ እፈልጋለሁ ፣እንግሊዝ ውስጥ ብዙ ጊዜ አሉ?\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እና ከሆነስ ብዙውን ጊዜ በዚያ ድንበር አቅራቢያ ናቸው?\nHypothesis: ተናጋሪው በድንበሩ አቅራቢያ ምን ያህል ጊዜ እንደሄዱ ማብራሪያ እንዲሰጣቸው ፈልገዋል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እና አለ፣እንደማስበው፣ሞለኪውላዊ ፍንጭ እሱም ባዮስፌሩ እራሱን በቋሚነትእየገነባ ነው የዘር ሐረጎችን ለማስፋፋት በሚችለው አገዛዝ ውስጥ።\nHypothesis: ባዮስፌሩ ብዙ ይቀየራል።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: እና አለ፣እንደማስበው፣ሞለኪውላዊ ፍንጭ እሱም ባዮስፌሩ እራሱን በቋሚነትእየገነባ ነው የዘር ሐረጎችን ለማስፋፋት በሚችለው አገዛዝ ውስጥ።\nHypothesis: ባዮስፌሩ እንደ የሙቀቱ ይቀያየራል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እና አለ፣እንደማስበው፣ሞለኪውላዊ ፍንጭ እሱም ባዮስፌሩ እራሱን በቋሚነትእየገነባ ነው የዘር ሐረጎችን ለማስፋፋት በሚችለው አገዛዝ ውስጥ።\nHypothesis: ባዮስፌሩ በፍፁም አይለወጥም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አለፍ ስንል ፣በዚህ መጠን አንድ ተራ ክሪስታል ብዙ መረጃዎችን ማስቀመጥ አይችልም።\nHypothesis: መደበኛ ክሪስታሎች በጣም ከፍተኛ ጥግግት ያላቸው የመረጃ ማከማቻ መካከለኛ ናቸው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አለፍ ስንል ፣በዚህ መጠን አንድ ተራ ክሪስታል ብዙ መረጃዎችን ማስቀመጥ አይችልም።\nHypothesis: መደበኛ ክሪስታሎች ለመረጃ ኢንኮዲንግ በጣም ጠቃሚ አይደሉም።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አለፍ ስንል ፣በዚህ መጠን አንድ ተራ ክሪስታል ብዙ መረጃዎችን ማስቀመጥ አይችልም።\nHypothesis: የሌዘር ጨረር በመጠቀም የጂኦግራፊያዊ መረጃን ለመቅዳት በጣም ጠቃሚ የሆኑ ሌሎች ዓይነት ክሪስታሎች አሉ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በተያያዘ፣አዋቂዎች የቅድመ ትምህርት ቤት ልጆች እንቆቅልሾችን ወይም ሌሎች ተመሳሳይ ስራዎችን እንዲያስተዳድሩ ለመርዳት አንዳንድ ጊዜ እንደሚያደርጉት በማስመሰል ማስተማር አያስፈልጋቸውም።\nHypothesis: የቅድመ ትምህርት ቤት ልጆች በተፈጥሯቸው ከማስመሰል ጨዋታ ይልቅ እንቆቅልሾችን በመፍታት የተሻሉ ናቸው።\nLabel:",
+    "prediction": "C",
+    "answer": "contradiction",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: በተያያዘ፣አዋቂዎች የቅድመ ትምህርት ቤት ልጆች እንቆቅልሾችን ወይም ሌሎች ተመሳሳይ ስራዎችን እንዲያስተዳድሩ ለመርዳት አንዳንድ ጊዜ እንደሚያደርጉት በማስመሰል ማስተማር አያስፈልጋቸውም።\nHypothesis: የቅድመ ትምህርት ቤት ልጆች እንዴት ማስመሰል እንደሚችሉ ለመማር ብዙ እገዛ አያስፈልጋቸውም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በተያያዘ፣አዋቂዎች የቅድመ ትምህርት ቤት ልጆች እንቆቅልሾችን ወይም ሌሎች ተመሳሳይ ስራዎችን እንዲያስተዳድሩ ለመርዳት አንዳንድ ጊዜ እንደሚያደርጉት በማስመሰል ማስተማር አያስፈልጋቸውም።\nHypothesis: የቅድመ ትምህርት ቤት ልጆች በራሳቸው እንቆቅልሾችን ለማወቅ አስፈላጊ የቦታ ሞዴሊንግ ክህሎቶች የላቸውም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: [ይህች ሀገር] የተፅነሰችው ነጻነትና ሰዎች ሁሉ እኩል ተፈጥረዋል በሚል ሃሳብ ነው።\nHypothesis: በማስታዎሻ ስለዚህ  ሃሳብ በበርካታ  ተጨማሪ ሰነዶች ውስጥ ተመዝግቧል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: [ይህች ሀገር] የተፅነሰችው ነጻነትና ሰዎች ሁሉ እኩል ተፈጥረዋል በሚል ሃሳብ ነው።\nHypothesis: አንዳንድ ሰዎች ሁሉም ሰው እኩል ነው ብለው ያምናሉ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: [ይህች ሀገር] የተፅነሰችው ነጻነትና ሰዎች ሁሉ እኩል ተፈጥረዋል በሚል ሃሳብ ነው።\nHypothesis: ይህች ሀገር የተመሰረተው አንዳንድ ሰዎች በተፈጥሮ ከሌሎች የተሻሉ ናቸው በሚል እምነት ላይ ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እሱን ይበልጥ ማመስገን ይኖርብኝ ይሆን?\nHypothesis: ስለ ውድቀቶቹ ልመታው እንደሚያስፈልገኝ እርግጠኛ ነኝ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እሱን ይበልጥ ማመስገን ይኖርብኝ ይሆን?\nHypothesis: እየገመትኩ ነው ከእኔ የበለጠ አድናቆት ያስፈልገው  ይሆን ብዬ እያሰብኩ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እሱን ይበልጥ ማመስገን ይኖርብኝ ይሆን?\nHypothesis: ይበልጥ ላመሰግነው ይገባ ይሆን ስለ ፒያኖ ጨዋታ ትዕይንቱ ?\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የሽክርክሪት አውታረ መረብ ንድፈ ሃሳቦች በተለያዩ ልኬቶች ሊገነቡ ይችላሉ።\nHypothesis: ሌሎች ልኬቶች የሽክርክሪት አውታረ መረብ ንድፈ ሃሳቦችን ለመገንባት ሊያገለግሉ ይችላሉ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የሽክርክሪት አውታረ መረብ ንድፈ ሃሳቦች በተለያዩ ልኬቶች ሊገነቡ ይችላሉ።\nHypothesis: የሽክርክሪት አውታረ መረብ ለመረጃ ማከማቻ ቴክኖሎጂዎች በጣም ጠቃሚ ናቸው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የሽክርክሪት አውታረ መረብ ንድፈ ሃሳቦች በተለያዩ ልኬቶች ሊገነቡ ይችላሉ።\nHypothesis: የሽክርክሪት አውታረ መረብ በተለያዩ ልኬቶች ሊታሰቡ አይችሉም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: (በጭንቀት) አይደለም፣ አይደለም፣ እንድትሞት አልፈልግም!\nHypothesis: እንድትሞት አልፈልግም!\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: (በጭንቀት) አይደለም፣ አይደለም፣ እንድትሞት አልፈልግም!\nHypothesis: ብትሞትም ግድ የለኝም!\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: (በጭንቀት) አይደለም፣ አይደለም፣ እንድትሞት አልፈልግም!\nHypothesis: አንተ ብትሞት በጣም እበሳጫለሁ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: መጋቢት 19 ቀን 1875 በካሊፎርኒያ ሳን ጆሴ ውስጥ በአደባባይ ተሰቅሏል።\nHypothesis: ካሊፎርኒያ እስከ 1875 መጨረሻዎቹ ድረስ በአደባባይ የሞት ቅጣት ይፈጸም ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: መጋቢት 19 ቀን 1875 በካሊፎርኒያ ሳን ጆሴ ውስጥ በአደባባይ ተሰቅሏል።\nHypothesis: ከተደረጉ ጥፋቶች ሁሉ ነጻ ወጥቶ ወደ መንገዱ ተልኳል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: መጋቢት 19 ቀን 1875 በካሊፎርኒያ ሳን ጆሴ ውስጥ በአደባባይ ተሰቅሏል።\nHypothesis: በአመፅና በፈረስ ስርቆት ተይዞ በእንጨት ላይ ተሰቅሏል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በሁከት አገዛዝ ውስጥ የሚያብረቀርቅ አረንጓዴ ባሕር ይፈስሳል።\nHypothesis: ባሕሩ ጥልቅ ሰማያዊ እና እንደ መስታወት ለስላሳ ነበር።\nLabel:",
+    "prediction": "አንድ ነገር አይደለም",
+    "answer": "contradiction",
+    "raw_output": "አንድ ነገር አይደለም"
+  },
+  {
+    "prompt": "Premise: በሁከት አገዛዝ ውስጥ የሚያብረቀርቅ አረንጓዴ ባሕር ይፈስሳል።\nHypothesis: ባሕሩ በጀልባዋ ላይ በሚረጩ ትናንሽ ዓሦች ተሞልቶ ነበር።\nLabel:",
+    "prediction": "እንደ አንድ ነው።",
+    "answer": "neutral",
+    "raw_output": "እንደ አንድ ነው።"
+  },
+  {
+    "prompt": "Premise: በሁከት አገዛዝ ውስጥ የሚያብረቀርቅ አረንጓዴ ባሕር ይፈስሳል።\nHypothesis: ባሕሩ አረንጓዴ ነበር እና አረፋ ይመስል ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሙሉ በሙሉ አዲስ የሆነ የሕግ ሥርዓት ከ1860ዎቹ ሁከት ለመላቀቅ በጉጉት እየተጠባበቀ ነበር።\nHypothesis: በ1870ዎቹ ሁሉም የሕግ ሥርዓት ወድቆ አገሪቱ ሙሉ በሙሉ በስርአት አልበኝነት ውስጥ ነበረች።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሙሉ በሙሉ አዲስ የሆነ የሕግ ሥርዓት ከ1860ዎቹ ሁከት ለመላቀቅ በጉጉት እየተጠባበቀ ነበር።\nHypothesis: የ1860ዎቹ ዓመታት ግርግር ያለው ጊዜያት ነበሩ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሙሉ በሙሉ አዲስ የሆነ የሕግ ሥርዓት ከ1860ዎቹ ሁከት ለመላቀቅ በጉጉት እየተጠባበቀ ነበር።\nHypothesis: አዲሱ የሕግ ሥርዓት የሠራተኛ መብቶችን ለማስፋት ይፈልጋል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ማንኛውም የላቀ የአስተሳሰብ ዓይነት እሱ እንደጠቆመው፣ አርኤስቲ በመጀመሪያ የሚገለጠው በማህበራዊ መገናኛ ነው፣ በሕፃኑ እና በባህሉ በእሱ ወይም በእሱዋ ተወካዮች መካከል በጋራ እንቅስቃሴ ውስጥ በሚሳተፉበት ጊዜ።\nHypothesis: ልጆች ከፍ ያሉ የአስተሳሰብ ዓይነቶችን የማካፈል አቅም የላቸውም።\nLabel:",
+    "prediction": "C",
+    "answer": "contradiction",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: ማንኛውም የላቀ የአስተሳሰብ ዓይነት እሱ እንደጠቆመው፣ አርኤስቲ በመጀመሪያ የሚገለጠው በማህበራዊ መገናኛ ነው፣ በሕፃኑ እና በባህሉ በእሱ ወይም በእሱዋ ተወካዮች መካከል በጋራ እንቅስቃሴ ውስጥ በሚሳተፉበት ጊዜ።\nHypothesis: ዓሣ ማጥመድ በበርካታ ባህሎች ዘንድ ተወዳጅ የሆነ እንቅስቃሴ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ማንኛውም የላቀ የአስተሳሰብ ዓይነት እሱ እንደጠቆመው፣ አርኤስቲ በመጀመሪያ የሚገለጠው በማህበራዊ መገናኛ ነው፣ በሕፃኑ እና በባህሉ በእሱ ወይም በእሱዋ ተወካዮች መካከል በጋራ እንቅስቃሴ ውስጥ በሚሳተፉበት ጊዜ።\nHypothesis: የጋራ እንቅስቃሴዎችን ማካፈል አንዳንድ ጊዜ ከፍ ያለ የአስተሳሰብ ዓይነቶችን ለማካፈል ጠቃሚ ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በአንዳንድ ሰፈሮች ሬዛዶርስ ወይም ሬዛዶራስ፣ የተባሉ መንፈሳዊ መሪዎች ይኖሩ ነበር፤ እነዚህ መሪዎች በቀብር ሥነ ሥርዓቶች፣ በቅዱሳን ቀን ክብረ በዓላት እና ካህኑ በማይገኝበት ጊዜ ሁሉ ማህበረሰቡን በጸሎት ይመራሉ።\nHypothesis: ካህናት ያልሆኑ መንፈሳዊ መሪዎች በሁሉም ሰፈሮች አልነበሩም።\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በአንዳንድ ሰፈሮች ሬዛዶርስ ወይም ሬዛዶራስ፣ የተባሉ መንፈሳዊ መሪዎች ይኖሩ ነበር፤ እነዚህ መሪዎች በቀብር ሥነ ሥርዓቶች፣ በቅዱሳን ቀን ክብረ በዓላት እና ካህኑ በማይገኝበት ጊዜ ሁሉ ማህበረሰቡን በጸሎት ይመራሉ።\nHypothesis: አንዳንድ ሰፈሮች ካህናት ያልሆኑ መንፈሳዊ መሪዎች ነበሯቸው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በአንዳንድ ሰፈሮች ሬዛዶርስ ወይም ሬዛዶራስ፣ የተባሉ መንፈሳዊ መሪዎች ይኖሩ ነበር፤ እነዚህ መሪዎች በቀብር ሥነ ሥርዓቶች፣ በቅዱሳን ቀን ክብረ በዓላት እና ካህኑ በማይገኝበት ጊዜ ሁሉ ማህበረሰቡን በጸሎት ይመራሉ።\nHypothesis: አንዳንድ መንፈሳዊ መሪዎች ጥቁር ጸጉር ነበራቸው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በማህበራዊ ድራማ ጨዋታም እንዲሁ የተለያዩ ሚናዎችን የመጫወት እና የማስተባበር ዕድሎች ምናልባት ልጆች በሰዎች መካከል በፍላጎቶች፣ በእምነት እና በስሜቶች መካከል ተመሳሳይነቶችን እና ልዩነቶችን እንዲገነዘቡ ይረዳቸዋል።\nHypothesis: ሰዎች እንዴት ተመሳሳይ እና የተለያዩ እንደሆኑ ልጆች መማር ይችላሉ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በማህበራዊ ድራማ ጨዋታም እንዲሁ የተለያዩ ሚናዎችን የመጫወት እና የማስተባበር ዕድሎች ምናልባት ልጆች በሰዎች መካከል በፍላጎቶች፣ በእምነት እና በስሜቶች መካከል ተመሳሳይነቶችን እና ልዩነቶችን እንዲገነዘቡ ይረዳቸዋል።\nHypothesis: ልጆች የተለያዩ ዘሮች ምን ያህል የተለያዩ እንደሆኑ ማየት ይችላሉ።\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በማህበራዊ ድራማ ጨዋታም እንዲሁ የተለያዩ ሚናዎችን የመጫወት እና የማስተባበር ዕድሎች ምናልባት ልጆች በሰዎች መካከል በፍላጎቶች፣ በእምነት እና በስሜቶች መካከል ተመሳሳይነቶችን እና ልዩነቶችን እንዲገነዘቡ ይረዳቸዋል።\nHypothesis: ልጆች ምንም ነገር መማር አይችሉም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የድህረ-ጦርነቱ የጀርመን ሕገ-መንግስታዊ ሥርዓት፣እሱ፣ የላቀ በጎነት የናዚ አገዛዝ ትልቁ ጉዳት ነበር።\nHypothesis: የናዚ አገዛዝ ፈቀደ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የድህረ-ጦርነቱ የጀርመን ሕገ-መንግስታዊ ሥርዓት፣እሱ፣ የላቀ በጎነት የናዚ አገዛዝ ትልቁ ጉዳት ነበር።\nHypothesis: የናዚ አገዛዝ የተሳተፉትን ሁሉ ገድሏል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የድህረ-ጦርነቱ የጀርመን ሕገ-መንግስታዊ ሥርዓት፣እሱ፣ የላቀ በጎነት የናዚ አገዛዝ ትልቁ ጉዳት ነበር።\nHypothesis: የናዚ አገዛዝ አቆመው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሶንጃ ልጅ የሴት ልጇን ቁጣ ማስመሰል ጀመረች።\nHypothesis: ማንም የቁጣ ስሜት አልነበረም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሶንጃ ልጅ የሴት ልጇን ቁጣ ማስመሰል ጀመረች።\nHypothesis: ሶንጃ ልጅ ነች።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሶንጃ ልጅ የሴት ልጇን ቁጣ ማስመሰል ጀመረች።\nHypothesis: ሶንጃ ተናዳ ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 6 በአምሳ አምስት አመታት የእርስ በእርስ ጦርነቱ ሊደርስ አካባቢ ፣ፍርድ ቤቱ ይህን ሥልጣን በጥቂቱ ተጠቅሞበታል።\nHypothesis: ፍርድ ቤቱ የእርስ በእርስ ጦርነቱ ሊደርስ አካባቢ በነበሩት አስርተ ዓመታት ይህንን ሥልጣን አልፎ አልፎ ይጠቀም ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 6 በአምሳ አምስት አመታት የእርስ በእርስ ጦርነቱ ሊደርስ አካባቢ ፣ፍርድ ቤቱ ይህን ሥልጣን በጥቂቱ ተጠቅሞበታል።\nHypothesis: ፍርድ ቤቱ 4 ጊዜ ይህን ሥልጣን ተጠቀሞል የእርስ በእርስ ጦርነቱ ሊደርስ አካባቢ ባሉት በአምሳ አምስት ዓመታት ውስጥ ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: 6 በአምሳ አምስት አመታት የእርስ በእርስ ጦርነቱ ሊደርስ አካባቢ ፣ፍርድ ቤቱ ይህን ሥልጣን በጥቂቱ ተጠቅሞበታል።\nHypothesis: ፍርድ ቤቱ ይህን ሥልጣኑን 5 ሚሊዮን ጊዜ ተጠቅሞበታል የእርስ በእርስ ጦርነቱ ሊደርስ አካባቢ ባሉት በአምሳ አምስት ዓመታት ውስጥ ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እኔ አረጋግጥልሀለሁ፣ ጌታዬ፣ ሁሉንም ነገር በሚገባ አውቄያለሁ።\nHypothesis: እኔ እየነገርኩህ ነው ስለ ሁሉም ነገር እውቀት እንደተሰጠኝ ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እኔ አረጋግጥልሀለሁ፣ ጌታዬ፣ ሁሉንም ነገር በሚገባ አውቄያለሁ።\nHypothesis: ስለ መርማሪው ሞት ነው የተነገረኝ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እኔ አረጋግጥልሀለሁ፣ ጌታዬ፣ ሁሉንም ነገር በሚገባ አውቄያለሁ።\nHypothesis: ብዙ ዝርዝሮች አሉ ከኔ ተሰውረው የነበሩ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ድምጾቹ ካፒቴን ብለድ በቁጭት የተሞላውን ሃሳቡን አቋረጠው።\nHypothesis: ካፒቴን ብሉድ የተረበሸ ሐሳቦቹን ያለእረብሻ ማሰብ ችሏል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ድምጾቹ ካፒቴን ብለድ በቁጭት የተሞላውን ሃሳቡን አቋረጠው።\nHypothesis: የካፒቴን ብሉድ ሃሳቦች በአንዳንድ ድምፆች ተቆራርጠዋል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ድምጾቹ ካፒቴን ብለድ በቁጭት የተሞላውን ሃሳቡን አቋረጠው።\nHypothesis: የቡችላው ጩኸት ካፒቴኑን ከስሜቱ ድንገት አስወጣው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ነገር ግን በአጎትህ ቤት በባርቤዶስ ከባሪያ ባልተሻልኩበት ጊዜ፣ በተወሰነ ደግነት እንደተጠቀማችሁኝ መርሳት አልችልም፡፡\nHypothesis: በባርቤዶስ ባሪያ ሳለሁ በደግነት ያዝከኝ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ነገር ግን በአጎትህ ቤት በባርቤዶስ ከባሪያ ባልተሻልኩበት ጊዜ፣ በተወሰነ ደግነት እንደተጠቀማችሁኝ መርሳት አልችልም፡፡\nHypothesis: አንተ ለእኔ በማይታመን ሁኔታ ጨካኝ ነበርክ, እና ከቆሻሻ በባሰ እኔን ትመለከተኝ ነበር፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ነገር ግን በአጎትህ ቤት በባርቤዶስ ከባሪያ ባልተሻልኩበት ጊዜ፣ በተወሰነ ደግነት እንደተጠቀማችሁኝ መርሳት አልችልም፡፡\nHypothesis: አጎትህ የራሱ ባረገኝ ጊዜ በየቀኑ በጣም ይመታኝ ነበር።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከሦስት ኪሎ ሜትር ያልበለጠ ርቀት ላይ የምዕራባዊውን አድማስ የሚሞላ ወጣ ግባ ያለ ደማቅ አረንጓዴ ግድግዳ ነበር።\nHypothesis: ለምለም መልክዓ ምድር በእይታ ውስጥ ነበር።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ከሦስት ኪሎ ሜትር ያልበለጠ ርቀት ላይ የምዕራባዊውን አድማስ የሚሞላ ወጣ ግባ ያለ ደማቅ አረንጓዴ ግድግዳ ነበር።\nHypothesis: እየቀረቡት የነበረው ደሴት ሰው አልባ ነበር።\nLabel:",
+    "prediction": "እንደሚገባ ነው።",
+    "answer": "neutral",
+    "raw_output": "እንደሚገባ ነው።"
+  },
+  {
+    "prompt": "Premise: ከሦስት ኪሎ ሜትር ያልበለጠ ርቀት ላይ የምዕራባዊውን አድማስ የሚሞላ ወጣ ግባ ያለ ደማቅ አረንጓዴ ግድግዳ ነበር።\nHypothesis: በርቀት ምንም ምድር ማየት አልቻሉም፤ ማየት የቻሉት የማያልቅ ውቅያኖስ ብቻ ነበር።\nLabel:",
+    "prediction": "እንደ አንድ ነው።",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነው።"
+  },
+  {
+    "prompt": "Premise: እኔ በእነዚህ አረመኔያዊ አካባቢዎች የእርሱ ግርማ መልእክተኛ ነኝ, እና የጌታ ሳንደርላንድ የቅርብ ዘመድ ነኝ፡፡\nHypothesis: ግርማዊው መልእክተኞች አሏቸው፤ እኔም ከእነሱ አንዱ ነኝ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እኔ በእነዚህ አረመኔያዊ አካባቢዎች የእርሱ ግርማ መልእክተኛ ነኝ, እና የጌታ ሳንደርላንድ የቅርብ ዘመድ ነኝ፡፡\nHypothesis: ከሳምንት ገደማ በፊት ግርማዊው ወደዚህ ላኩኝ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እኔ በእነዚህ አረመኔያዊ አካባቢዎች የእርሱ ግርማ መልእክተኛ ነኝ, እና የጌታ ሳንደርላንድ የቅርብ ዘመድ ነኝ፡፡\nHypothesis: ከግርማዊነቱ ትዕዛዝ አልቀበልም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: \"ለአንተ ዕዳ አለብኝ ፤ ወይም እንደዚያ አሰብኩ\" ብሏል።\nHypothesis: ለአንተ ምንም ዕዳ እንዳለበት በፍጹም አላሰበም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: \"ለአንተ ዕዳ አለብኝ ፤ ወይም እንደዚያ አሰብኩ\" ብሏል።\nHypothesis: አንድ ሳንቲም የሌለው ነጋዴ እንደመሆንህ መጠን ስለሰጠኸው እርዳታ ዕዳ ነበረበት።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: \"ለአንተ ዕዳ አለብኝ ፤ ወይም እንደዚያ አሰብኩ\" ብሏል።\nHypothesis: የሆነ ነገር ዕዳ እንዳለብህ ተሰምቶት ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ከመምጣት ይልቅ የበለጠ ማወቅ ነበረብኝ፣ሰለዚህ በሌሊት ወደ ጃማይካ ቀረብኩ።\nHypothesis: ፀሐይ ከጠለቀች በኋላ ወደ ጃማይካ አቅራቢያ ተጓዝኩ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከመምጣት ይልቅ የበለጠ ማወቅ ነበረብኝ፣ሰለዚህ በሌሊት ወደ ጃማይካ ቀረብኩ።\nHypothesis: በትልቅ ጀልባ ወደ ጃማይካ ተጓዝኩ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከመምጣት ይልቅ የበለጠ ማወቅ ነበረብኝ፣ሰለዚህ በሌሊት ወደ ጃማይካ ቀረብኩ።\nHypothesis: እኔና ባለቤቴ በሰፊ የቀን ብርሃን ጃማይካ ደረስን።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቀን-አልጋው ላይ እዚያ ሲተኛ የብለድ ሃሳቦች በዚህ እና በሌሎች ነገሮች ላይ ነበሩ፡፡\nHypothesis: ብለድ በቀን እንቅልፉ ላይ ያለሀሳብ ሕልም ተኝቶ ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቀን-አልጋው ላይ እዚያ ሲተኛ የብለድ ሃሳቦች በዚህ እና በሌሎች ነገሮች ላይ ነበሩ፡፡\nHypothesis: ብለድ ተኝቶ እያሰላሰለ ነበር፡፡\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቀን-አልጋው ላይ እዚያ ሲተኛ የብለድ ሃሳቦች በዚህ እና በሌሎች ነገሮች ላይ ነበሩ፡፡\nHypothesis: ብለድ እናቱን ለመጨረሻ ጊዜ ያየበትን ጊዜ አጥብቆ እያሰበ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እርግጥ ነው, ከዚያም, እኔ ለእናንተ እነግራችኋለሁ፡፡\nHypothesis: ደህና ከዚያ ስለእሱ ጉዳይ እነግርሀለሁ፡፡\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እርግጥ ነው, ከዚያም, እኔ ለእናንተ እነግራችኋለሁ፡፡\nHypothesis: አንድም ቃል አልናገርህም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እርግጥ ነው, ከዚያም, እኔ ለእናንተ እነግራችኋለሁ፡፡\nHypothesis: እኔ የምነግርህ ይህን ላለመድገም ቃል ስለገባህ ብቻ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አህ! እና ምን መንገድ ሊሆን ይችላል?\nHypothesis: አንድ ሰው በየትኛው አቅጣጫ መሄድ እንዳለበት እየጠየቀ ነው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አህ! እና ምን መንገድ ሊሆን ይችላል?\nHypothesis: ጥያቄውን ያቀረበው ሰው ብቻውን ስለሆነ ሊያማክረው የሚችል ሰው በዙሪያው የለም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አህ! እና ምን መንገድ ሊሆን ይችላል?\nHypothesis: ጠያቂው ችኩሎ ነው እና የሚወስደውን መንገድ ወዲያውኑ ማወቅ ይፈልጋል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የንጉሡን ተልዕኮ በቀላሉ አልቀበልም።\nHypothesis: የንጉሡን ተልዕኮ መስጠቴ ከሥነ ምግባር ደንቦቼ ጋር የሚጋጭ ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የንጉሡን ተልዕኮ በቀላሉ አልቀበልም።\nHypothesis: የንጉሡን ተልዕኮ በጥሞና አሰብኩበት።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የንጉሡን ተልዕኮ በቀላሉ አልቀበልም።\nHypothesis: የንጉሡን ተልዕኮ ለመስጠት ያወጣሁትን የፍቃድ ወረቀት ሳላስበው ፈረምኩት።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በችኮላ ማፈግፈግ እንዳለበት ተረዳ።\nHypothesis: ለማፈግፈግ ሙሉ ቀን እንዳለው ተገነዘበ።.\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በችኮላ ማፈግፈግ እንዳለበት ተረዳ።\nHypothesis: ቶሎ እርምጃ መውሰድ እንዳለበት ተገነዘበ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በችኮላ ማፈግፈግ እንዳለበት ተረዳ።\nHypothesis: በተመሳሳይ ቦታ ቢቈይ ይገኝ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ሆኖም ባለፉት ሦስት ዓመታት መሆን ያለበትን ሆኗል እና ማደረግ ያለበትን አድርጓል ብላለች፣ አሁን ግን ያለ ምንም የቀደመ ንቀቷ በኀዘን ተናገረች።\nHypothesis: ባለፉት ሶስት አመታት ብዙ ወንዶችን መግደሉን አልወደደችም።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ሆኖም ባለፉት ሦስት ዓመታት መሆን ያለበትን ሆኗል እና ማደረግ ያለበትን አድርጓል ብላለች፣ አሁን ግን ያለ ምንም የቀደመ ንቀቷ በኀዘን ተናገረች።\nHypothesis: ስለ ጀብዱዎቹና ስለ ማንነቱ በደስታ ትናገራለች።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሆኖም ባለፉት ሦስት ዓመታት መሆን ያለበትን ሆኗል እና ማደረግ ያለበትን አድርጓል ብላለች፣ አሁን ግን ያለ ምንም የቀደመ ንቀቷ በኀዘን ተናገረች።\nHypothesis: አሳዛኝ በሆነ ድምፅ ተናገረች።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ የአንተ ዓይነት ሰዎች ፋሽን በኋላ እንደሆነ እገምታለሁ።\nHypothesis: የናንተ ዓይነት ሰዎች የሚያደርጉት ይህን ነው ብዬ አስባለው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ የአንተ ዓይነት ሰዎች ፋሽን በኋላ እንደሆነ እገምታለሁ።\nHypothesis: ስለ እናንተ ዓይነት እና ስለ ባህላቸው አንብቤያለሁ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ የአንተ ዓይነት ሰዎች ፋሽን በኋላ እንደሆነ እገምታለሁ።\nHypothesis: ይህ በእናንተ ዓይነት ሰዎች ዘንድ የተለመደ እንዳልሆነ አድርጌ ወስጄዋለው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: መኮሳተሩ ሽፋሽፈቷን አጨማደደው፡፡\nHypothesis: በፊቷ ላይ ግዙፍ ፈገግታ ተሰራጭቷል።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: መኮሳተሩ ሽፋሽፈቷን አጨማደደው፡፡\nHypothesis: በሆዷ ውስጥ የሚያቅለሸልሽ ስሜት ተሰማት።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: መኮሳተሩ ሽፋሽፈቷን አጨማደደው፡፡\nHypothesis: በፊቷ ላይ ቁጭት ነበር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እሷም በብርሃን ዓይኖቿ እያስተዋለችው ነበር፤ ነገር ግን በኀዘን የተዋጠውን ፊቱን ባየች ጊዜ እና ፊቱ ላይ ጠባሳ የፈጠረውን ጥልቅ ቁጭት ስትመለከት የራሷ አገላለጽ ተለወጠ።\nHypothesis: ፊቱን ካየች በኋላ አገላለጿ ተቀየረ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እሷም በብርሃን ዓይኖቿ እያስተዋለችው ነበር፤ ነገር ግን በኀዘን የተዋጠውን ፊቱን ባየች ጊዜ እና ፊቱ ላይ ጠባሳ የፈጠረውን ጥልቅ ቁጭት ስትመለከት የራሷ አገላለጽ ተለወጠ።\nHypothesis: በፊቱ ላይ ያለውን ጭንቀት ስትመለከት ፊቷ ብሩህ ሆነ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እሷም በብርሃን ዓይኖቿ እያስተዋለችው ነበር፤ ነገር ግን በኀዘን የተዋጠውን ፊቱን ባየች ጊዜ እና ፊቱ ላይ ጠባሳ የፈጠረውን ጥልቅ ቁጭት ስትመለከት የራሷ አገላለጽ ተለወጠ።\nHypothesis: በእሷ ላይ ተቈጥቶ እንደሆነ አላወቀችም፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በዝግታ እየተራመደ በተመሸገው ግድግዳ ጥግ ጥግ ሄዶ በታላቁ መግቢያ አልፎ ወደ ግቢው ገባ።\nHypothesis: ታላላቆቹ መግቢያዎች ተቆልፈው ስለነበር በአጥሩ ላይ ዘሎ ወደ ቅጥር ግቢው ገባ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በዝግታ እየተራመደ በተመሸገው ግድግዳ ጥግ ጥግ ሄዶ በታላቁ መግቢያ አልፎ ወደ ግቢው ገባ።\nHypothesis: ታላቁ መግቢያዎች የግቢው ብቸኛ መግቢያ ነበሩ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዝግታ እየተራመደ በተመሸገው ግድግዳ ጥግ ጥግ ሄዶ በታላቁ መግቢያ አልፎ ወደ ግቢው ገባ።\nHypothesis: ወደ ግቢው የሚያደርሱ ትላልቅ መግቢያዎች ነበሩ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ወደ መሰቀያ ስፍራ ታደርሰዋልህ፣ ምንም ጥርጥር የለውም፣ በንቀት ተናግሯል።\nHypothesis: አንድ ሰው በእንጨት ላይ እንደሚሰቀል አስቦ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ወደ መሰቀያ ስፍራ ታደርሰዋልህ፣ ምንም ጥርጥር የለውም፣ በንቀት ተናግሯል።\nHypothesis: ሌባውን የያዘዉ የፖሊስ መኮንን እሱ ነበር።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ወደ መሰቀያ ስፍራ ታደርሰዋልህ፣ ምንም ጥርጥር የለውም፣ በንቀት ተናግሯል።\nHypothesis: ከእስር ለመዳን ከአገር የሚያመልጥበትን መንገድ በሹክሹክታ ተናገረ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በታማኝነት እንዴት ላስራቸው እችል ነበር? በድርድር ላይ ነበር።\nHypothesis: እነሱን በቍጥጥር ሥር ወደማዋል እራሴን ማምጣት አልቻልኩም፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በታማኝነት እንዴት ላስራቸው እችል ነበር? በድርድር ላይ ነበር።\nHypothesis: ባየኋቸው ቅጽበት በቍጥጥር ሥር አውላቸዋለሁ።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በታማኝነት እንዴት ላስራቸው እችል ነበር? በድርድር ላይ ነበር።\nHypothesis: አዘግይቻቸው ቢሆን ኖሮ ራሴን ይቅር አልልም ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ባለፈው ዓመት እሱን እያሳደድኩት ነው።\nHypothesis: እሱ ሳያውቅ ለአንድ ዓመት ያህል በቅርበት እከታተለው ነበር።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ባለፈው ዓመት እሱን እያሳደድኩት ነው።\nHypothesis: ለአንድ ሳምንት የሚጠጋ ያህል ብቻ ነው የተከታተልኩት።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ባለፈው ዓመት እሱን እያሳደድኩት ነው።\nHypothesis: ባለፈው ዓመት ውስጥ እሱን እየተከታተልኩ ነበር፡፡\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሙዚየሙ በካታሎጎች ወይም በመለያዎች ላይ ጠንካራ አይደለም።\nHypothesis: ሙዚየሙ መሰየሙን አይወድም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሙዚየሙ በካታሎጎች ወይም በመለያዎች ላይ ጠንካራ አይደለም።\nHypothesis: ሙዚየሙ የብሮሸሮች አድናቂ አይደለም።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሙዚየሙ በካታሎጎች ወይም በመለያዎች ላይ ጠንካራ አይደለም።\nHypothesis: የሙዚየሙ ጠንካራ ነጥብ ካታሎጎቹ ናቸው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚህ ክፍት አየር ገበያዎች እራሱ በቤጂንግ ውስጥ ለመግዛት በጣም የሚስቡ ቦታዎች ናቸው።\nHypothesis: ቤጂንግ በጣም የሚስቡ ሱቆችን ያካተቱ ክፍት-አየር ገበያዎች አሏት።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እነዚህ ክፍት አየር ገበያዎች እራሱ በቤጂንግ ውስጥ ለመግዛት በጣም የሚስቡ ቦታዎች ናቸው።\nHypothesis: በቤጂንግ ያሉት ክፍት አየር ገበያዎች በዓለም ላይ በጣም የሚስቡ ናቸው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እነዚህ ክፍት አየር ገበያዎች እራሱ በቤጂንግ ውስጥ ለመግዛት በጣም የሚስቡ ቦታዎች ናቸው።\nHypothesis: የቤጂንግ ጥብቅ ህጎች በከተማው ገደብ ውስጥ ክፍት የአየር ገበያዎችን ይከለክላሉ።\nLabel:",
+    "prediction": "እንደ አንድ ነገር አይደለም።",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር አይደለም።"
+  },
+  {
+    "prompt": "Premise: በሰሜን ምዕራብ ጠረፍ ላይ ያለው ትልቁ የባሕር ወሽመጥ ጥሩ ወደብ ያደርገዋል፣ ግን ውኃውም ሆነ የባሕር ዳርቻው ቆሻሻ ሊሆኑ ይችላሉ፡፡\nHypothesis: ውኃው እና የባሕር ዳርቻው ሁል ጊዜ ንጹሕ ናቸው፡፡\nLabel:",
+    "prediction": "እንደ አንድ ነገር አይደለም",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር አይደለም"
+  },
+  {
+    "prompt": "Premise: በሰሜን ምዕራብ ጠረፍ ላይ ያለው ትልቁ የባሕር ወሽመጥ ጥሩ ወደብ ያደርገዋል፣ ግን ውኃውም ሆነ የባሕር ዳርቻው ቆሻሻ ሊሆኑ ይችላሉ፡፡\nHypothesis: ውኃው እና የባሕር ዳርቻው ቆሻሻ ሊሆኑ ይችላሉ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በሰሜን ምዕራብ ጠረፍ ላይ ያለው ትልቁ የባሕር ወሽመጥ ጥሩ ወደብ ያደርገዋል፣ ግን ውኃውም ሆነ የባሕር ዳርቻው ቆሻሻ ሊሆኑ ይችላሉ፡፡\nHypothesis: ውሃው ከብክለት የተነሳ ቆሻሻ ነው።\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: እነዚያ ሰማይ ጠቀስ ፎቆች ባንኮች ሲሆኑ የቆሙበት ጎዳና ሚላ ደ ኦሮ ወይም ወርቃማ ማይል የሚል ቅጽል ስም ተሰጥቶታል።\nHypothesis: በወርቃማው ማይል ላይ ከሚገኙት ሰማይ ጠቀስ ሕንጻዎች መካከል አንዳቸውም ባንኮች አይደሉም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚያ ሰማይ ጠቀስ ፎቆች ባንኮች ሲሆኑ የቆሙበት ጎዳና ሚላ ደ ኦሮ ወይም ወርቃማ ማይል የሚል ቅጽል ስም ተሰጥቶታል።\nHypothesis: በወርቃማው ማይል ላይ ያሉት ሰማይ ጠቀስ ሕንጻዎች ባንኮች ናቸው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እነዚያ ሰማይ ጠቀስ ፎቆች ባንኮች ሲሆኑ የቆሙበት ጎዳና ሚላ ደ ኦሮ ወይም ወርቃማ ማይል የሚል ቅጽል ስም ተሰጥቶታል።\nHypothesis: በወርቃማው ማይል ላይ ያሉ ሰማይ ጠቀስ ሕንጻዎች ባንኮችን ጨምሮ የተለያዩ የንግድ ዓይነቶች ናቸው፡፡\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በሁለተኛው የዓለም ጦርነት የተካፈሉት የብሪታንያ ኮመንዌልዝ የአየር ማሰልጠኛ እቅድ ነበር፤ ይህ እቅድ አውሮፕላን አብራሪዎችን ለጦርነት ለማዘጋጀት ካናዳ ውስጥ ያለውን ደህንነቱ የተጠበቀ አየር ይጠቀም ነበር።\nHypothesis: ካናዳ የበለጠ አስተማማኝ ሰማይ ነበራት።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በሁለተኛው የዓለም ጦርነት የተካፈሉት የብሪታንያ ኮመንዌልዝ የአየር ማሰልጠኛ እቅድ ነበር፤ ይህ እቅድ አውሮፕላን አብራሪዎችን ለጦርነት ለማዘጋጀት ካናዳ ውስጥ ያለውን ደህንነቱ የተጠበቀ አየር ይጠቀም ነበር።\nHypothesis: የካናዳ ሰማይ ከሚሳኤሎች ነጻ ነበር።\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በሁለተኛው የዓለም ጦርነት የተካፈሉት የብሪታንያ ኮመንዌልዝ የአየር ማሰልጠኛ እቅድ ነበር፤ ይህ እቅድ አውሮፕላን አብራሪዎችን ለጦርነት ለማዘጋጀት ካናዳ ውስጥ ያለውን ደህንነቱ የተጠበቀ አየር ይጠቀም ነበር።\nHypothesis: የካናዳ ሰማይ ይበልጥ አደገኛ ነበር፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እናም ቈንጆ የባሕር ዳርቻቸው ከእንግዲህ የእነሱ ብቻ አለመሆኑን ቢያውቁም መቻቻል እና አጋዥ ሆነው ይቆያሉ፡፡\nHypothesis: የባህር ዳርቻውን መጋራት ስላለባቸው አሁን ለሁሉም ሰው መራራ እና ቅር የሚያሰኙ ናቸው፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እናም ቈንጆ የባሕር ዳርቻቸው ከእንግዲህ የእነሱ ብቻ አለመሆኑን ቢያውቁም መቻቻል እና አጋዥ ሆነው ይቆያሉ፡፡\nHypothesis: አሁን የባህር ዳርቻውን ከሌሎች ሰዎች ጋር መጋራት አለባቸው.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እናም ቈንጆ የባሕር ዳርቻቸው ከእንግዲህ የእነሱ ብቻ አለመሆኑን ቢያውቁም መቻቻል እና አጋዥ ሆነው ይቆያሉ፡፡\nHypothesis: ቀደም ሲል የአምስት መቶ ማይል የባህር ዳርቻ ግንባር ነበራቸው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ኩብላይ ካን የራሱን ሃብት በ 1279 በቤጂንግ ቤይሃይ ሐይቅ ዳርቻ ላይ አቋቋመ፣ አንዳንድ የንጉሠ ነገሥቱ ሀብቶች ዛሬም ድረስ ለእይታ ይቀርባሉ፡፡\nHypothesis: ኩብላይ ካን በታይዋን ሃብት አቋቋመ።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኩብላይ ካን የራሱን ሃብት በ 1279 በቤጂንግ ቤይሃይ ሐይቅ ዳርቻ ላይ አቋቋመ፣ አንዳንድ የንጉሠ ነገሥቱ ሀብቶች ዛሬም ድረስ ለእይታ ይቀርባሉ፡፡\nHypothesis: ኩብላይ ካን በቤጂንግ ውስጥ ትልቅ ሀብት አለው።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ኩብላይ ካን የራሱን ሃብት በ 1279 በቤጂንግ ቤይሃይ ሐይቅ ዳርቻ ላይ አቋቋመ፣ አንዳንድ የንጉሠ ነገሥቱ ሀብቶች ዛሬም ድረስ ለእይታ ይቀርባሉ፡፡\nHypothesis: ኩብላይ ካን በጣም የተከበረ ሰው ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከአንግሎ ማህበረሰብ ጋር በቀላሉ መቀላቀል የፕሮቴስታንት ትምህርት ቤቶች ብቻ ልጆቻቸውን ተቀበሉ የምሥራቅ አውሮፓ አይሁዶች ወደ ሀብታም ዌስትማውንት ተመርቀዋል ወይም እንደገና ወደ ቶሮንቶ ተሰደዋል፡፡\nHypothesis: የምስራቅ አውሮፓ አይሁዶች ከሁሉም ሰው ጋር በደንብ ይዋሃዳሉ፡፡\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ከአንግሎ ማህበረሰብ ጋር በቀላሉ መቀላቀል የፕሮቴስታንት ትምህርት ቤቶች ብቻ ልጆቻቸውን ተቀበሉ የምሥራቅ አውሮፓ አይሁዶች ወደ ሀብታም ዌስትማውንት ተመርቀዋል ወይም እንደገና ወደ ቶሮንቶ ተሰደዋል፡፡\nHypothesis: አይሁዶች በቀሪው የህብረተሰብ ክፍል አይፈለጉም።\nLabel:",
+    "prediction": "ተቃውሞ",
+    "answer": "neutral",
+    "raw_output": "ተቃውሞ"
+  },
+  {
+    "prompt": "Premise: ከአንግሎ ማህበረሰብ ጋር በቀላሉ መቀላቀል የፕሮቴስታንት ትምህርት ቤቶች ብቻ ልጆቻቸውን ተቀበሉ የምሥራቅ አውሮፓ አይሁዶች ወደ ሀብታም ዌስትማውንት ተመርቀዋል ወይም እንደገና ወደ ቶሮንቶ ተሰደዋል፡፡\nHypothesis: አይሁዶች ከአንግሎ ማህበረሰብ ጋር በቀላሉ ተቀላቅለዋል።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የሚቻል ከሆነ ከሴራው ጋር አስቀድመው ይተዋወቁ።\nHypothesis: አስቀድመው ወደ ሴራው ውስጥ አይግቡ; በኋላ ደስታን ያበላሻል፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የሚቻል ከሆነ ከሴራው ጋር አስቀድመው ይተዋወቁ።\nHypothesis: ከቻልክ ሴራውን አስቀድመህ ለመረዳት ሞክር።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የሚቻል ከሆነ ከሴራው ጋር አስቀድመው ይተዋወቁ።\nHypothesis: የመጽሐፉን ሴራ ከተረዱት ትምህርቱ ቀላል ይሆንላችኋል።\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ከመሬት በታች 27 ሜትር( 88 ጫማ) ጥልቀት ያላቸው የመቃብር ዋልታዎች ከዕብነ በረድ የተሠሩ ሲሆን 1,200 ካሬ ሜትር( 13,000 ካሬ ጫማ) ይሸፍናል፡፡\nHypothesis: ከ20 ሜትር በላይ መሬት ውስጥ ተቀብሮ ይገኛል።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከመሬት በታች 27 ሜትር( 88 ጫማ) ጥልቀት ያላቸው የመቃብር ዋልታዎች ከዕብነ በረድ የተሠሩ ሲሆን 1,200 ካሬ ሜትር( 13,000 ካሬ ጫማ) ይሸፍናል፡፡\nHypothesis: እሱ አስፈላጊ የህዝብ ሰው ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከመሬት በታች 27 ሜትር( 88 ጫማ) ጥልቀት ያላቸው የመቃብር ዋልታዎች ከዕብነ በረድ የተሠሩ ሲሆን 1,200 ካሬ ሜትር( 13,000 ካሬ ጫማ) ይሸፍናል፡፡\nHypothesis: የእሱ የመቃብር ዋሻ ከእንጨት የተሠሩ ናቸው፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሁሉም ተንቀሳቃሽ ንብረቶች ከዝንጀሮዎቹ እንዲደበቁ ያስታውሱ።\nHypothesis: ንብረቶቻችሁን ከዝንጀሮዎቹ ደብቁ።\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሁሉም ተንቀሳቃሽ ንብረቶች ከዝንጀሮዎቹ እንዲደበቁ ያስታውሱ።\nHypothesis: ዝንጀሮዎቹ በብዙ ነገሮች ላይ ከፍተኛ ፍላጐት አላቸው፣ ንብረታችሁን ጨምሮ።\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ሁሉም ተንቀሳቃሽ ንብረቶች ከዝንጀሮዎቹ እንዲደበቁ ያስታውሱ።\nHypothesis: ንብረቶቻችሁን ከዝንጀሮዎች መደበቅ አያስፈልግም፡፡\nLabel:",
+    "prediction": "እንደ አንድ ነገር አይደለም",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር አይደለም"
+  },
+  {
+    "prompt": "Premise: የእስቴ ቤተ መንግሥት ከመገንባቱ ከተወሰኑ 1,400 ዓመታት በፊት ሚልሬውእራሱ የአንድ የታዋቂ ሰው ትልቅ ቤት ነበር።\nHypothesis: ሚልሬው ከማንኛውም ነገር 10 ማይል ርቆ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የእስቴ ቤተ መንግሥት ከመገንባቱ ከተወሰኑ 1,400 ዓመታት በፊት ሚልሬውእራሱ የአንድ የታዋቂ ሰው ትልቅ ቤት ነበር።\nHypothesis: ሚልሬው ከሀገር ውስጥ ውጪ ነበር፡፡\nLabel:",
+    "prediction": "ነው ነው፡፡",
+    "answer": "entailment",
+    "raw_output": "ነው ነው፡፡"
+  },
+  {
+    "prompt": "Premise: የእስቴ ቤተ መንግሥት ከመገንባቱ ከተወሰኑ 1,400 ዓመታት በፊት ሚልሬውእራሱ የአንድ የታዋቂ ሰው ትልቅ ቤት ነበር።\nHypothesis: ሚልሬው በከተማዋ እምብርት ውስጥ ነበር።\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የባህር ሙቀት በ18e እና 24e ሴ (64-75e ፋ) መካከል ይቀያየራል።\nHypothesis: የባህር ሙቀት ሁልጊዜ ይለዋወጣል, ነገር ግን የማቀዝቀዣ አየር ንበረት በታች አይሄዱም፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የባህር ሙቀት በ18e እና 24e ሴ (64-75e ፋ) መካከል ይቀያየራል።\nHypothesis: የባህር አየር ሁኔታ ሁል ጊዜ ዓመቱን ሙሉ በአንድ ቋሚ ቦታ ላይ ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የባህር ሙቀት በ18e እና 24e ሴ (64-75e ፋ) መካከል ይቀያየራል።\nHypothesis: የባህር አየር ሁኔታ ቀን ላይ ከፍ ያለ ነው፣ ሞቃታማ በሚሆንበት ጊዜ፡፡\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የኪናባሉ ብሔራዊ ፓርክ በግዛቱ ከሚገኙ ስድስት የተጠበቊ ክልሎች አንዱ ነው፡፡\nHypothesis: የኪናባሉ ብሔራዊ ፓርክ አሥር ዝሆኖች እና ስድስት አውራሪሶች አሉት።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የኪናባሉ ብሔራዊ ፓርክ በግዛቱ ከሚገኙ ስድስት የተጠበቊ ክልሎች አንዱ ነው፡፡\nHypothesis: ግዛቱ የኪናባሉ ብሔራዊ ፓርክን ጨምሮ የተጠበቊ ክልሎች አሉት፡፡\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የኪናባሉ ብሔራዊ ፓርክ በግዛቱ ከሚገኙ ስድስት የተጠበቊ ክልሎች አንዱ ነው፡፡\nHypothesis: በግዛቱ ውስጥ በአጠቃላይ ሦስት የተጠበቁ ክልሎች አሉ፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የወቅቱን ፎቶግራፎች እና ቅርሶች ጨምሮ የአን ታሪክ እና የአምስተርዳም ወረራ ቪዲዮዎችን ያያሉ።\nHypothesis: ፎቶግራፎችን አታዩም።\nLabel:",
+    "prediction": "እንደ አንድ ነገር አይደለም።",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር አይደለም።"
+  },
+  {
+    "prompt": "Premise: የወቅቱን ፎቶግራፎች እና ቅርሶች ጨምሮ የአን ታሪክ እና የአምስተርዳም ወረራ ቪዲዮዎችን ያያሉ።\nHypothesis: ፎቶግራፎችን ታያለህ።\nLabel:",
+    "prediction": "entailement",
+    "answer": "entailment",
+    "raw_output": "entailement"
+  },
+  {
+    "prompt": "Premise: የወቅቱን ፎቶግራፎች እና ቅርሶች ጨምሮ የአን ታሪክ እና የአምስተርዳም ወረራ ቪዲዮዎችን ያያሉ።\nHypothesis: የተወሰኑ የመጀመሪያዎቹን ፎቶግራፎች ታያላችሁ።\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ትሬዠር የባህር ዳርቻ ለመናገር ብቸኛው የመዝናኛ ቦታ ነው፣ በሦስት አሸዋማ የባሕር ወሽመጦች ላይ የተዘረጉ በጣት የሚቆጠሩ ሆቴሎች ያሉት ብቸኛው የመዝናኛ ስፍራ ነው፡፡\nHypothesis: ትሬዘር የባህር ዳርቻን ለሚጎበኙ ሰዎች ብዙ የሆቴል አማራጮች የሉም።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ትሬዠር የባህር ዳርቻ ለመናገር ብቸኛው የመዝናኛ ቦታ ነው፣ በሦስት አሸዋማ የባሕር ወሽመጦች ላይ የተዘረጉ በጣት የሚቆጠሩ ሆቴሎች ያሉት ብቸኛው የመዝናኛ ስፍራ ነው፡፡\nHypothesis: ትሬዠር የባህር ዳርቻን ለሚጎበኙ ቱሪስቶች አንድ ባለ አራት ኮከብ ሆቴል ይገኛል።\nLabel:",
+    "prediction": "C",
+    "answer": "neutral",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: ትሬዠር የባህር ዳርቻ ለመናገር ብቸኛው የመዝናኛ ቦታ ነው፣ በሦስት አሸዋማ የባሕር ወሽመጦች ላይ የተዘረጉ በጣት የሚቆጠሩ ሆቴሎች ያሉት ብቸኛው የመዝናኛ ስፍራ ነው፡፡\nHypothesis: ትሬዠር የባህር ዳርቻ በአካባቢው ካሉ በርካታ የመዝናኛ ቦታዎች አንዱ ነው፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የበጋ ወቅት ሞቅ ያለ( ግን ሞቃት ያልሆነ) የአየር ሁኔታ እና ሞቃታማ የባሕር ሙቀትን ያመጣል፣ ይህም ለመጥለቅ፣ ለመስጠም እና ለሌሎች የውኃ ስፖርቶች ተስማሚ ያደርገዋል፡፡\nHypothesis: በበጋ ወቅት ሁል ጊዜ 100 ዲግሪ ወይም ከዚያ በላይ ሞቃት ነው፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የበጋ ወቅት ሞቅ ያለ( ግን ሞቃት ያልሆነ) የአየር ሁኔታ እና ሞቃታማ የባሕር ሙቀትን ያመጣል፣ ይህም ለመጥለቅ፣ ለመስጠም እና ለሌሎች የውኃ ስፖርቶች ተስማሚ ያደርገዋል፡፡\nHypothesis: አብዛኛውን ጊዜ በበጋ 75 ነው።\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የበጋ ወቅት ሞቅ ያለ( ግን ሞቃት ያልሆነ) የአየር ሁኔታ እና ሞቃታማ የባሕር ሙቀትን ያመጣል፣ ይህም ለመጥለቅ፣ ለመስጠም እና ለሌሎች የውኃ ስፖርቶች ተስማሚ ያደርገዋል፡፡\nHypothesis: በበጋ ወቅት ሞቃት አየር ንብረት ነው።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ከኩሬዎቹ መካከል ጎብኚዎች ከኤሊ ጭንቅላት ላይ ለማንጠር በማሰብ ሳንቲሞች የሚወረውሩበት አንዱ ሲሆን ይህም ጥሩ ዕድል ለማግኘት የሚያስችል አስተማማኝ መንገድ ነው።\nHypothesis: ሰዎች በጭራሽ ገንዘብ ወደውስጥ አይወረውሩም ምክንያቱም መጥፎ እድል ነው፡፡\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከኩሬዎቹ መካከል ጎብኚዎች ከኤሊ ጭንቅላት ላይ ለማንጠር በማሰብ ሳንቲሞች የሚወረውሩበት አንዱ ሲሆን ይህም ጥሩ ዕድል ለማግኘት የሚያስችል አስተማማኝ መንገድ ነው።\nHypothesis: ሰዎች ሳንቲሞችን ወደውስጥ ይወረውራሉ ምንም እንኳን ምልክቱ እንዳያደርግ ቢናገርም።\nLabel:",
+    "prediction": "C",
+    "answer": "neutral",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: ከኩሬዎቹ መካከል ጎብኚዎች ከኤሊ ጭንቅላት ላይ ለማንጠር በማሰብ ሳንቲሞች የሚወረውሩበት አንዱ ሲሆን ይህም ጥሩ ዕድል ለማግኘት የሚያስችል አስተማማኝ መንገድ ነው።\nHypothesis: ሰዎች ሳንቲሞችን ወደውኃ ውስጥ ይወረውራሉ።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የናፍፕሊዮ የወደብ ከተማ አካባቢውን ለመጎብኘት ትክክለኛውን መሰረት ያደረገ ነው, ወይም በጉብኝትዎ ላይ ምሳ ለመመገብ የሚያስችል ቦታ ሊሆን ይችላል::\nHypothesis: ናፍፒሊዮ ጥሩ አመለካከት አለው ።\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የናፍፕሊዮ የወደብ ከተማ አካባቢውን ለመጎብኘት ትክክለኛውን መሰረት ያደረገ ነው, ወይም በጉብኝትዎ ላይ ምሳ ለመመገብ የሚያስችል ቦታ ሊሆን ይችላል::\nHypothesis: ናፍሊዮ መጥፎ መሠረት ነው።\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የናፍፕሊዮ የወደብ ከተማ አካባቢውን ለመጎብኘት ትክክለኛውን መሰረት ያደረገ ነው, ወይም በጉብኝትዎ ላይ ምሳ ለመመገብ የሚያስችል ቦታ ሊሆን ይችላል::\nHypothesis: ናፍሊዮ ፍጹም መሠረት ነው።\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በፕሪንስንግራክት ኦቶ ፍራንክ እና ቤተሰቡ ከመገኘታቸው በፊት ከሁለት ዓመት በላይ በንግድ ቤታቸው ሰገነት ውስጥ ተደብቀዋል።\nHypothesis: ኦቶ ፍራንክ በሁለተኛው ቀን ተያዘ\nLabel:",
+    "prediction": "አንድ ነገር አይደለም",
+    "answer": "contradiction",
+    "raw_output": "አንድ ነገር አይደለም"
+  },
+  {
+    "prompt": "Premise: በፕሪንስንግራክት ኦቶ ፍራንክ እና ቤተሰቡ ከመገኘታቸው በፊት ከሁለት ዓመት በላይ በንግድ ቤታቸው ሰገነት ውስጥ ተደብቀዋል።\nHypothesis: ኦቶ ፍራንክ ከ 25 ወራት በላይ ተደብቆ ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በፕሪንስንግራክት ኦቶ ፍራንክ እና ቤተሰቡ ከመገኘታቸው በፊት ከሁለት ዓመት በላይ በንግድ ቤታቸው ሰገነት ውስጥ ተደብቀዋል።\nHypothesis: ኦቶ ፍራንክ ናዚወች እስከሚያገኙት ድረስ ተደብቆ ነበር\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ብዙ የክልል እና የአካባቢ መንግስታት ተጨማሪ የቁጥጥር መስፈርቶች አሏቸው\nHypothesis: የአካባቢ አስተዳደርሮች የራሳቸውን ህግ ማውጣት ይችላሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ብዙ የክልል እና የአካባቢ መንግስታት ተጨማሪ የቁጥጥር መስፈርቶች አሏቸው\nHypothesis: የአካባቢ አስተዳደርሮች ምንም ቅድመ ሁኔታ የላቸውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ብዙ የክልል እና የአካባቢ መንግስታት ተጨማሪ የቁጥጥር መስፈርቶች አሏቸው\nHypothesis: በአካባቢ አስተዳደሩ ተጨማሪ የቁጥጥር መስፈርት ጉዳዮች አሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የመረጃ ደህንነት ቡድኑ በወር ከ 8  እስከ 12 ክፍለ ጊዜዎችን ያካሂዳል\nHypothesis: የደህንነት ቡድኑ በወር በ አማካኝ 9 ክፍለ ጊዜዎችን ያካሂዳል\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የመረጃ ደህንነት ቡድኑ በወር ከ 8  እስከ 12 ክፍለ ጊዜዎችን ያካሂዳል\nHypothesis: የደህንነት ቡድኑ ለወር በየቀኑ ክፍለ ጊዜዎችን ያካሂዳል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የመረጃ ደህንነት ቡድኑ በወር ከ 8  እስከ 12 ክፍለ ጊዜዎችን ያካሂዳል\nHypothesis: የደህንነት ቡድኑ በ አመት ብዙ ክፍለ ጊዜዎችን ያካሂዳል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሆኖም የመጀመሪያ ደረጃ ምህንድስና ቀደም ብሎ ተከናውኗል\nHypothesis: ምህንድስና የመጀመሪያ ህፍለ ጊዜ ነበረው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሆኖም የመጀመሪያ ደረጃ ምህንድስና ቀደም ብሎ ተከናውኗል\nHypothesis: ምህንድስና የተከናወነው በመጨረሻው ጊዜ ላይ ብቻ ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሆኖም የመጀመሪያ ደረጃ ምህንድስና ቀደም ብሎ ተከናውኗል\nHypothesis: ያለ ምንም ቅድመ ሁኔታ በስተመጨረስሻ ምህንድስና ሊወድቅ ይችላል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ስለዚህ የመንግስት ውሳኔ ሰጪዎች እና አስተዳዳሪዎች አዳዲስ የአስተሳሰብ መንገዶችን እየተከተሉ፣ የተለያዩ ግቦችን ማሳካት የሚቻልባቸውን መንገዶች በማጤን እና ውሳኔዎችን ለመምራት አዲስ መረጃን እየተጠቀሙ ነው\nHypothesis: የመንግስት ተወካዮች አካሄዳቸውን እየቀየሩ ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ስለዚህ የመንግስት ውሳኔ ሰጪዎች እና አስተዳዳሪዎች አዳዲስ የአስተሳሰብ መንገዶችን እየተከተሉ፣ የተለያዩ ግቦችን ማሳካት የሚቻልባቸውን መንገዶች በማጤን እና ውሳኔዎችን ለመምራት አዲስ መረጃን እየተጠቀሙ ነው\nHypothesis: የመንግስት ተወካዮች ለየት ባለ መንገድ በማሰብ ስልጣናቸውን ለመጨመር እየሞከሩ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ስለዚህ የመንግስት ውሳኔ ሰጪዎች እና አስተዳዳሪዎች አዳዲስ የአስተሳሰብ መንገዶችን እየተከተሉ፣ የተለያዩ ግቦችን ማሳካት የሚቻልባቸውን መንገዶች በማጤን እና ውሳኔዎችን ለመምራት አዲስ መረጃን እየተጠቀሙ ነው\nHypothesis: የመንግስት ተወካዮች አኗኗራቸውን መለወጥ አይፈልጉም\nLabel:",
+    "prediction": "እንደ አንድ ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው"
+  },
+  {
+    "prompt": "Premise: ከእንግሊዝኛ ቋንቋ ውጭ ለሚያነቡ ድንበኞች የጉዳይ ፋይሎች መተርጎም ሊኖርባቸው ይችላል\nHypothesis: የክስ ፋይሎች በእንግሊዝኛ ብቻ አንዲሆኑ ነው የተፈቀዱት\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከእንግሊዝኛ ቋንቋ ውጭ ለሚያነቡ ድንበኞች የጉዳይ ፋይሎች መተርጎም ሊኖርባቸው ይችላል\nHypothesis: የክስ ፋይሎቹ በቻይንኛ ወይም በሩሲያኛ ሊቀመጡ ይችላሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከእንግሊዝኛ ቋንቋ ውጭ ለሚያነቡ ድንበኞች የጉዳይ ፋይሎች መተርጎም ሊኖርባቸው ይችላል\nHypothesis: የክስ ፋይሎቹ  በሌሎች ቋንቋዎች ሊቀመጡ ይችላሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በአሁኑ ጊዜ በመካሄድ ላይ ያሉ ወይም የታቀዱ ሌሎች ጥረቶች የሚከተሉትን ያካትታሉ\nHypothesis: አብዛኛው ጥረታችን በስራ ላይ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በአሁኑ ጊዜ በመካሄድ ላይ ያሉ ወይም የታቀዱ ሌሎች ጥረቶች የሚከተሉትን ያካትታሉ\nHypothesis: ለወደፊት ያቀድነው ሌላ ነገር ምንም የለንም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በአሁኑ ጊዜ በመካሄድ ላይ ያሉ ወይም የታቀዱ ሌሎች ጥረቶች የሚከተሉትን ያካትታሉ\nHypothesis: የታቀደ ነገር አለን\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እነዚህን ምክኒያቶች በ አጭር ጊዜ ያካትቱ፣ ዋናውን የኮምፒውተር ፋይሎች መሰረዝ እና አስፈላጊ ሰነዶችን ማግኘት አለመቻሉን\nHypothesis: የኮምፒውተር ፋይሎቹን ከአይቢኤም ሰርዘዋል \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚህን ምክኒያቶች በ አጭር ጊዜ ያካትቱ፣ ዋናውን የኮምፒውተር ፋይሎች መሰረዝ እና አስፈላጊ ሰነዶችን ማግኘት አለመቻሉን\nHypothesis: ዋናውን የኮምፒውተር ፋይሎች ሰርዘዋችዋል\nLabel:",
+    "prediction": "C",
+    "answer": "entailment",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚህን ምክኒያቶች በ አጭር ጊዜ ያካትቱ፣ ዋናውን የኮምፒውተር ፋይሎች መሰረዝ እና አስፈላጊ ሰነዶችን ማግኘት አለመቻሉን\nHypothesis: ሁሉንም ዋና ፋይሎች ይዘዋል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል\nHypothesis: ተወካዩ ለአንድ ሰአት ጎበኘ\nLabel:",
+    "prediction": "premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል",
+    "answer": "neutral",
+    "raw_output": "premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል"
+  },
+  {
+    "prompt": "Premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል\nHypothesis: በተወካዩ ጉብኝት ነበር\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል\nHypothesis: ጉብኝት አላገኘንም\nLabel:",
+    "prediction": "premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል",
+    "answer": "contradiction",
+    "raw_output": "premise: ከዚያም የመጀመሪያውን ጉብኝት ያደረገው ተመሳሳይ ተወካይ ለጥያቄዎች መልስ ለመስጠት እና በጥያቄው ናሙና ውስጥ የተመለከቱትን ማንኛውንም ችግሮች ለመወያየት አዲሱን አገልግሎት አቅራቢ በድጋሚ ይጎበኛል"
+  },
+  {
+    "prompt": "Premise: ቁጠባ የሀብት ክምችት ላይ ብቻ ሳይሆን ሀብት ደግሞ የመቆጠብ ምርጫ ላይ ተጽእኖ ያሳድራል\nHypothesis: አንድ ሰው ይቆጥባል ወይም አይቆጥብም የሚለው ምርጫ በሀብቱ ይወሰናል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቁጠባ የሀብት ክምችት ላይ ብቻ ሳይሆን ሀብት ደግሞ የመቆጠብ ምርጫ ላይ ተጽእኖ ያሳድራል\nHypothesis: ሀብት እና ቁጠባ በምንም መልኩ አይገናኙም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቁጠባ የሀብት ክምችት ላይ ብቻ ሳይሆን ሀብት ደግሞ የመቆጠብ ምርጫ ላይ ተጽእኖ ያሳድራል\nHypothesis: ባለጸጋዎች ከገቢያቸው ከፍተኛውን ድርሻ የመቆጠብ እድላቸው ሰፊ ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ፣ አንድ ያጠናነው ድርጅት ኩባንያው አዳዲስ ንግዶችን በፍጥነት እንዲዋሃድ እና እያደገ የሚሄደውን የንግድ ፍላጎት ለማሟላት እንዲስተካከል የሚጠይቁ ሁለት ውህደት አጋጥሞታል\nHypothesis: ምንም እንኳን ሁለት ውህደቶች ቢኖሩም፣ ኩባንያው የኩባንያቸውን የስልጣን ተዋረድ እንደገና ማዋቀር አያስፈልግም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ፣ አንድ ያጠናነው ድርጅት ኩባንያው አዳዲስ ንግዶችን በፍጥነት እንዲዋሃድ እና እያደገ የሚሄደውን የንግድ ፍላጎት ለማሟላት እንዲስተካከል የሚጠይቁ ሁለት ውህደት አጋጥሞታል\nHypothesis: ሁለት ኩባንያዎችን እንደ አንድ ድርጅት ማዋሀድ እና እንደገና ማዋቀር የተመሰቃቀለ የስራ አካባቢን አስከትሏል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ፣ አንድ ያጠናነው ድርጅት ኩባንያው አዳዲስ ንግዶችን በፍጥነት እንዲዋሃድ እና እያደገ የሚሄደውን የንግድ ፍላጎት ለማሟላት እንዲስተካከል የሚጠይቁ ሁለት ውህደት አጋጥሞታል\nHypothesis: የሁለት ኩባንያ ውህደት  መርምረናል እና የንግድ ፍላጎታቸውን ለማሟላት በፍጥነት ማዋቀር ነበረብን\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ንድፉ፣ ጉዞው በትክክል መፈጸሙን ከማረጋገጡ በፊት ክፍያ ይፈቀዳል የሚል ስጋት ነበረን\nHypothesis: ክፍያው ረጂም ጊዜ እንደሚወስድ አውቀናል\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ንድፉ፣ ጉዞው በትክክል መፈጸሙን ከማረጋገጡ በፊት ክፍያ ይፈቀዳል የሚል ስጋት ነበረን\nHypothesis: ከመረጋገጡ በፊት ክፍያው ሊያልፍ እንደሚችል አስበን ነበር\nLabel:",
+    "prediction": "entaiment",
+    "answer": "entailment",
+    "raw_output": "entaiment"
+  },
+  {
+    "prompt": "Premise: ንድፉ፣ ጉዞው በትክክል መፈጸሙን ከማረጋገጡ በፊት ክፍያ ይፈቀዳል የሚል ስጋት ነበረን\nHypothesis: ክፍያው በጣም ቀድሞ ተልኮ እንጭበረበራለን ብለን አስበን ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ቴክኖሎጂ በነዚህ ድርጅቶች ውስጥ ካሉ የንግድ ሂደቶች ጋር በጣም የተዋሃደ ነው ምክንያቱም ቴክኖሎጂ እንደ መሳሪያ ብቻ ሳይሆን ለንግድ ስራ እንደ ማነቃቂያ ስለሚታይ ነው\nHypothesis: የላቀ የፕሮግራም አወጣጥ ሶፍትዌር ንግዶች ትኩረት ካደረጉባቸው ቁልፍ ቴክኖሎጂዎች አንዱ ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቴክኖሎጂ በነዚህ ድርጅቶች ውስጥ ካሉ የንግድ ሂደቶች ጋር በጣም የተዋሃደ ነው ምክንያቱም ቴክኖሎጂ እንደ መሳሪያ ብቻ ሳይሆን ለንግድ ስራ እንደ ማነቃቂያ ስለሚታይ ነው\nHypothesis: ቴክኖሎጂ መሣሪያ እንጂ የንግድ ሥራ አስማሚ አይደለም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቴክኖሎጂ በነዚህ ድርጅቶች ውስጥ ካሉ የንግድ ሂደቶች ጋር በጣም የተዋሃደ ነው ምክንያቱም ቴክኖሎጂ እንደ መሳሪያ ብቻ ሳይሆን ለንግድ ስራ እንደ ማነቃቂያ ስለሚታይ ነው\nHypothesis: እነዚህ ንግዶች በቴክኖሎጂ ላይ ትልቅ ትኩረት ይሰጣሉ\nLabel:",
+    "prediction": "entaiment",
+    "answer": "entailment",
+    "raw_output": "entaiment"
+  },
+  {
+    "prompt": "Premise: በፅሁፎቹ ውስጥ ብዙ ጊዜ የሚታዩ ሁለት ፅንሰ ሃሳቦች ለወደፊቱ ምርምርን ለማሳወቅ ጠቃሚ ሊሆኑ ይችላሉ\nHypothesis: ፅሁፎቹ ናሙናዎችን እንዴት እንደምንፈትሽ ሊለውጡ ይችላሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በፅሁፎቹ ውስጥ ብዙ ጊዜ የሚታዩ ሁለት ፅንሰ ሃሳቦች ለወደፊቱ ምርምርን ለማሳወቅ ጠቃሚ ሊሆኑ ይችላሉ\nHypothesis: ፅሁፎቹ የወደፊቱ ምርምርን ሊለውጡ ይችላሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በፅሁፎቹ ውስጥ ብዙ ጊዜ የሚታዩ ሁለት ፅንሰ ሃሳቦች ለወደፊቱ ምርምርን ለማሳወቅ ጠቃሚ ሊሆኑ ይችላሉ\nHypothesis: ምርምርን ከመቀየር አንፃር ምንም ነገር የለም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከሳጥኖች የተውጣጡ መስመሮች የሁሉንም የፖስታ መላኪያዎች ያዋሃዱ የደህንነት ደረጃወችን ያሳያሉ እና አልማዝ ያለባቸው መስመሮች ስራውን ወደ ሌላ አካል የማዛወር ስልታዊ ኪሳራዎችን (አሉታዊ ከሆነ) ያሳያሉ\nHypothesis: መስመሮቹ የፖስታ መላኪያዎች የደህንነት ደረጃ 10%  እንደሆነ ያሰላሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከሳጥኖች የተውጣጡ መስመሮች የሁሉንም የፖስታ መላኪያዎች ያዋሃዱ የደህንነት ደረጃወችን ያሳያሉ እና አልማዝ ያለባቸው መስመሮች ስራውን ወደ ሌላ አካል የማዛወር ስልታዊ ኪሳራዎችን (አሉታዊ ከሆነ) ያሳያሉ\nHypothesis: መስመሮቹ ከመንገድ ውጭ ሌላ ነገር አያሳዩም\nLabel:",
+    "prediction": "እንደ አንድ ነገር ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነ",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነ"
+  },
+  {
+    "prompt": "Premise: ከሳጥኖች የተውጣጡ መስመሮች የሁሉንም የፖስታ መላኪያዎች ያዋሃዱ የደህንነት ደረጃወችን ያሳያሉ እና አልማዝ ያለባቸው መስመሮች ስራውን ወደ ሌላ አካል የማዛወር ስልታዊ ኪሳራዎችን (አሉታዊ ከሆነ) ያሳያሉ\nHypothesis: መስመሮቹ በሁሉም የፖስታ መላኪያዎች ውስጥ ምን ያህል ደህንነት እንዳለ ያሳያሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በዚህ የአደጋ ግምገማ መሰረት፣ ሴንተርሊንክ ተጠቃሚዎችን እና አሰሪዎችን በገቢ ሪፖርት አቀራረብ መስፈርቶች ላይ ለማስተማር ያለመ ልዩ ልዩ የመከላከያ ስልቶችን አዘጋጅቷል\nHypothesis: ሴንተርሊንክ ችግሩን እንዴት መፍታት እንዳለበት አያውቅም ነበር\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በዚህ የአደጋ ግምገማ መሰረት፣ ሴንተርሊንክ ተጠቃሚዎችን እና አሰሪዎችን በገቢ ሪፖርት አቀራረብ መስፈርቶች ላይ ለማስተማር ያለመ ልዩ ልዩ የመከላከያ ስልቶችን አዘጋጅቷል\nHypothesis: መንግስት በሽተት ብዙ ገንዘብ እያጣ ስለነበረ ሴንተርሊንክ ሰዎች ገቢን እንዴት ሪፖርት ማድረግ እንደሚችሉ ለማስተማር  ብዙ ስልቶች ነበሩት\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዚህ የአደጋ ግምገማ መሰረት፣ ሴንተርሊንክ ተጠቃሚዎችን እና አሰሪዎችን በገቢ ሪፖርት አቀራረብ መስፈርቶች ላይ ለማስተማር ያለመ ልዩ ልዩ የመከላከያ ስልቶችን አዘጋጅቷል\nHypothesis: ሴንተርሊንክ ሰዎች እንዴት ገቢን ሪፖርት ማድረግ እንደሚችሉ ለማስተማር ብዙ ስልቶች ነበሩት\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ ድርጅቶቹ ብዙ ወጪ የሚጠይቁ የመዋዕለ ንዋይ ፍሰት በማምረቻ ትጥቆች እና መሳሪያዎች ላይ ከማድረጋቸው በፊት አብነትን ለማሳያ ደረጃ እንዲጠቀሙ አስችሏል\nHypothesis: ከዚያም ንድፉ እንዴት እንደሚሰራ ማሳየት ይችላሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ ድርጅቶቹ ብዙ ወጪ የሚጠይቁ የመዋዕለ ንዋይ ፍሰት በማምረቻ ትጥቆች እና መሳሪያዎች ላይ ከማድረጋቸው በፊት አብነትን ለማሳያ ደረጃ እንዲጠቀሙ አስችሏል\nHypothesis: አዳዲስ ፋብሪካዎችን መገንባት ብልህነት እንዳልሆነ ለኩባንያው ሊያሳዩ ይችላሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ይህ ድርጅቶቹ ብዙ ወጪ የሚጠይቁ የመዋዕለ ንዋይ ፍሰት በማምረቻ ትጥቆች እና መሳሪያዎች ላይ ከማድረጋቸው በፊት አብነትን ለማሳያ ደረጃ እንዲጠቀሙ አስችሏል\nHypothesis: የመዋለ ነዋይ ማፍሰስ ተፅእኖ እንዴት ማሳየት እንደሚችሉ ምንም ሀሳብ አልነበራቸውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የደቡብ ካሮላይና የትብብር ጥረት ለቀጣዩ ዓመት ሌላ ስኬት አስገኝቷል\nHypothesis: በደቡብ ካሮላይና ውስጥ ማንም ሰው አብሮ አልሰራም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የደቡብ ካሮላይና የትብብር ጥረት ለቀጣዩ ዓመት ሌላ ስኬት አስገኝቷል\nHypothesis: ኤስ ሲ አብረው ሠርተዋል\nLabel:",
+    "prediction": "entailement",
+    "answer": "entailment",
+    "raw_output": "entailement"
+  },
+  {
+    "prompt": "Premise: የደቡብ ካሮላይና የትብብር ጥረት ለቀጣዩ ዓመት ሌላ ስኬት አስገኝቷል\nHypothesis: በደቡብ ካሮላይና ያሉ ዲሞክራቶች እና ሪፐብሊካኖች አብረው እየሰሩ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እንደ ቦርዱ ባለስልጣን የቦርዱ ክፍል 605(ለ) የምስክር ወረቀቶች ለአነስተኛ ንግድ አስተዳደር (SBA) የጥብቅና ዋና አማካሪ ለየብቻ አልተሰጡም\nHypothesis: ቦርዱ ለኤስቢኤ የምስክር ወረቀት SBA አልሰጠም እና ያንን ለገምጋሚው ቢሮ ተዉት\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደ ቦርዱ ባለስልጣን የቦርዱ ክፍል 605(ለ) የምስክር ወረቀቶች ለአነስተኛ ንግድ አስተዳደር (SBA) የጥብቅና ዋና አማካሪ ለየብቻ አልተሰጡም\nHypothesis: ቦርዱ ለSBA ምስክር ወረቀቶች አልሰጠም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደ ቦርዱ ባለስልጣን የቦርዱ ክፍል 605(ለ) የምስክር ወረቀቶች ለአነስተኛ ንግድ አስተዳደር (SBA) የጥብቅና ዋና አማካሪ ለየብቻ አልተሰጡም\nHypothesis: ቦርዱ የSBA የምስክር ወረቀቶች  አንድ ጊዜ ለሚጠይቅ ሰው ይሰጣል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሆቴል እና የተወሰኑ ሌሎች ክፍያዎች ሲገጣጠሙ ትክክለኛው ጉዞ ማረጋገጫ ይደረጋል\nHypothesis: አብዛኛዎቹ የሀገር ውስጥ ሆቴሎች የክሬዲት ካርድ ክፍያዎችን ይቀበላሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ሆቴል እና የተወሰኑ ሌሎች ክፍያዎች ሲገጣጠሙ ትክክለኛው ጉዞ ማረጋገጫ ይደረጋል\nHypothesis: ጉዞው ራሱ የሆቴል ክፍያዎችን በመጠቀም ይረጋገጣል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሆቴል እና የተወሰኑ ሌሎች ክፍያዎች ሲገጣጠሙ ትክክለኛው ጉዞ ማረጋገጫ ይደረጋል\nHypothesis: ጉዞ በትክክል መኖሩ ወይም አለመኖሩን ለማረጋገጥ ምንም መንገድ የለም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ፣ የጎበኘነው አንድ የክልል ዋና ከተማ ከ600 በላይ የሶፍትዌር ኩባንያዎች መኖሪያ ነው\nHypothesis: ዋና ከተሞች የሶፍትዌር ኩባንያዎች ምርጥ ቦታዎች ናቸው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ፣ የጎበኘነው አንድ የክልል ዋና ከተማ ከ600 በላይ የሶፍትዌር ኩባንያዎች መኖሪያ ነው\nHypothesis: አንድ ዋና ከተማ ብዙ የሶፍትዌር ኩባንያዎች አሉት\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ለምሳሌ፣ የጎበኘነው አንድ የክልል ዋና ከተማ ከ600 በላይ የሶፍትዌር ኩባንያዎች መኖሪያ ነው\nHypothesis: የሶፍትዌር ኩባንያዎች በሕጋዊ ምክንያቶች ዋና ከተማወች ላይ ላለመገኘት ይሞክራሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ውጤታማነትን በመለካት፣ ፍጹምነት ሊደረስበት አይችልም\nHypothesis: በቂ ጥረት ካደረግክ ፍፁም መሆን ትችላለህ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ውጤታማነትን በመለካት፣ ፍጹምነት ሊደረስበት አይችልም\nHypothesis:  ፍፁም መሆን ጭራሽ አትችልም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ውጤታማነትን በመለካት፣ ፍጹምነት ሊደረስበት አይችልም\nHypothesis: ፍፁም መሆን አትችልም ምክንያቱም ሁላችንም ጥልቅ ጉድለት ያለብን ሰዎች ነን\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ለሀምዚ እና ሚህዳርን በ2000 ቤቱን ያከራየው አብሯቸው የሚኖረው ግለሰብ ህግ አክባሪና ከፖሊስ እና   FBI ጋር ራቅ ያለ ቀረቤታ ያለው ነው\nHypothesis: ሃዝሚ እና ሚህዳር ቤት ገዝተው ነበር እና ከማንም ጋር ምንም ግንኙነት አልነበራቸውም ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለሀምዚ እና ሚህዳርን በ2000 ቤቱን ያከራየው አብሯቸው የሚኖረው ግለሰብ ህግ አክባሪና ከፖሊስ እና   FBI ጋር ራቅ ያለ ቀረቤታ ያለው ነው\nHypothesis: ሃዝሚ እና ሚህዳር ለሙሉ አመቱ ቤት ተከራዩ በቀን $500 \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ለሀምዚ እና ሚህዳርን በ2000 ቤቱን ያከራየው አብሯቸው የሚኖረው ግለሰብ ህግ አክባሪና ከፖሊስ እና   FBI ጋር ራቅ ያለ ቀረቤታ ያለው ነው\nHypothesis: ሃዝሚ እና ሚህዳር ቤት ተከራዩ \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ለቦስኒያ ጉዞአቸው የሳውዲ አልቃይዳ አባል የሆነውን የኢንተለጀንስ ዘገባ፣ ኦክቶበር 3፣ 2001 ይመልከቱ\nHypothesis: በ 2001 የአልቃይዳው አባል ወደ ቦስኒያ 18 ጊዜ ተጉዞ ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለቦስኒያ ጉዞአቸው የሳውዲ አልቃይዳ አባል የሆነውን የኢንተለጀንስ ዘገባ፣ ኦክቶበር 3፣ 2001 ይመልከቱ\nHypothesis:  የአልቃይዳው አባል ወደ ቦስኒያ ተጉዞ ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለቦስኒያ ጉዞአቸው የሳውዲ አልቃይዳ አባል የሆነውን የኢንተለጀንስ ዘገባ፣ ኦክቶበር 3፣ 2001 ይመልከቱ\nHypothesis:  የአልቃይዳው አባል ወደ ቦስኒያ ስለመሄዱ ምንም አይነት ማረጋገጫ የለም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ጄን ለሚህዳር ፍለጋ የተመደበውን የኒውዮርክ ወኪል ተወካዩ የFISA  መረጃን እንዴት መያዝ እንዳለበት የተረዳውን የ እውቅና ቅጽ እንዲፈርም ጠየቀ\nHypothesis: ጄን የ FISA እውቅና ቅጽ በፌደራል ዳኛ እንዲፈርም ጠይቆ ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ጄን ለሚህዳር ፍለጋ የተመደበውን የኒውዮርክ ወኪል ተወካዩ የFISA  መረጃን እንዴት መያዝ እንዳለበት የተረዳውን የ እውቅና ቅጽ እንዲፈርም ጠየቀ\nHypothesis: ጄን የ FISA እውቅና ቅጽ  እንዲፈርም ጠይቆ ነበር\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ጄን ለሚህዳር ፍለጋ የተመደበውን የኒውዮርክ ወኪል ተወካዩ የFISA  መረጃን እንዴት መያዝ እንዳለበት የተረዳውን የ እውቅና ቅጽ እንዲፈርም ጠየቀ\nHypothesis: ጄን ምንም አይነት የFISA እውቅና አያስፈልግም ነበር ብሏል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከትክክለኛው የፍተሻ ማጣሪያ ጋር ተያያዥነት ያለውን ብቸኛው የደህንነት ደረጃ በተመለከተ ስለ ማንኛቸውም ምንም የተለየ ነገር የለም\nHypothesis: በፍተሻ ማጣራት ወቅት አስደንጋጭ ማስረጃዎች ተገኝተዋል\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ከትክክለኛው የፍተሻ ማጣሪያ ጋር ተያያዥነት ያለውን ብቸኛው የደህንነት ደረጃ በተመለከተ ስለ ማንኛቸውም ምንም የተለየ ነገር የለም\nHypothesis: የፍተሻ ማጣሪያዎች ሙሉ በሙሉ የተመረኮዘው የጉምሩክ ወኪሉ የማጣሪያ ሥራውን በሚያከናውንበት ውስጣዊ ግንዛቤ ላይ ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከትክክለኛው የፍተሻ ማጣሪያ ጋር ተያያዥነት ያለውን ብቸኛው የደህንነት ደረጃ በተመለከተ ስለ ማንኛቸውም ምንም የተለየ ነገር የለም\nHypothesis: የፍተሻ ማጣራቱ በእነሱ ላይ ምንም አይነት ማስረጃ ማግኘት አልቻለም\nLabel:",
+    "prediction": "entaiment",
+    "answer": "entailment",
+    "raw_output": "entaiment"
+  },
+  {
+    "prompt": "Premise: ካላድ ሁለተኛ እትም አቅርቧል፣ ማለትም ሦስቱም አብረው ወደ ካራቺ ተጉዘዋል\nHypothesis: ካላድ ስለ ሶስቱ ምንም የሚያውቀው ነገር እንደሌለ ተናግሯል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ካላድ ሁለተኛ እትም አቅርቧል፣ ማለትም ሦስቱም አብረው ወደ ካራቺ ተጉዘዋል\nHypothesis: ካላድ ሶስቱ አብረው መጓዝ ይችሉ እንደነበር ተናግሯል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ካላድ ሁለተኛ እትም አቅርቧል፣ ማለትም ሦስቱም አብረው ወደ ካራቺ ተጉዘዋል\nHypothesis: ካላድ በጥቅምት ወር ሦስቱ ወደ ካራቺ አብረው የሄዱት 50% ዕድል እንደነበራቸው ተናግሯል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የኢንተለጀንስ ዘገባ፣ የቢነልሺብ ምርመራ፣ ጥቅምት 1፣ 2002\nHypothesis: ቢናልሺብህ በFBI ግብረ ሃይል ተጠየቆ ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የኢንተለጀንስ ዘገባ፣ የቢነልሺብ ምርመራ፣ ጥቅምት 1፣ 2002\nHypothesis: ቢናልሺብህ በ2002 ተጠየቆ ነበር\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የኢንተለጀንስ ዘገባ፣ የቢነልሺብ ምርመራ፣ ጥቅምት 1፣ 2002\nHypothesis: ቢነልሺብ በጭራሽ አልተነገረውም ነበር እና ጠፋ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሚህዳር በኒውዮርክ የCIA-FBI ስብሰባ ከተጠናቀቀ ከሁለት ቀናት በኋላ አዲስ የU.S.  ቪዛ ተቀበለ\nHypothesis: ሚህዳር ወደ አገሩ ለመግባት የአሜሪካ ቪዛ ነበረው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሚህዳር በኒውዮርክ የCIA-FBI ስብሰባ ከተጠናቀቀ ከሁለት ቀናት በኋላ አዲስ የU.S.  ቪዛ ተቀበለ\nHypothesis: ሚህዳር ቪዛ ስለማያገኝ ወደ አሜሪካ መጥቶ አያውቅም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሚህዳር በኒውዮርክ የCIA-FBI ስብሰባ ከተጠናቀቀ ከሁለት ቀናት በኋላ አዲስ የU.S.  ቪዛ ተቀበለ\nHypothesis: ሚህዳር ስጋት ስላልነበረው ቪዛ ተሰጥቶታል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የሁለት አመት ምርመራ ቢደረግም, FBI የስራ ባልደረባውን ማግኘት ወይም እውነተኛ ማንነቱን ማወቅ አልቻለም\nHypothesis: በ 2001 ከፍሎሪዳ ከወጣ በኋላ ኤፍቢአይ (FBI)  ግለሰቡን ማግኘት አልቻለም\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የሁለት አመት ምርመራ ቢደረግም, FBI የስራ ባልደረባውን ማግኘት ወይም እውነተኛ ማንነቱን ማወቅ አልቻለም\nHypothesis: ኤፍቢአይ (FBI)  ሰውዬው ማን እንደነበር ማወቅ አልቻለም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የሁለት አመት ምርመራ ቢደረግም, FBI የስራ ባልደረባውን ማግኘት ወይም እውነተኛ ማንነቱን ማወቅ አልቻለም\nHypothesis: ኤፍቢአይ (FBI)  ማን እንደነበር ደረሰበት እና እስር ቤት ወረወረው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እንደ አሜሪካን 11 ፣ በአውሮፕላኑ የመጨረሻው መደበኛ ግንኙነት በ8:13 A.M. ነበር\nHypothesis: ከአሜሪካ 11 የወጣ ንግግር ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደ አሜሪካን 11 ፣ በአውሮፕላኑ የመጨረሻው መደበኛ ግንኙነት በ8:13 A.M. ነበር\nHypothesis: በየ 5 ደቂቃው ከአሜሪካው 11 ጋር ንግግር ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እንደ አሜሪካን 11 ፣ በአውሮፕላኑ የመጨረሻው መደበኛ ግንኙነት በ8:13 A.M. ነበር\nHypothesis: በአሜሪካ 11 ምንም አይነት ስርጭት አልነበረም \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እሱን ለማግኘት ከጀርመን መንግስት ፈጣን እና በጣም ጠቃሚ ትቭርን የሚጠይቅ ነበር፣ይህም ለማግኘት አስቸጋሪ ሊሆን ይችል ነበር\nHypothesis: ምርመራው ከተጠናቀቀ የሶስት ሰዎች መሸሸጊያ ቦታ ሊታወቅ ይችላል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እሱን ለማግኘት ከጀርመን መንግስት ፈጣን እና በጣም ጠቃሚ ትቭርን የሚጠይቅ ነበር፣ይህም ለማግኘት አስቸጋሪ ሊሆን ይችል ነበር\nHypothesis: የጀርመን መንግሥት ፈጣን እና ጥልቅ ምርመራ ለማድረግ ተቸግሮ ሊሆን ይችላል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እሱን ለማግኘት ከጀርመን መንግስት ፈጣን እና በጣም ጠቃሚ ትቭርን የሚጠይቅ ነበር፣ይህም ለማግኘት አስቸጋሪ ሊሆን ይችል ነበር\nHypothesis: ምርመራው መንግሥት ለማካሄድ በጣም ተራ እና ቀላል  ይሆናል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚህ ችሎታዎች በቂ አልነበሩም፣ ነገር ግን እነሱን ለማስፋት ወይም ለማሻሻል ብዙም አልተሰራም\nHypothesis: የክትትል ፕሮግራማቸውን ብዙም አልቀየሩም\nLabel:",
+    "prediction": "entailement",
+    "answer": "neutral",
+    "raw_output": "entailement"
+  },
+  {
+    "prompt": "Premise: እነዚህ ችሎታዎች በቂ አልነበሩም፣ ነገር ግን እነሱን ለማስፋት ወይም ለማሻሻል ብዙም አልተሰራም\nHypothesis: ነገሮችን ለመለወጥ ብዙም አልሰሩም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እነዚህ ችሎታዎች በቂ አልነበሩም፣ ነገር ግን እነሱን ለማስፋት ወይም ለማሻሻል ብዙም አልተሰራም\nHypothesis: ሁሉንም ነገር ለማስተካከል ብዙ ጥረት አድርገዋል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የተንታኙ ኤሌክትሮኒክ ደብዳቤ ግን በመረጃ መጋራት እና የወንጀል ወኪሎች በስለላ ክፍሎች የሚሰበሰቡትን መረጃ አጠቃቀም የሚቆጣጠሩ ህጎችን በተመለከተ ሰፊ ማስጠንቀቂያዎችን እና የህግ እንቅፋቶችን እያደናገረች እንደነበረ ያሳያል\nHypothesis: ተንታኙ ክሪስታል-ግልጽ የሆነ ትንታኔ አቅርበዋል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የተንታኙ ኤሌክትሮኒክ ደብዳቤ ግን በመረጃ መጋራት እና የወንጀል ወኪሎች በስለላ ክፍሎች የሚሰበሰቡትን መረጃ አጠቃቀም የሚቆጣጠሩ ህጎችን በተመለከተ ሰፊ ማስጠንቀቂያዎችን እና የህግ እንቅፋቶችን እያደናገረች እንደነበረ ያሳያል\nHypothesis: ተንታኙ በብዙ ነገሮች ላይ ግልጽ አልነበረም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የተንታኙ ኤሌክትሮኒክ ደብዳቤ ግን በመረጃ መጋራት እና የወንጀል ወኪሎች በስለላ ክፍሎች የሚሰበሰቡትን መረጃ አጠቃቀም የሚቆጣጠሩ ህጎችን በተመለከተ ሰፊ ማስጠንቀቂያዎችን እና የህግ እንቅፋቶችን እያደናገረች እንደነበረ ያሳያል\nHypothesis: የተንታኙ ዘገባ በጣም የተመሰቃቀለ ስለነበር ማንም ሊያነበው አልቻለም\nLabel:",
+    "prediction": "እንደ አንድ ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው",
+    "answer": "neutral",
+    "raw_output": "እንደ አንድ ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው ነው"
+  },
+  {
+    "prompt": "Premise: አንዳንድ መኮንኖች ሰዎችን በደረጃው በኩል ለማስወጣት  ሌሎቹ ደግሞ በ አደባባዪ ፣ በህዝብ መሰብሰቢያ እና በመንገዱ ሚወጡትን ለማፋጠን ተመድበው ነበር\nHypothesis: መኮንኖች የየራሳቸውን ስራ አግኝተዋል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አንዳንድ መኮንኖች ሰዎችን በደረጃው በኩል ለማስወጣት  ሌሎቹ ደግሞ በ አደባባዪ ፣ በህዝብ መሰብሰቢያ እና በመንገዱ ሚወጡትን ለማፋጠን ተመድበው ነበር\nHypothesis: መኮንኖች በተፈለጉበት ቦታ ይሄዳሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አንዳንድ መኮንኖች ሰዎችን በደረጃው በኩል ለማስወጣት  ሌሎቹ ደግሞ በ አደባባዪ ፣ በህዝብ መሰብሰቢያ እና በመንገዱ ሚወጡትን ለማፋጠን ተመድበው ነበር\nHypothesis: መኮንኖቹ የተመደቡት  የስራ ልምዳቸው ላይ በመመስረት ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በሴፕቴምበር 9፣ ከአፍጋኒስታን አስገራሚ ዜና ደረሰ\nHypothesis: ከአፍጋኒስታን ዜና አግኝተናል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በሴፕቴምበር 9፣ ከአፍጋኒስታን አስገራሚ ዜና ደረሰ\nHypothesis: ከአፍጋኒስታን እስከ ጥቅምት ድረስ ምንም ነገር አልሰማንም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በሴፕቴምበር 9፣ ከአፍጋኒስታን አስገራሚ ዜና ደረሰ\nHypothesis: በሴፕቴምበር 9 ሊደርስ ስላለው ጥቃት ተነግሮናል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የመግባባት አለመቻል በአለም ንግድ ማእከል፣ፔንታጎን እና ሱመርሴት አውራጃ ፔንስልቬንያ፣የብልሽት ቦታዎች፣በርካታ ወኪል ድርጅቶች እና በበርካታ ገዥወች ምላሽ የሰጡበት ወሳኝ ክፍል ነበር\nHypothesis: ግንኙነቱ በ9/11 ጥሩ ሰርቷል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የመግባባት አለመቻል በአለም ንግድ ማእከል፣ፔንታጎን እና ሱመርሴት አውራጃ ፔንስልቬንያ፣የብልሽት ቦታዎች፣በርካታ ወኪል ድርጅቶች እና በበርካታ ገዥወች ምላሽ የሰጡበት ወሳኝ ክፍል ነበር\nHypothesis: በዓለም ንግድ ማእከል ሰዎች ለመግባባት ተቸግረው ነበር ምክንያቱም መብራት ስለጠፋ እና የስልክ መስመሮች ስለቆሙ ነው\nLabel:",
+    "prediction": "አንድ ነገር አይደለም",
+    "answer": "neutral",
+    "raw_output": "አንድ ነገር አይደለም"
+  },
+  {
+    "prompt": "Premise: የመግባባት አለመቻል በአለም ንግድ ማእከል፣ፔንታጎን እና ሱመርሴት አውራጃ ፔንስልቬንያ፣የብልሽት ቦታዎች፣በርካታ ወኪል ድርጅቶች እና በበርካታ ገዥወች ምላሽ የሰጡበት ወሳኝ ክፍል ነበር\nHypothesis: በአለም ንግድ ማእከል ሰዎች ለመግባባት ተቸግረው ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በቀላሉ ከሚገኙ የመረጃ ቋቶች ዉስጥ የመንጃ ፍቃዱን፣ የመኪና ምዝገባውን እና የስልክ ዝርዝሩን ማግኘት ይቻል ነበር\nHypothesis: መርማሪዎች ሙያዊ የመረጃ ቋቶችን ለማግኘትም ጠይቀዋል\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በቀላሉ ከሚገኙ የመረጃ ቋቶች ዉስጥ የመንጃ ፍቃዱን፣ የመኪና ምዝገባውን እና የስልክ ዝርዝሩን ማግኘት ይቻል ነበር\nHypothesis: ከነባር የመረጃ ቋቶች ብዙ አይነት መረጃዎች ተገኝተዋል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በቀላሉ ከሚገኙ የመረጃ ቋቶች ዉስጥ የመንጃ ፍቃዱን፣ የመኪና ምዝገባውን እና የስልክ ዝርዝሩን ማግኘት ይቻል ነበር\nHypothesis: ነባር ምንጮችን በመጠቀም ስለ ርዕሰ ጉዳዩ ምንም አይነት መረጃ ለማግኘት ምንም መንገድ አልነበረም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በጠቅላላው ግብይቱ ላይ ጥርጣሬ እንዳላቸው በመግለጽ አስተዳዳሪው ራሳቸውን ከሃዝሚ እና ሚህዳር አገለሉ፣ ነገር ግን የሚፈልጉትን እርዳታ ከማግኘታቸው በፊት አልነበረም\nHypothesis: አስተዳዳሪው ወዲያውኑ ባለሥልጣኖችን አነጋገረ እና በዚህ ጉዳይ ላይ ለመርዳት ፈቃደኛ አልሆነም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በጠቅላላው ግብይቱ ላይ ጥርጣሬ እንዳላቸው በመግለጽ አስተዳዳሪው ራሳቸውን ከሃዝሚ እና ሚህዳር አገለሉ፣ ነገር ግን የሚፈልጉትን እርዳታ ከማግኘታቸው በፊት አልነበረም\nHypothesis: አስተዳዳሪው ቅር ቢላቸውም እርዳታ ሰጡ\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በጠቅላላው ግብይቱ ላይ ጥርጣሬ እንዳላቸው በመግለጽ አስተዳዳሪው ራሳቸውን ከሃዝሚ እና ሚህዳር አገለሉ፣ ነገር ግን የሚፈልጉትን እርዳታ ከማግኘታቸው በፊት አልነበረም\nHypothesis: እርዳታው ጥሬ ገንዘብ እና የጉዞ ሰነዶች ማግኘትን ያካተተ ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በ 2003 እነዚህ ስያሜዎች ተወግደዋል; ሁሉም ዓለም አቀፍ የሽብርተኝነት ጉዳዮች አሁን ተመሳሳይ ስያሜ አግኝተዋል፣ 315\nHypothesis: ሁሉም የሽብርተኝነት ጉዳዮች ከፍተኛ አስፈላጊነት ተሰጥቷቸዋል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በ 2003 እነዚህ ስያሜዎች ተወግደዋል; ሁሉም ዓለም አቀፍ የሽብርተኝነት ጉዳዮች አሁን ተመሳሳይ ስያሜ አግኝተዋል፣ 315\nHypothesis: ሁሉም የሽብርተኝነት ጉዳዮች ተመሳሳይ መለያ ያገኛሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በ 2003 እነዚህ ስያሜዎች ተወግደዋል; ሁሉም ዓለም አቀፍ የሽብርተኝነት ጉዳዮች አሁን ተመሳሳይ ስያሜ አግኝተዋል፣ 315\nHypothesis: እያንዳንዱ የሽብርተኝነት ጉዳይ ራሱን ችሎ ይገመገማል እና ደረጃ ይሰጠዋል\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የደቡብ ግንብ መደርመስን የተመለከቱት እኚህ መኮንን የመልቀቂያ መመሪያውን በሰሜን ታወር ላሉ ESU ክፍሎች አሳውቀዋል\nHypothesis: ደቡብ ግንብ ከተደረመሰ በኋላ ማንም ሰው በሰሜን ግንብ አልቀረም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የደቡብ ግንብ መደርመስን የተመለከቱት እኚህ መኮንን የመልቀቂያ መመሪያውን በሰሜን ታወር ላሉ ESU ክፍሎች አሳውቀዋል\nHypothesis: ባለሥልጣኑ በሰሜን ታወር ውስጥ ካሉ የESU ክፍሎች ጋር ከመነጋገሩ 30 ደቂቃ በፊት የደቡብ ግንብ ፈርሷል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የደቡብ ግንብ መደርመስን የተመለከቱት እኚህ መኮንን የመልቀቂያ መመሪያውን በሰሜን ታወር ላሉ ESU ክፍሎች አሳውቀዋል\nHypothesis: ባለሥልጣኑ የደቡብ ግንብ መደርመስን አይቷል\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ኢንዲያናፖሊስ በእውነቱ ብዙ ተዋናዮች ከሚሰሩባቸው ጥሩ ቦታዎች አንዱ ነው\nHypothesis: ተዋናዮች ኢንዲያናፖሊስን ይወዱታል ምክንያቱም እዚያ ባሉ ሁሉም መልማይ ወኪሎች ምክንያት\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ኢንዲያናፖሊስ በእውነቱ ብዙ ተዋናዮች ከሚሰሩባቸው ጥሩ ቦታዎች አንዱ ነው\nHypothesis: ተዋናይ ከሆንክ ወደ ኢንዲያናፖሊስ ለመዛወር ማሰብ አለብህ\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ኢንዲያናፖሊስ በእውነቱ ብዙ ተዋናዮች ከሚሰሩባቸው ጥሩ ቦታዎች አንዱ ነው\nHypothesis: በአብዛኛው የቴክኖሎጂ ከተማ ስለሆነች በፊልም እና በቲያትር ንግድ ውስጥ ከሆንክ ኢንዲያናፖሊስ ውስጥ ሥራ ማግኘት ከባድ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በቀን 24 ሰዓት፣ በሳምንት 7 ቀናት በቅድመ መከላከል መረጃ ምንጭ ማእከል በኩል እና amp በስልክ እርዳታ እናቀርባለን። የወላጅ እርዳታ መስመር\nHypothesis: ሰዎች እኛን ማግኘት የሚችሉት በፖስታ ወይም በኢሜል ብቻ ነው\nLabel:",
+    "prediction": "ተቃውሞ ነው",
+    "answer": "contradiction",
+    "raw_output": "ተቃውሞ ነው"
+  },
+  {
+    "prompt": "Premise: በቀን 24 ሰዓት፣ በሳምንት 7 ቀናት በቅድመ መከላከል መረጃ ምንጭ ማእከል በኩል እና amp በስልክ እርዳታ እናቀርባለን። የወላጅ እርዳታ መስመር\nHypothesis: በቀኑ በማንኛውም ሰዓት በስልክ መገኘት እንችላለን\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በቀን 24 ሰዓት፣ በሳምንት 7 ቀናት በቅድመ መከላከል መረጃ ምንጭ ማእከል በኩል እና amp በስልክ እርዳታ እናቀርባለን። የወላጅ እርዳታ መስመር\nHypothesis: በየሰኞ እና አርብ ከመቶ በላይ ጥሪዎች ይደርሱናል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እነዚህ ሳጥኖች ሁሉም ሌሎቹ ስጦታዎች ከተከፈቱ በኋላ በማሸጊያዎቻቸው ውስጥ ይቀራሉ\nHypothesis: እነዚህ ሳጥኖች አደገኛ ቦምቦችን ይይዛሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚህ ሳጥኖች ሁሉም ሌሎቹ ስጦታዎች ከተከፈቱ በኋላ በማሸጊያዎቻቸው ውስጥ ይቀራሉ\nHypothesis: እነዚህ ሳጥኖች ከሌሎቹ ስጦታዎች በፊት ይከፈታሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እነዚህ ሳጥኖች ሁሉም ሌሎቹ ስጦታዎች ከተከፈቱ በኋላ በማሸጊያዎቻቸው ውስጥ ይቀራሉ\nHypothesis: እነዚህ ሳጥኖች ለተወሰነ ጊዜ ሳይከፈቱ ይቆያሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ዋጋችንን ዝቅ ካደረግን፣ ይህንን ተልዕኮ ለማሳካት እንዲረዳን ወደ እርስዎ መተን፣ የኛ ታዳሚ አባላት፣ ትንሽ አስተዋፅዖ እንዲሰጡን መጠየቅ አለብን\nHypothesis: የቲኬታችንን ዋጋ ከ $10 በታች ለማድረግ፣ ሁሉም ታዳሚ አባሎቻችን $25  እንዲያዋጡ እንፈልጋለን\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ዋጋችንን ዝቅ ካደረግን፣ ይህንን ተልዕኮ ለማሳካት እንዲረዳን ወደ እርስዎ መተን፣ የኛ ታዳሚ አባላት፣ ትንሽ አስተዋፅዖ እንዲሰጡን መጠየቅ አለብን\nHypothesis: ያለእርስዎ ገንዘብ እኛ የእውነት ከፈለግን ዋጋችንን ዝቅ ማድረግ እንችላለን ነገርግን አለቃችን ምቾቱን ይወዳል\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ዋጋችንን ዝቅ ካደረግን፣ ይህንን ተልዕኮ ለማሳካት እንዲረዳን ወደ እርስዎ መተን፣ የኛ ታዳሚ አባላት፣ ትንሽ አስተዋፅዖ እንዲሰጡን መጠየቅ አለብን\nHypothesis: የእርስዎ አስተዋጾዎች ዋጋን ዝቅ ለማድረግ ረድተውናል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 00 ወደ 400 ለሚጠጉ የኢንዲያናፖሊስ አካባቢ ልጆች መመሪያ፣ ማበረታቻ እና ፈቃድ እንድንሰጥ ረድቶናል\nHypothesis: ለቸር ለገሳወቻችን ምስጋና ይግባቸውና ለኢንዲያናፖሊስ ወላጅ አልባ ህፃናት ኮንሰርት እንድትሰራ ቤዮንሴን መጋበዝ ቻልን\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: 00 ወደ 400 ለሚጠጉ የኢንዲያናፖሊስ አካባቢ ልጆች መመሪያ፣ ማበረታቻ እና ፈቃድ እንድንሰጥ ረድቶናል\nHypothesis: ለልጆቹ የገና ድግስ እንደምናደርግ ተስፋ አድርገን ነበር ነገርግን ምንም ልናደርግላቸው አልቻልንም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: 00 ወደ 400 ለሚጠጉ የኢንዲያናፖሊስ አካባቢ ልጆች መመሪያ፣ ማበረታቻ እና ፈቃድ እንድንሰጥ ረድቶናል\nHypothesis: ብዙ የኢንዲያናፖሊስ ልጆችን መርዳት ችለናል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: መጀመሪያ ላይ ግለሰቦች ዓመታዊ ያልተገደበ $1,000 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ክበብ፣ ወይም $500 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ተባባሪዎች ስጦታ በማድረግ መሳተፍ ይችላሉ\nHypothesis: ግለሰቦች የ $50 ትንሽ እርዳታ ካደረጉ በኋላ መሳተፍ ይችላሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: መጀመሪያ ላይ ግለሰቦች ዓመታዊ ያልተገደበ $1,000 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ክበብ፣ ወይም $500 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ተባባሪዎች ስጦታ በማድረግ መሳተፍ ይችላሉ\nHypothesis: በቂ መጠን ያለው ልገሳ ካደረጉ ግለሰቦች መሳተፍ ይችላሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: መጀመሪያ ላይ ግለሰቦች ዓመታዊ ያልተገደበ $1,000 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ክበብ፣ ወይም $500 ወይም ከዚያ በላይ ለመንግሥት ጸሐፊ ተባባሪዎች ስጦታ በማድረግ መሳተፍ ይችላሉ\nHypothesis: አብዛኛዎቹ ግለሰቦች ለመንግሥት ጸሐፊ ተባባሪዎች መለገስ ይመርጣሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዚህ ጊዜ ያቀረቡት ስጦታ ተጨማሪ የዓመት መጨረሻ የታክስ ጥቅሞችን ሊሰጥዎ ይችላል\nHypothesis: ቢያንስ የ$1,000 ስጦታ ከሰጡ፣ የታክስ ጥቅማ ጥቅሞችን በእርግጠኝነት ሊቀበሉ ይችላሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዚህ ጊዜ ያቀረቡት ስጦታ ተጨማሪ የዓመት መጨረሻ የታክስ ጥቅሞችን ሊሰጥዎ ይችላል\nHypothesis: እንደ አለመታደል ሆኖ የግብር አማካሪዎቻችን ምንም አይነት ስጦታ እንዳትሰሩ ይመክርወታል\nLabel:",
+    "prediction": "C",
+    "answer": "contradiction",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: በዚህ ጊዜ ያቀረቡት ስጦታ ተጨማሪ የዓመት መጨረሻ የታክስ ጥቅሞችን ሊሰጥዎ ይችላል\nHypothesis: በመዋጮዎ ላይ የግብር ቅነሳዎችን መውሰድ ይችሉ ይሆናል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደሚታወቀው የዚህ ቡድን አባልነት በየአመቱ $1,000 ወይም ከዚያ በላይ ለህግ ትምህርት ቤቱ የሚያዋጡ ጓደኞቻቸውን እና የቀድሞ ተማሪዎችን ያካትታል\nHypothesis: አንዳንድ የዚህ ቡድን አባላት ከ$100k  በላይ ለትምህርት ቤቱ ለግሰዋል\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደሚታወቀው የዚህ ቡድን አባልነት በየአመቱ $1,000 ወይም ከዚያ በላይ ለህግ ትምህርት ቤቱ የሚያዋጡ ጓደኞቻቸውን እና የቀድሞ ተማሪዎችን ያካትታል\nHypothesis: በዚህ ቡድን ውስጥ ከ$1,000 በላይ ለህግ ትምህርት ቤቱ ያዋጡ ሰዎች አሉን\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደሚታወቀው የዚህ ቡድን አባልነት በየአመቱ $1,000 ወይም ከዚያ በላይ ለህግ ትምህርት ቤቱ የሚያዋጡ ጓደኞቻቸውን እና የቀድሞ ተማሪዎችን ያካትታል\nHypothesis: ይህ ቡድን ለትምህርት ቤቱ የገንዘብ መዋጮ እንዲያደርግ ለመጠየቅ አቅደናል ነገርግን ከዚህ በፊት እንደዚህ አላደረገም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በ 50ዎቹ ፣ በጣም ከሚያስደስቱኝ ትዝታዎቼ አንዱ የሲቪክ ቲያትር ፕሮዳክሽን ላይ መገኘት ነበር\nHypothesis: በልጅነቴ የቲያትር ትዕይንቶችን መሄድ እጠላ ነበር፣ ስለዚህም ነው ሳይንቲስት የሆንኩት\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በ 50ዎቹ ፣ በጣም ከሚያስደስቱኝ ትዝታዎቼ አንዱ የሲቪክ ቲያትር ፕሮዳክሽን ላይ መገኘት ነበር\nHypothesis: በልጅነቴ ወደ ቲያትር ቤት መሄድ እወድ ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በ 50ዎቹ ፣ በጣም ከሚያስደስቱኝ ትዝታዎቼ አንዱ የሲቪክ ቲያትር ፕሮዳክሽን ላይ መገኘት ነበር\nHypothesis: በጣም የምወደው የሲቪክ ቲያትር ፕሮዳክሽን ውበት እና አውሬው ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ይህ ደብዳቤ የሚደርሰው እያንዳንዱ ሰው $18 ከሰጠ ብቻ ነው\nHypothesis: ይህ ደብዳቤ የደረሳችሁ ሁሉ  ማጭበርበር ስለሆነ ነገንዘባችሁን አትስጡ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ይህ ደብዳቤ የሚደርሰው እያንዳንዱ ሰው $18 ከሰጠ ብቻ ነው\nHypothesis: $18 ከለገሱ ስጦታ እንሰጥዎታለን\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ይህ ደብዳቤ የሚደርሰው እያንዳንዱ ሰው $18 ከሰጠ ብቻ ነው\nHypothesis: ሁሉም ደብዳቤ ተቀባዮች $18  መለገስ እንደሚችሉ ተስፋ እናደርጋለን\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በቀላሉ የታችኛውን ክፍል ይንቀሉት, የሚመለከተውን አማራጭ ያረጋግጡ, አስፈላጊ ከሆነ በአድራሻዎ ላይ ማንኛውንም ለውጥ ያድርጉ እና በተዘጋው ፖስታ ውስጥ ይላኩት\nHypothesis: እባክዎ በአድራሻዎ ላይ ምንም አይነት ለውጥ አያድርጉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በቀላሉ የታችኛውን ክፍል ይንቀሉት, የሚመለከተውን አማራጭ ያረጋግጡ, አስፈላጊ ከሆነ በአድራሻዎ ላይ ማንኛውንም ለውጥ ያድርጉ እና በተዘጋው ፖስታ ውስጥ ይላኩት\nHypothesis: ያንተ ኣድራሻ ያለበት ነጭ ፖስታ ተቀምጦልሃል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በቀላሉ የታችኛውን ክፍል ይንቀሉት, የሚመለከተውን አማራጭ ያረጋግጡ, አስፈላጊ ከሆነ በአድራሻዎ ላይ ማንኛውንም ለውጥ ያድርጉ እና በተዘጋው ፖስታ ውስጥ ይላኩት\nHypothesis: ተስማሚ ሆኖ ካገኙት በአድራሻዎ ላይ ለውጦችን ለማድረግ ነፃ ነዎት\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የነርስ ትምህርት ቤት ትምህርታዊ ልህቀትን ለመቀጠል እና ለማስጠበቅ የአንተን ለጋስ ስጦታዎች ይፈልጋል\nHypothesis: እባኮትን $100 ሚሊዮን  ለነርሲንግ ትምህርት ቤት ይለግሱ፣ አለበለዚያ የመታሰቢያ ሃውልትዎ አይሰራልወትም\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የነርስ ትምህርት ቤት ትምህርታዊ ልህቀትን ለመቀጠል እና ለማስጠበቅ የአንተን ለጋስ ስጦታዎች ይፈልጋል\nHypothesis: የነርሲንግ ትምህርት ቤቱ ሁሉንም የገንዘብ ግቦቹን አሟልቷል፣ ስለዚህ ምንም ተጨማሪ ገንዘብ አያስፈልገውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የነርስ ትምህርት ቤት ትምህርታዊ ልህቀትን ለመቀጠል እና ለማስጠበቅ የአንተን ለጋስ ስጦታዎች ይፈልጋል\nHypothesis: ለነርሲንግ ትምህርት ቤቱ እንደሚለግሱ ተስፋ እናደርጋለን\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 80% ተሳታፊዎች የግጭት አፈታት ችሎታዎች መጨመርን ሪፖርት ያደርጋሉ\nHypothesis: ከግማሽ በላይ ተሳታፊዎች የግጭት አፈታት ችሎታወች መጨመርን ሪፖርት ያደርጋሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: 80% ተሳታፊዎች የግጭት አፈታት ችሎታዎች መጨመርን ሪፖርት ያደርጋሉ\nHypothesis: የግጭት አፈታት ችሎታዎች መጨመርን የሚናገሩት ከተሳታፊዎች አንድ አራተኛውቹ ብቻ ናቸው\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 80% ተሳታፊዎች የግጭት አፈታት ችሎታዎች መጨመርን ሪፖርት ያደርጋሉ\nHypothesis: ከ100 በላይ ግለሰቦች ተሳታፊዎች ነበሩ\nLabel:",
+    "prediction": "premise: 80% ተሳታፊዎች የግጭት አፈታት ችሎታዎች መጨመርን ሪፖርት ያደርጋሉ",
+    "answer": "neutral",
+    "raw_output": "premise: 80% ተሳታፊዎች የግጭት አፈታት ችሎታዎች መጨመርን ሪፖርት ያደርጋሉ"
+  },
+  {
+    "prompt": "Premise: እባኮትን አንለግስም ላሉት ሰወች መልዕክት እንዳትልክላቸው\nHypothesis: መለገስ ብታቆም አሳፋሪ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እባኮትን አንለግስም ላሉት ሰወች መልዕክት እንዳትልክላቸው\nHypothesis: አንለግም ያሉት ሰወች ሥም ዝርዝራቸው ለአለም እንዲታይ ታትሟል፣ ስለዚህ እመኑኝ፣ እንደዛ ማፈር አትፈልጉም\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እባኮትን አንለግስም ላሉት ሰወች መልዕክት እንዳትልክላቸው\nHypothesis: ብዙ ለጋሾች አሉን ስለዚህ እባካችሁ ልገሳውን አቁሙ\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ወደኛ ወለል ኮምፒውተር እና ሞደም ያለው ማንኛውም ሰው መግባት ይችላል\nHypothesis: ወደወለሉ ለመግባት ሰወች ምንም ነገር አያስፈልጋቸውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ወደኛ ወለል ኮምፒውተር እና ሞደም ያለው ማንኛውም ሰው መግባት ይችላል\nHypothesis: ወደወለሉ ለመግባት ሰወች ሁለቱም ኮምፒውተር እና ሞደም ያስፈልጋቸዋል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ወደኛ ወለል ኮምፒውተር እና ሞደም ያለው ማንኛውም ሰው መግባት ይችላል\nHypothesis: ወደወለሉ ለመግባት ሰወች ሁለቱም ኮምፒውተር እና ሞደም ይዘው መሄድ አለባቸው\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የቲኬት ሽያጮች እና የደንበኝነት ምዝገባዎች የእኛን ሙሉውን ወቅት ገንዘብ ሊደጉሙልን አይችሉም\nHypothesis: የቲኬት ሽያጭ እስካለን ድረስ ሙሉ ወቅታችንን ያስተዳድረናል\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የቲኬት ሽያጮች እና የደንበኝነት ምዝገባዎች የእኛን ሙሉውን ወቅት ገንዘብ ሊደጉሙልን አይችሉም\nHypothesis: የሙሉ ወቅታችንን ወጭ ለመሸፈን ከቲኬት ሽያጮች እና የደንበኝነት ምዝገባዎች በላይ ያስፈልገናል\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የቲኬት ሽያጮች እና የደንበኝነት ምዝገባዎች የእኛን ሙሉውን ወቅት ገንዘብ ሊደጉሙልን አይችሉም\nHypothesis: የቲኬት ሽያጮች እና የደምበግኝነት ምዝገባዎች ለሙሉ ወጫችን  70% ወጪዎችን ብቻ ይሸፍናሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አዲስ የመጡ እቃወች እያንዳንዱ ስጦታ ልዩነት ያመጣል\nHypothesis: ሁሉም ስጦታዎች በየወሩ መጽሔታችን ውስጥ ይመዘገባሉ እና ማስታወቂያቸው ይወጣል\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አዲስ የመጡ እቃወች እያንዳንዱ ስጦታ ልዩነት ያመጣል\nHypothesis: እያንዳንዱ የተሰጠህ ስጦታ እንደ አንድ ነገር ይቆጠራል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አዲስ የመጡ እቃወች እያንዳንዱ ስጦታ ልዩነት ያመጣል\nHypothesis: ከ $100 በላይ የሆኑ ስጦታዎች ብቻ ለውጥ ያመጣሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise:  $365,000  ግባችን ላይ ለመድረስ ከጓደኞቻችን እና እንደርስዎ ካሉ ተከታዮቻችን ብዙ ይቀረናል\nHypothesis: የገንዘብ ግባችን $300,000 ይበልጣል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise:  $365,000  ግባችን ላይ ለመድረስ ከጓደኞቻችን እና እንደርስዎ ካሉ ተከታዮቻችን ብዙ ይቀረናል\nHypothesis: በእውነቱ የገንዘብ ግባችንን በሦስት እጥፍ እንደምናሳድግ ተስፋ እናደርጋለን\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise:  $365,000  ግባችን ላይ ለመድረስ ከጓደኞቻችን እና እንደርስዎ ካሉ ተከታዮቻችን ብዙ ይቀረናል\nHypothesis: ገንዘብን በተመለከተ ምንም መመዘኛዎች የሉንም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የመንግስት ጤና ጣቢያችን ለበርካታ አመታት ሲሰራ የቆየ ሲሆን በቅርቡ ደግሞ የወንጀል መከላከያ ጤና ጣቢያ ጨምረናል\nHypothesis: የመንግስት ጤና ጣቢያችን ለስምንት ዓመታት አገልግሏል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የመንግስት ጤና ጣቢያችን ለበርካታ አመታት ሲሰራ የቆየ ሲሆን በቅርቡ ደግሞ የወንጀል መከላከያ ጤና ጣቢያ ጨምረናል\nHypothesis: የመንግስት ጤና ጣቢያችን ከተከፈተ የመጀመሪያ አመቱን በሚቀጥለው ወር  ያከብራል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የመንግስት ጤና ጣቢያችን ለበርካታ አመታት ሲሰራ የቆየ ሲሆን በቅርቡ ደግሞ የወንጀል መከላከያ ጤና ጣቢያ ጨምረናል\nHypothesis: የመንግስት ጤና ጣቢያችን ከ አንድ አመት በላይ በስራ ላይ ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የቲኬት ገቢ የእነዚህን ፕሮግራሞች ወጪ መሸፈን አለጀመረም\nHypothesis: የእነዚህ ዝግጂቶች ወጪ በቲኬት ገቢው የማይሸፈን ይመስላል\nLabel:",
+    "prediction": "entaiment",
+    "answer": "entailment",
+    "raw_output": "entaiment"
+  },
+  {
+    "prompt": "Premise: የቲኬት ገቢ የእነዚህን ፕሮግራሞች ወጪ መሸፈን አለጀመረም\nHypothesis: የእነዚህ ዝግጂቶች ዋጋ በጣም ከፍተኛ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የቲኬት ገቢ የእነዚህን ፕሮግራሞች ወጪ መሸፈን አለጀመረም\nHypothesis: የቲኬት ገቢው በእርግጠኝነት የእነዚህን ፕሮግራሞች ወጪ ይሸፍናል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኦምኒያ ቪንቺት አሞር (ለሳምንታዊ መደብ ካልሰሩ)፡ ብሪት ሁሜ (ፎክስ ኒውስ ሰንበት) ለምን ሌዊንስኪ ላይሆን እንደሚችል ገምታለች አሁንም በፕሬዚዳንቱ ላይ ተስፋየሌለው ፍቅር አላት\nHypothesis: ብሪት ሁም የፎክስ ዋና ዘጋቢ ነው\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: ኦምኒያ ቪንቺት አሞር (ለሳምንታዊ መደብ ካልሰሩ)፡ ብሪት ሁሜ (ፎክስ ኒውስ ሰንበት) ለምን ሌዊንስኪ ላይሆን እንደሚችል ገምታለች አሁንም በፕሬዚዳንቱ ላይ ተስፋየሌለው ፍቅር አላት\nHypothesis: ብሪት ሁም ለ ሲኤንኤን ይሰራል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ኦምኒያ ቪንቺት አሞር (ለሳምንታዊ መደብ ካልሰሩ)፡ ብሪት ሁሜ (ፎክስ ኒውስ ሰንበት) ለምን ሌዊንስኪ ላይሆን እንደሚችል ገምታለች አሁንም በፕሬዚዳንቱ ላይ ተስፋየሌለው ፍቅር አላት\nHypothesis: ብሪት ሁም ለ ፎክስ ይሰራል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለተከታታዩ የበለጠ ሰውኛ እንዲሆን ሚካኤል አፕትድን መቀጠሩ ብዙ ስራ ሠርቷል\nHypothesis: ሚካኤል አፕቴድ ሰውኛ እና አስደሳች ገፅታወች በማስወጣታቸው ተከታታዩን አቋርጦታል\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ለተከታታዩ የበለጠ ሰውኛ እንዲሆን ሚካኤል አፕትድን መቀጠሩ ብዙ ስራ ሠርቷል\nHypothesis: ሚካኤል አፕቴድ በተከታታዩ ላይ የግል ብቃትን ለመጨመር ተቀጥሮ ነበር\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ለተከታታዩ የበለጠ ሰውኛ እንዲሆን ሚካኤል አፕትድን መቀጠሩ ብዙ ስራ ሠርቷል\nHypothesis: ተከታታዩ ስሜት የሌለው እና አሰልቺ ነው ተብሎ ይታሰብ ነበር፣ስለዚህ ደረጃ አሰጣጦችን ለማሻሻል አስደሳች እና ግላዊ ደረጃወችን ለመጨመር ሚካኤል አፕትድን መቅጠር አስፈላጊ ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ሴት ልጅን በነጭ ፈር ካፖርት እና በረጂም ጫማ ለማየት\nHypothesis: ሴት ልጅቷ ለበረዶ መንሸራተቻ የሚሆን አለባበስ ለብሳለች\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሴት ልጅን በነጭ ፈር ካፖርት እና በረጂም ጫማ ለማየት\nHypothesis: ሴት ልጅቷ ነጭ ልብሶች ለብሳለች\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ሴት ልጅን በነጭ ፈር ካፖርት እና በረጂም ጫማ ለማየት\nHypothesis: ሴት ልጅቷ ሁሉም የለበሰችው ቀይ ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ፊልሙ ለመጥቀስ የዘነጋው ነገር ካፍማን ራሱን  እንዴት ማስወገድ እንደሚፈልግ ብዙ ጊዜ መናገሩን ነበር\nHypothesis: ፊልሙ ስለራሱ ሞት ሲወያይ ካፍማን አያነሳም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ፊልሙ ለመጥቀስ የዘነጋው ነገር ካፍማን ራሱን  እንዴት ማስወገድ እንደሚፈልግ ብዙ ጊዜ መናገሩን ነበር\nHypothesis: ፊልሙ ከካፍማን ጋር ስለ አሟሟቱ ጥልቅ ቃለ ምልልስ አድርጓል\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ፊልሙ ለመጥቀስ የዘነጋው ነገር ካፍማን ራሱን  እንዴት ማስወገድ እንደሚፈልግ ብዙ ጊዜ መናገሩን ነበር\nHypothesis: ስለ ካፍማን አንዳንድ ወሳኝ ዝርዝሮችን ቢተውም ፊልሙ ግንባር ቀደም ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ሮክፌለር ኤንጅል ታርቤልን ለመበቀል እያለ በአድፍጦ ውጊያ ስቃይ ዉስጥ ነበር\nHypothesis: ሮክፌለር ለካንሰር ምርምር ልገሳ አደረገ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሮክፌለር ኤንጅል ታርቤልን ለመበቀል እያለ በአድፍጦ ውጊያ ስቃይ ዉስጥ ነበር\nHypothesis: ሮክፌለር ለጋስ ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሮክፌለር ኤንጅል ታርቤልን ለመበቀል እያለ በአድፍጦ ውጊያ ስቃይ ዉስጥ ነበር\nHypothesis: ሮክፌለር ስስታም ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ክሌይማን በቅርቡ ኒው ዮርክ ውስጥ በነበረው የንግድ ጉዳይ ላይ በጎሳዎች መካከል በተነሱ ግጭቶች ሌላኛውን  ቡድን ደግፎ ቆመ\nHypothesis: ክላይማን በካሊፎርኒያ የጎሳ አድሏዊነት አስነስቷል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ክሌይማን በቅርቡ ኒው ዮርክ ውስጥ በነበረው የንግድ ጉዳይ ላይ በጎሳዎች መካከል በተነሱ ግጭቶች ሌላኛውን  ቡድን ደግፎ ቆመ\nHypothesis: ክላይማን በጎሳ አድልዎ እንደሚከሰስ አልጠበቀም ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ክሌይማን በቅርቡ ኒው ዮርክ ውስጥ በነበረው የንግድ ጉዳይ ላይ በጎሳዎች መካከል በተነሱ ግጭቶች ሌላኛውን  ቡድን ደግፎ ቆመ\nHypothesis: በክላይማን ላይ የጎሳ አድሎአዊ ክሶች ነበሩ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የድርጅት ሃላፊወች በተሰበሰቡበት ክፍል ውስጥ በU.S የሰው ሃይል አስተዳደር ላይ ጮሆ ይሳደባል ብሎ የጠበቀ አልነበረም\nHypothesis: የድርጅት ተወካዮች ሱፍ ይለብሳሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የድርጅት ሃላፊወች በተሰበሰቡበት ክፍል ውስጥ በU.S የሰው ሃይል አስተዳደር ላይ ጮሆ ይሳደባል ብሎ የጠበቀ አልነበረም\nHypothesis: አንድ ሰው የድርጅት ተወካዮችን ፉጨት ይጠብቃል\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የድርጅት ሃላፊወች በተሰበሰቡበት ክፍል ውስጥ በU.S የሰው ሃይል አስተዳደር ላይ ጮሆ ይሳደባል ብሎ የጠበቀ አልነበረም\nHypothesis: አንድ ሰው የድርጅት ተወካዮችን ፉጨት አይጠብቅም\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: እንክብካቤ በአትሌቲክስ አፈጻጸም ላይ የበለጠ ጉልህ ተጽእኖ ስላለው ብቻ ግን ተፈጥሮ ለዘብተኛ ሆናለች ማለት አይደለም\nHypothesis: አትሌቶች የተወለዱት ሁሉንም አቅማቸውን ሙሉ በሙሉ እውን በማድረግ ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እንክብካቤ በአትሌቲክስ አፈጻጸም ላይ የበለጠ ጉልህ ተጽእኖ ስላለው ብቻ ግን ተፈጥሮ ለዘብተኛ ሆናለች ማለት አይደለም\nHypothesis: የአትሌቲክስ አቅም ከጄኔቲክስ ይልቅ በልምምድ የበለጠ ይጎዳል\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እንክብካቤ በአትሌቲክስ አፈጻጸም ላይ የበለጠ ጉልህ ተጽእኖ ስላለው ብቻ ግን ተፈጥሮ ለዘብተኛ ሆናለች ማለት አይደለም\nHypothesis: በጣም ጠንካራ የሆኑ አትሌቶች በየሳምንቱ ቢያንስ ለስምንት ሰዓት ልምምድ ያደርጋሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንዴ ቤት፣ዩናይትድ ስቴት በሁለት መንገድ አቅርቦቶችን እንደምታቋርጥ ተማርኩ\nHypothesis: ፖለቲካ ላይ ፍላጎት አለኝ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንዴ ቤት፣ዩናይትድ ስቴት በሁለት መንገድ አቅርቦቶችን እንደምታቋርጥ ተማርኩ\nHypothesis: ስለ ዩናይትድ ስቴት ተማርኩ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አንዴ ቤት፣ዩናይትድ ስቴት በሁለት መንገድ አቅርቦቶችን እንደምታቋርጥ ተማርኩ\nHypothesis: ወደ ቤት ከመምጣቴ በፊት ዩናይትድ ስቴት በሁለት መንገድ አቅርቦቶችን እንደምታቋርጥ ተማርኩ\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የአለማችን አንጋፋ እና ትልቁ የዩኒቨርስቲ ፕሬስ ኦክስፎርድ የግጥም ዝርዝሮቹን መሰረዙን አስታውቋል\nHypothesis: በኦክስፎርድ ያለው የግጥም ዝርዝር አሁን እየቀጠለ አይደለም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የአለማችን አንጋፋ እና ትልቁ የዩኒቨርስቲ ፕሬስ ኦክስፎርድ የግጥም ዝርዝሮቹን መሰረዙን አስታውቋል\nHypothesis: የተከበረው ዩኒቨርሲቲ የግጥም ዝርዝሩን በንቃት ለመጠበቅ የሚያስችል የገንዘብ ድጋፍ የለውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: የአለማችን አንጋፋ እና ትልቁ የዩኒቨርስቲ ፕሬስ ኦክስፎርድ የግጥም ዝርዝሮቹን መሰረዙን አስታውቋል\nHypothesis: ዩኒቨርሲቲው የግጥም ዝርዝሩን ለመጠበቅ እናም ፈጽሞ እንደማይሰርዘው ቆርጦ ተነስቷል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለሰው ልጅ የማጽናኛ ሽልማት ግን አለ\nHypothesis: የማጽናኛ ሽልማቱ ለእያንዳንዱ ሰው ነጻ ሁለት የፍጥነት ማደባለቂያ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ለሰው ልጅ የማጽናኛ ሽልማት ግን አለ\nHypothesis: በዚህ ሁኔታ ውስጥ ለሰዎች ምንም መለዋወጥ የለም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ለሰው ልጅ የማጽናኛ ሽልማት ግን አለ\nHypothesis: ይህ ሁሉ ለሰው ልጆች መጥፎ ዜና አይደለም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በእነዚህ ድረ፡ገጾች  ላይ ለውርርድ የሚደረጉ ዝግጅቶች ስፖርቶች ብቻ አይደሉም\nHypothesis: በፖለቲካ ውድድር እና ምርጫዎች ላይ ያለ ውርርድ በእነዚህ ድረ፡ገጾችም ተቀባይነት አለው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በእነዚህ ድረ፡ገጾች  ላይ ለውርርድ የሚደረጉ ዝግጅቶች ስፖርቶች ብቻ አይደሉም\nHypothesis: እነዚህ ድረ፡ገጾች  በስፖርት ዝግጅቶች ላይ ያለ ውርርድ ብቻ ይቀበላሉ\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በእነዚህ ድረ፡ገጾች  ላይ ለውርርድ የሚደረጉ ዝግጅቶች ስፖርቶች ብቻ አይደሉም\nHypothesis: እነዚህ ድረ፡ገጾች በተለያዩ እንቅስቃሴዎች ላይ ምርጡን ይወስዳሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በ  ኦገስት 25 ከዲሞክራሲያዊ ጉባኤው በኃላ በ አትላንቲክ ከተማ ኒውጀርዚ ጆንሰን የ56 አመቱ እጩ በ ሶስት ተከታታይ የተመዘገቡ ጉባኤወች ላይ ከፕረዝዳንታዊ ውድድሩ ራሱን ሊያገል እንደሚችል አስጠነቀቀ\nHypothesis: ጆንሰን ድጋፍ ማጣት ስሜት ተሰማው\nLabel:",
+    "prediction": "premise",
+    "answer": "neutral",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: በ  ኦገስት 25 ከዲሞክራሲያዊ ጉባኤው በኃላ በ አትላንቲክ ከተማ ኒውጀርዚ ጆንሰን የ56 አመቱ እጩ በ ሶስት ተከታታይ የተመዘገቡ ጉባኤወች ላይ ከፕረዝዳንታዊ ውድድሩ ራሱን ሊያገል እንደሚችል አስጠነቀቀ\nHypothesis: ጆንሰን ስለመውጣት አስቦ አያውቅም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በ  ኦገስት 25 ከዲሞክራሲያዊ ጉባኤው በኃላ በ አትላንቲክ ከተማ ኒውጀርዚ ጆንሰን የ56 አመቱ እጩ በ ሶስት ተከታታይ የተመዘገቡ ጉባኤወች ላይ ከፕረዝዳንታዊ ውድድሩ ራሱን ሊያገል እንደሚችል አስጠነቀቀ\nHypothesis: ጆንሰን ለመልቀቅ ቆርጧል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ላማር አሌክሳንደር የፕሬዚዳንትነት ጨረታውን አቋርጧል\nHypothesis: ቢያንስ አንድ ሰው ፕሬዚዳንት ለመሆን በሚደረገው ሙከራ ተስፋ ቆርጧል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ላማር አሌክሳንደር የፕሬዚዳንትነት ጨረታውን አቋርጧል\nHypothesis: ላማር አሌክሳንደር የፕሬዚዳንቱን ዘመቻ ለመተው ፈቃደኛ አልሆነም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ላማር አሌክሳንደር የፕሬዚዳንትነት ጨረታውን አቋርጧል\nHypothesis: ሚስተር አሌክሳንደር አሳፋሪ ፎቶውቹ ከታተሙ በኋላ ለመልቀቅ ተገደዱ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዚህ አሳዛኝ የሲቪል ነጻነት መዝገብ ላይ በዋይት ሀውስ የመጀመሪያ የጉዞ ቢሮ ምርመራ  FBIን አላግባብ መጠቀም  እና ፋይልጌት እየተባለ መጠራቱ ነው\nHypothesis: ዋይት ሀውስ በፖለቲካ እጩዎች ላይ የ ኤፍቢአይ ሰላይ አለው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዚህ አሳዛኝ የሲቪል ነጻነት መዝገብ ላይ በዋይት ሀውስ የመጀመሪያ የጉዞ ቢሮ ምርመራ  FBIን አላግባብ መጠቀም  እና ፋይልጌት እየተባለ መጠራቱ ነው\nHypothesis: ዋይት ሀውስ ኤፍቢአይ አላግባብ ይጠቀማል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በዚህ አሳዛኝ የሲቪል ነጻነት መዝገብ ላይ በዋይት ሀውስ የመጀመሪያ የጉዞ ቢሮ ምርመራ  FBIን አላግባብ መጠቀም  እና ፋይልጌት እየተባለ መጠራቱ ነው\nHypothesis: ዋይት ሀውስ ኤፍቢአይ በ አግባቡ ይጠቀማል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቱንግ በንብረት ተንታኞች ላይ እርምጃ እንደሚወስድ ቃል ገብቷል፣ ነገር ግን ብዙዎች የእሱ ጩኸት ከንክሻው የከፋ እንደሚሆን ያስባሉ\nHypothesis: ቱንግ ስለ ንብረት ገማቾች ግድ የለውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቱንግ በንብረት ተንታኞች ላይ እርምጃ እንደሚወስድ ቃል ገብቷል፣ ነገር ግን ብዙዎች የእሱ ጩኸት ከንክሻው የከፋ እንደሚሆን ያስባሉ\nHypothesis: ቱንግ የንብረት ገማቾች ሥነ ምግባር የጎደለው እርምጃ እየወሰዱ እንደሆነ ያስባል\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቱንግ በንብረት ተንታኞች ላይ እርምጃ እንደሚወስድ ቃል ገብቷል፣ ነገር ግን ብዙዎች የእሱ ጩኸት ከንክሻው የከፋ እንደሚሆን ያስባሉ\nHypothesis: ቱንግ በንብረት ገማቾች ላይ ተጽዕኖ ማሳደር ይፈልጋል\nLabel:",
+    "prediction": "premise",
+    "answer": "entailment",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የቦርሳ ችግር ቅረታወችቹ ተፈተዋል የማይሰሩ የበረራ አስተናጋጆች፣ምክኒያታዊ ያልሆኑ የበረራ መሰረዞች፣የግፍ ክፍያወች \nHypothesis: የ10  ሰዎች ሻንጣ ጠፍቷል\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የቦርሳ ችግር ቅረታወችቹ ተፈተዋል የማይሰሩ የበረራ አስተናጋጆች፣ምክኒያታዊ ያልሆኑ የበረራ መሰረዞች፣የግፍ ክፍያወች \nHypothesis: ሰዎች ስለ ሻንጣወቻቸው ቅሬታ አቅርበዋል\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: የቦርሳ ችግር ቅረታወችቹ ተፈተዋል የማይሰሩ የበረራ አስተናጋጆች፣ምክኒያታዊ ያልሆኑ የበረራ መሰረዞች፣የግፍ ክፍያወች \nHypothesis: ምንም ዓይነት ቅሬታዎች አልነበሩም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ሎረንስሲንግልተን የተባለው የታወቀ አስገድዶ ደፋሪ የተጎጅወቹን ክንድ ቆርጦ ከጣለ በኋላ ለስምንት አመታት ብቻ ከታሰረበት ቢወጣም እንደገና አንዲትን ሴት በፍሎሪዳ ወግቶ በመግደሉ በቁጭር ስር ሊውል ችሏል\nHypothesis:  የተጎጅወቹን ክንድ ቆርጦ ከጣለ በኋላ በቆሻሻ መጣያ ቆርቆሮ ሊደብቃቸው ሞከረ\nLabel:",
+    "prediction": "C",
+    "answer": "neutral",
+    "raw_output": "Contradiction"
+  },
+  {
+    "prompt": "Premise: ሎረንስሲንግልተን የተባለው የታወቀ አስገድዶ ደፋሪ የተጎጅወቹን ክንድ ቆርጦ ከጣለ በኋላ ለስምንት አመታት ብቻ ከታሰረበት ቢወጣም እንደገና አንዲትን ሴት በፍሎሪዳ ወግቶ በመግደሉ በቁጭር ስር ሊውል ችሏል\nHypothesis: በእስር ቤት ያሳለፈው ጊዜ ሙሉ በሙሉ እንደቀየረው ለሁሉም ግልጽ ነበር\nLabel:",
+    "prediction": "ነው",
+    "answer": "contradiction",
+    "raw_output": "ነው"
+  },
+  {
+    "prompt": "Premise: ሎረንስሲንግልተን የተባለው የታወቀ አስገድዶ ደፋሪ የተጎጅወቹን ክንድ ቆርጦ ከጣለ በኋላ ለስምንት አመታት ብቻ ከታሰረበት ቢወጣም እንደገና አንዲትን ሴት በፍሎሪዳ ወግቶ በመግደሉ በቁጭር ስር ሊውል ችሏል\nHypothesis: ሚስተር ሲንግልተን በፍሎሪዳ የተፈረደበት አስገድዶ መድፈር ነው\nLabel:",
+    "prediction": "አንድ ነገር ነው",
+    "answer": "entailment",
+    "raw_output": "አንድ ነገር ነው"
+  },
+  {
+    "prompt": "Premise: የኒው ሪፐብሊክ ባልደረባ ቻርለስ ሌን እንዳሉት  የገብርኤል ጋርካያ ማርኬዝ የጠለፋ ዜና  ታማኝነት የጎደለው  ጋዜጠኝነትን ይመዘግባል \nHypothesis: ቻርለስ ሌይን ዘጋቢ ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: የኒው ሪፐብሊክ ባልደረባ ቻርለስ ሌን እንዳሉት  የገብርኤል ጋርካያ ማርኬዝ የጠለፋ ዜና  ታማኝነት የጎደለው  ጋዜጠኝነትን ይመዘግባል \nHypothesis: ቻርለስ ሌይን መኪኖች ሽጧል\nLabel:",
+    "prediction": "premise",
+    "answer": "contradiction",
+    "raw_output": "premise"
+  },
+  {
+    "prompt": "Premise: የኒው ሪፐብሊክ ባልደረባ ቻርለስ ሌን እንዳሉት  የገብርኤል ጋርካያ ማርኬዝ የጠለፋ ዜና  ታማኝነት የጎደለው  ጋዜጠኝነትን ይመዘግባል \nHypothesis: ቻርለስ ሌን ፑሊትዘርን ሽልማትን አሸንፏል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ፍርድ ቤቱ በዛሬው ጠዋት በዋሽንግተን ውስጥ ብቸኛው የፖለቲካ ሰርከስ አይደለም\nHypothesis: ፍርድ ቤቱ በዋሽንግተን ብቸኛው የፖለቲካ ቦታ አይደለም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ፍርድ ቤቱ በዛሬው ጠዋት በዋሽንግተን ውስጥ ብቸኛው የፖለቲካ ሰርከስ አይደለም\nHypothesis: የፖለቲካው ቀን ከጠዋት ጀምሮ ሳይሆን አይቀርም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ፍርድ ቤቱ በዛሬው ጠዋት በዋሽንግተን ውስጥ ብቸኛው የፖለቲካ ሰርከስ አይደለም\nHypothesis: በፍርድ ቤቱ ቀልዶች ያሉት ሰርከስ አለ\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንድ የዶዘር ሹፌር በገንቢው እየተሰራ ላለው ለአዲስ ልማት መንገድ እየጠረገ እንደሆነ ማሰብ እንችላለን  ሃይ፣ ሎይድ\nHypothesis: የዶዘር ሹፌር ዶዘር እያስነሳ እንደሆነ ማሰብ ትችላለህ\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አንድ የዶዘር ሹፌር በገንቢው እየተሰራ ላለው ለአዲስ ልማት መንገድ እየጠረገ እንደሆነ ማሰብ እንችላለን  ሃይ፣ ሎይድ\nHypothesis: የዶዘር ሹፌር ማሰብ ትችላለህ\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አንድ የዶዘር ሹፌር በገንቢው እየተሰራ ላለው ለአዲስ ልማት መንገድ እየጠረገ እንደሆነ ማሰብ እንችላለን  ሃይ፣ ሎይድ\nHypothesis: የዶዘር ሹፌር ማሰብ አትችልም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ይህንን በደብዳቤ ለDr ነግሬው እሱን ለማስደሰት ይመስል ነበር እና በዚያ ገና ትንሽ የፍራፍሬ ኬክ ላከልኝ\nHypothesis: ሃኪሙ የላክሁትን ደብዳቤ እንደተቀበለ እርግጠኛ ነኝ\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ይህንን በደብዳቤ ለDr ነግሬው እሱን ለማስደሰት ይመስል ነበር እና በዚያ ገና ትንሽ የፍራፍሬ ኬክ ላከልኝ\nHypothesis: በዚያ የገና በዓል ዶክተሩ የላከልኝን ኬክ አልበላሁም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ይህንን በደብዳቤ ለDr ነግሬው እሱን ለማስደሰት ይመስል ነበር እና በዚያ ገና ትንሽ የፍራፍሬ ኬክ ላከልኝ\nHypothesis: ዶክተሩ በዚያ የገና በዓል በጠርሙስ ውስጥ ወይን ላከልኝ\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ቡድኑ ቀደም ሲል በሚታወሱት ቢኔኤተሮች ይታወቅ ነበር ፣ እሱም በሚያጓጓ ሁኔታ ፣ እንደ የህንድ ቅጽል ስምም ሊቆጠር ይችላል\nHypothesis: ቡድኑ ታዋቂ ስላልነበረ ስሙን ቀይሯል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቡድኑ ቀደም ሲል በሚታወሱት ቢኔኤተሮች ይታወቅ ነበር ፣ እሱም በሚያጓጓ ሁኔታ ፣ እንደ የህንድ ቅጽል ስምም ሊቆጠር ይችላል\nHypothesis: ቡድኑ ከዚህ በፊት ስም ነበረው እንደ የህንድ ቅጽል ስምም ሊታሰብ ይችላል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቡድኑ ቀደም ሲል በሚታወሱት ቢኔኤተሮች ይታወቅ ነበር ፣ እሱም በሚያጓጓ ሁኔታ ፣ እንደ የህንድ ቅጽል ስምም ሊቆጠር ይችላል\nHypothesis: ቡድኑ አንድ ስም ብቻ ነው ያለው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በትሀሳኡሩስ ውስጥ እንደዚህ ያለ ትርጉም ማግኘት አልቻልኩም \nHypothesis:  ትርጉሙን በ ትሀሳኡሩስ ውስጥ አገኘሁት\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በትሀሳኡሩስ ውስጥ እንደዚህ ያለ ትርጉም ማግኘት አልቻልኩም \nHypothesis: ትሀሳኡሩስ ውስጥ ተመለከትኩ እና ትርጓሜ አላገኘሁም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በትሀሳኡሩስ ውስጥ እንደዚህ ያለ ትርጉም ማግኘት አልቻልኩም \nHypothesis: እኔ የተጠቀምኩት  የነበረው ትሀሳኡሩስ መደበኛ ትሀሳኡሩስ ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንድ ሰው እንዴት ማድረግ ይችላል\nHypothesis: እንዴት ብዙ ሰዎች ምንም ማድረግ አይችሉም\nLabel:",
+    "prediction": "contradicting",
+    "answer": "contradiction",
+    "raw_output": "contradicting"
+  },
+  {
+    "prompt": "Premise: አንድ ሰው እንዴት ማድረግ ይችላል\nHypothesis: እንዴት አንድ ሰው እንደዚህ መትፎ ነገር ያደርጋል\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: አንድ ሰው እንዴት ማድረግ ይችላል\nHypothesis: አንድ ሰው ይህን ማድረግ የሚቻለው እንዴት ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ከዚህም በላይ በመቅድሙ ስራ መሠረት በሃያኛው ክፍለ ዘመን እንደተነሱ የሚታወቁ ቃላትን ብቻ ይዟል፣ ነገር ግን የ 20 ኛው ክፍለ ዘመን ቀደምት ወታደራዊ ቃላትን ይተዋል \nHypothesis: በመግቢያው ላይ እንደተገለጸው፣ በሃያኛው ክፍለ ዘመን የተነሱ ቃላትን ይዟል ነገር ግን ቀደም ሲል የተነሱትን ቃላቶች ይተዋል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ከዚህም በላይ በመቅድሙ ስራ መሠረት በሃያኛው ክፍለ ዘመን እንደተነሱ የሚታወቁ ቃላትን ብቻ ይዟል፣ ነገር ግን የ 20 ኛው ክፍለ ዘመን ቀደምት ወታደራዊ ቃላትን ይተዋል \nHypothesis: ከጥንት ጀምሮ በውስጡ የተካተቱት ሁሉም ቃላቶች አሉት\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ከዚህም በላይ በመቅድሙ ስራ መሠረት በሃያኛው ክፍለ ዘመን እንደተነሱ የሚታወቁ ቃላትን ብቻ ይዟል፣ ነገር ግን የ 20 ኛው ክፍለ ዘመን ቀደምት ወታደራዊ ቃላትን ይተዋል \nHypothesis: ከ ሃያኛው ክፍለ ዘመን በፊት ብዙ የተለያዩ ዘይቤዎች አሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንድ ሰው የ1984 እትም ካለው፣ ከአጭር ጊዜ (እና ብዙም ውድ ያልሆነ) ማሟያ ከመግዛት ይልቅ ይህን መጽሐፍ በመግዛቱ ቅር ሊለው ይችላል\nHypothesis: የ 1984ቱ እትም ከብዙዎቹ ምርጥ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንድ ሰው የ1984 እትም ካለው፣ ከአጭር ጊዜ (እና ብዙም ውድ ያልሆነ) ማሟያ ከመግዛት ይልቅ ይህን መጽሐፍ በመግዛቱ ቅር ሊለው ይችላል\nHypothesis: መጽሐፉ የሚሸጥ አይደለም\nLabel:",
+    "prediction": "አንድ ሰው የ1984 እትም ካለው፣ ከአጭር ጊዜ (እና ብዙም ውድ ያልሆነ) ማሟያ ከመግዛት ይልቅ ይህን መጽሐፍ በመግዛቱ ቅር ሊለው ይችላል",
+    "answer": "contradiction",
+    "raw_output": "አንድ ሰው የ1984 እትም ካለው፣ ከአጭር ጊዜ (እና ብዙም ውድ ያልሆነ) ማሟያ ከመግዛት ይልቅ ይህን መጽሐፍ በመግዛቱ ቅር ሊለው ይችላል"
+  },
+  {
+    "prompt": "Premise: አንድ ሰው የ1984 እትም ካለው፣ ከአጭር ጊዜ (እና ብዙም ውድ ያልሆነ) ማሟያ ከመግዛት ይልቅ ይህን መጽሐፍ በመግዛቱ ቅር ሊለው ይችላል\nHypothesis: አቅርቦቱ ከመጽሐፉ ርካሽ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በርንስታይን በመግቢያው ላይ አብራርቷል\nHypothesis: በርንስታይን በጥልቀት አላብራራውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በርንስታይን በመግቢያው ላይ አብራርቷል\nHypothesis: በርንስታይን በማጠቃለያው ላይ ብቻ ነው ያብራራው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በርንስታይን በመግቢያው ላይ አብራርቷል\nHypothesis: መግቢያው ማብራሪያወችን ይዟል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise:  ከሃያ ዓመታት ያህል ዕውቀት በኋላም እንኳ አንድ የውጭ አገር ሰው ስለ እነርሱ እንግዳ የሆኑ ብዙ ነገሮችን መለየት አስቸጋሪ ስለሆነ ብቻ እነዚህ ርዕሰ ጉዳዮች ጣልቃ እንዲገቡ አይመከሩም \nHypothesis: የአፍ መፍቻ ቋንቋ ተናጋሪዎች እንኳን አንዳንድ ጊዜ በቀልድ ላይ ችግር አለባቸው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise:  ከሃያ ዓመታት ያህል ዕውቀት በኋላም እንኳ አንድ የውጭ አገር ሰው ስለ እነርሱ እንግዳ የሆኑ ብዙ ነገሮችን መለየት አስቸጋሪ ስለሆነ ብቻ እነዚህ ርዕሰ ጉዳዮች ጣልቃ እንዲገቡ አይመከሩም \nHypothesis: ቀልድ ባጠቃላይ ለውጭ አገር ሰዎች ለመረዳት በጣም ቀላል ከሆኑ ነገሮች አንዱ ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise:  ከሃያ ዓመታት ያህል ዕውቀት በኋላም እንኳ አንድ የውጭ አገር ሰው ስለ እነርሱ እንግዳ የሆኑ ብዙ ነገሮችን መለየት አስቸጋሪ ስለሆነ ብቻ እነዚህ ርዕሰ ጉዳዮች ጣልቃ እንዲገቡ አይመከሩም \nHypothesis: እነዚህ ርዕሰ ጉዳዮች ለውጭ ሰዎች ለመረዳት አስቸጋሪ ናቸው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በመጨረሻም ፣ አንድ ሰው የተለየ ትርጉም ካለው ማራዘም መጠንቀቅ አለበት\nHypothesis: አዘጋጆች የተቀጠሩት በተለምዶ ይህን አይነት ስህተት ለመያዝ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በመጨረሻም ፣ አንድ ሰው የተለየ ትርጉም ካለው ማራዘም መጠንቀቅ አለበት\nHypothesis: ማራዘም የአረፍተ ነገር ትርጉም መብራራቱን ለማረጋገጥ ጥሩ መንገድ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በመጨረሻም ፣ አንድ ሰው የተለየ ትርጉም ካለው ማራዘም መጠንቀቅ አለበት\nHypothesis: ረዘም ያለ መግለጫ ለመስጠት ሲሞክር ትርጉሙ ሊለወጥ ይችላል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በሙቀት እራስህን እንዲያዞርህ አድርግ\nHypothesis: በሰዎች ጭንቅላት ላይ ሙቀት መጨመር ትኩረታቸውን እና ተመስጧቸውን ለማሻሻል ጥሩ መንገድ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በሙቀት እራስህን እንዲያዞርህ አድርግ\nHypothesis: ከመጠን በላይ ሙቀት በአንዳንድ ሁኔታዎች ማዞር ሊያስከትል ይችላል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: በሙቀት እራስህን እንዲያዞርህ አድርግ\nHypothesis: ዛሬ ከወቅቱ አማካይ ሙቀት አምስት ዲግሪ በላይ ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ማንም ሌላ ሙያተኛ እንዲህ የበለፀገ ራስን የማጥላላት ባህል የለውም\nHypothesis: ሌሎች ብዙ ባለሙያዎች ራሳቸው ከፍ አድርገው ያስባሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ማንም ሌላ ሙያተኛ እንዲህ የበለፀገ ራስን የማጥላላት ባህል የለውም\nHypothesis: ብዙ ሞያወች እራስን የማጥላላት ልምድ የላቸውም\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ማንም ሌላ ሙያተኛ እንዲህ የበለፀገ ራስን የማጥላላት ባህል የለውም\nHypothesis: ሌላ ሥራ ስለ ራሱ የመተቸት ባህል የለውም\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እና በትዕቢት ማስታወሻዎች ፣ እነዚያ በአካባቢያዊ አፈ ታሪኮች ውስጥ ቀስቃሽ ስሞችን ያተረፉ ጨርቆች እነዚህን አጠራሮች በግል ደብዳቤዎች ፣ የቤት ወሬወች እና ግልፅ ያልሆነ የማንነት ቅፅ ይጠቀማሉ\nHypothesis: እነዚህ ወረቀቶች ዝና የላቸውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እና በትዕቢት ማስታወሻዎች ፣ እነዚያ በአካባቢያዊ አፈ ታሪኮች ውስጥ ቀስቃሽ ስሞችን ያተረፉ ጨርቆች እነዚህን አጠራሮች በግል ደብዳቤዎች ፣ የቤት ወሬወች እና ግልፅ ያልሆነ የማንነት ቅፅ ይጠቀማሉ\nHypothesis: እነዚህ ወረቀቶች ጥሩ ዝና ላቸውም\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እና በትዕቢት ማስታወሻዎች ፣ እነዚያ በአካባቢያዊ አፈ ታሪኮች ውስጥ ቀስቃሽ ስሞችን ያተረፉ ጨርቆች እነዚህን አጠራሮች በግል ደብዳቤዎች ፣ የቤት ወሬወች እና ግልፅ ያልሆነ የማንነት ቅፅ ይጠቀማሉ\nHypothesis: እነዚያ ወረቀቶች የብዙ ቤት እመቤቶች  ሹክሹክታ አላቸው \nLabel:",
+    "prediction": "N",
+    "answer": "neutral",
+    "raw_output": "Neutral"
+  },
+  {
+    "prompt": "Premise: ቀላል እና ነጣ ያለ የቢራውን ባህሪ የሚገልፅ ከሆነ\nHypothesis: ቢራ ቀላል እና ነጣ ያለ የሚል ፅሁፍ ሊኖረው ይችላል\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ቀላል እና ነጣ ያለ የቢራውን ባህሪ የሚገልፅ ከሆነ\nHypothesis: ቀላል እና ነጣ ያለ የሚሉት ቃላት ወይንንና ዉስኪን ብቻ ለመግለፅ ያግለግላሉ\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ቀላል እና ነጣ ያለ የቢራውን ባህሪ የሚገልፅ ከሆነ\nHypothesis: ቀላል ቢራ ከፍተኛ የአልኮል መጠን የለውም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ያልታደሉት ስራ የበዛባቸው ስሞች  እነሱም ሆነ ሌላ አማራጭ ስሞች በማይፈለጉበት ጊዜ እንዃ ጥቅም ላይ ይውላሉ\nHypothesis: ሰዎች ተቀያሪ ስም ለማግኘት ይቸገራሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ያልታደሉት ስራ የበዛባቸው ስሞች  እነሱም ሆነ ሌላ አማራጭ ስሞች በማይፈለጉበት ጊዜ እንዃ ጥቅም ላይ ይውላሉ\nHypothesis: ስሙ ብዙ ጊዜ ጥቅም ላይ ውሏል\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ያልታደሉት ስራ የበዛባቸው ስሞች  እነሱም ሆነ ሌላ አማራጭ ስሞች በማይፈለጉበት ጊዜ እንዃ ጥቅም ላይ ይውላሉ\nHypothesis: ስሙ የበለጠ ጥቅም ላይ መዋል አለበት\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በዚህ ሁሉ ላይ፣ ልብ የሚነካ ጽሁፍ አንዳንድ ጊዜ የማይረሳና ችግሩን የሚያባብስ የመሆን የማያስደስት እውነታ አለን\nHypothesis:  ሰዎች መጥፎ የእጅ ጽሁፎችን የማስታወስ ዕድላቸው ከፍተኛ ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: በዚህ ሁሉ ላይ፣ ልብ የሚነካ ጽሁፍ አንዳንድ ጊዜ የማይረሳና ችግሩን የሚያባብስ የመሆን የማያስደስት እውነታ አለን\nHypothesis:  በጥሩ ሁኔታ የተጻፈ ጽሁፎች ብዙ ጊዜ ከመጥፎ የእጅ ጽሁፎች  ይልቅ ለማስታወስ ይቀላሉ\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: በዚህ ሁሉ ላይ፣ ልብ የሚነካ ጽሁፍ አንዳንድ ጊዜ የማይረሳና ችግሩን የሚያባብስ የመሆን የማያስደስት እውነታ አለን\nHypothesis: በጥሩ ሁኔታ የተጻፈ  ጽሁፎች በብዛት ለማምረት በጣም ውድ ነው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከዚህ አመለካከት ጋር የተጋፈጡ እና በመጠኑም የተገረሙ እንግሊዛውያን ቃሉን በዋናነት በመግለጽ ያላቸውን ክብር አረጋግጠዋል\nHypothesis: ብሪታንያ ምንም ክብር አልነበራቸውም\nLabel:",
+    "prediction": "እንደ አንድ ነገር አይደለም ነው ።",
+    "answer": "contradiction",
+    "raw_output": "እንደ አንድ ነገር አይደለም ነው ።"
+  },
+  {
+    "prompt": "Premise: ከዚህ አመለካከት ጋር የተጋፈጡ እና በመጠኑም የተገረሙ እንግሊዛውያን ቃሉን በዋናነት በመግለጽ ያላቸውን ክብር አረጋግጠዋል\nHypothesis: ብሪታኒያ የዓለምን ኢኮኖሚ ተቆጣጥራለች\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ከዚህ አመለካከት ጋር የተጋፈጡ እና በመጠኑም የተገረሙ እንግሊዛውያን ቃሉን በዋናነት በመግለጽ ያላቸውን ክብር አረጋግጠዋል\nHypothesis: ብሪታኒያ በአለም ዙሪያ በጣም ይነግዱ ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንዳንድ ጊዜ እባብ የመሰለ ነው\nHypothesis: አንዳንዴ ለመለየት በጣም አስቸጋሪ ሊሆን ይችላል\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንዳንድ ጊዜ እባብ የመሰለ ነው\nHypothesis: በጥንቃቄ ለተሸፈነው ሞተር ምስጋና ይግባውና በጣም ትንሽ ድምጽ ነው የሚያሰማው\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: አንዳንድ ጊዜ እባብ የመሰለ ነው\nHypothesis: ከማንኛውም ርቀት ለማወቅ ሁልጊዜ በጣም ቀላል ነበር\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: እንደ እውነቱ ከሆነ በብሪታንያ ውስጥ ከሰሜን አሜሪካ የበለጠ ልዩ የሆኑ የእንግሊዝኛ ቋንቋዎች አሉ እና እነሱ ጋር ጊዜ ያሳለፈ ሰው የማይገናኙ መሆናቸውን ያውቃል\nHypothesis: ብሪታንያ በሰሜን አሜሪካ ከሚገኙት የበለጠ ብዙ የእንግሊዝኛ ልዩ ዘዬዎች አሏት\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: እንደ እውነቱ ከሆነ በብሪታንያ ውስጥ ከሰሜን አሜሪካ የበለጠ ልዩ የሆኑ የእንግሊዝኛ ቋንቋዎች አሉ እና እነሱ ጋር ጊዜ ያሳለፈ ሰው የማይገናኙ መሆናቸውን ያውቃል\nHypothesis: ከሰሜን አሜሪካ እና የብሪታንያ የአነጋገር ዘየ ፍፁም ተመሳሳይ ነው እና ሰዎች በመካከላቸው ያለውን ልዩነት መለየት አይችሉም\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: እንደ እውነቱ ከሆነ በብሪታንያ ውስጥ ከሰሜን አሜሪካ የበለጠ ልዩ የሆኑ የእንግሊዝኛ ቋንቋዎች አሉ እና እነሱ ጋር ጊዜ ያሳለፈ ሰው የማይገናኙ መሆናቸውን ያውቃል\nHypothesis: ከሰሜን አሜሪካ የመጡ ሰዎች ከሚነገሩት የብሪታንያ የአነጋገር ዘየ ግማሹን ለመረዳት ይቸገራሉ\nLabel:",
+    "prediction": "entailement",
+    "answer": "neutral",
+    "raw_output": "entailement"
+  },
+  {
+    "prompt": "Premise: አንድ የቴኔሲ መረጃ ሰጭ የውሻ አየር በማለት ሞቃታማ፣ ዝናብ አልባ የአየር ሁኔታ ለመግለፅ ተጠቅሟል፣ ይህም የውሻ ቀናትን ከሚለው አገላለጽ የነሐሴን ደረቅ የአየር ሁኔታ የሚያመለክት ሊሆን ይችላል\nHypothesis: እንደ መረጃ አቅራቢው ከሆነ በሞቃትና እርጥብ አየር ሁኔታ ወቅታዊውን ከባድ ዝናብ ለመግለጽ ያገለግል ነበር\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አንድ የቴኔሲ መረጃ ሰጭ የውሻ አየር በማለት ሞቃታማ፣ ዝናብ አልባ የአየር ሁኔታ ለመግለፅ ተጠቅሟል፣ ይህም የውሻ ቀናትን ከሚለው አገላለጽ የነሐሴን ደረቅ የአየር ሁኔታ የሚያመለክት ሊሆን ይችላል\nHypothesis: ሰኔ እና ሃምሌ ደግሞ በ ቴነሴ በጣም ሞቃት ነው\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: አንድ የቴኔሲ መረጃ ሰጭ የውሻ አየር በማለት ሞቃታማ፣ ዝናብ አልባ የአየር ሁኔታ ለመግለፅ ተጠቅሟል፣ ይህም የውሻ ቀናትን ከሚለው አገላለጽ የነሐሴን ደረቅ የአየር ሁኔታ የሚያመለክት ሊሆን ይችላል\nHypothesis: በነሃሴ ወር  የአየር ሁኔታው ​​​​ሞቃታማ እና ዝናብ የሌለበት ነው\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  }
+]

@@ -1,0 +1,3602 @@
+[
+  {
+    "prompt": "Premise: Urebye, ntabwo nigeze ntekereza kuribyo, ariko narumiwe cyane, ndangije nongeye kumuvugisha tena\nHypothesis: Ntabwo narinongera kumuvugisha \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Urebye, ntabwo nigeze ntekereza kuribyo, ariko narumiwe cyane, ndangije nongeye kumuvugisha tena\nHypothesis: Narimfite intimba nisanga nongeye kumuvugisha \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Urebye, ntabwo nigeze ntekereza kuribyo, ariko narumiwe cyane, ndangije nongeye kumuvugisha tena\nHypothesis: Twagiranye ikiganiro kiza\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bambwiye ko, uh, ko bazahamagara umusore turangije kugirango duhure\nHypothesis: Ntabwo bigeze bambwira ikintu kijyanye noo guhura numuntu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bambwiye ko, uh, ko bazahamagara umusore turangije kugirango duhure\nHypothesis: bambwiye ko hari umusore bazahamagara ngo duhure \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Bambwiye ko, uh, ko bazahamagara umusore turangije kugirango duhure\nHypothesis: Umusore yahageze atinze\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hariho byinshi ushobora kuvuga kuri ibyo ariko ndi bubisimbuke\nHypothesis: Nshaka kukubwira ibyonzi byose byerekarenye nabyo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hariho byinshi ushobora kuvuga kuri ibyo ariko ndi bubisimbuke\nHypothesis: Ntabwo nzabivugaho, nubwo hari byinshi byo kuvuga kuribyo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hariho byinshi ushobora kuvuga kuri ibyo ariko ndi bubisimbuke\nHypothesis: Ntabwo mvuga amateka yumujyi kuko hari byinshi byo kuvuga\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ntabwo rero nzi impamvu\nHypothesis: Nzi neza impamvu yabiteye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntabwo rero nzi impamvu\nHypothesis: Ntabwo nzi impamvu yahinduye amashuri\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ntabwo rero nzi impamvu\nHypothesis: Sinzi impamvu ibyo byabaye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ninjye wenyine uh, wigeze ukora ubugenzuzi bwi, ikizamini mubyumba bito bito\nHypothesis: Sinakundaga kuba arinjyenyine uyobora ubugenzuzi kubizamini\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ninjye wenyine uh, wigeze ukora ubugenzuzi bwi, ikizamini mubyumba bito bito\nHypothesis: Ibizimini byakorewe mubyumba bito bito \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ninjye wenyine uh, wigeze ukora ubugenzuzi bwi, ikizamini mubyumba bito bito\nHypothesis: Hariho bake muri twe bayoboraga ubugenzuzi bwo gukora ikizimani\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndi uh, Umuyobozi mukuru Serija, yarasezeye, nkuko Rick yabivuze\nHypothesis: Ndacyakora kugeza na nubu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ndi uh, Umuyobozi mukuru Serija, yarasezeye, nkuko Rick yabivuze\nHypothesis: Nasezeye muri 2002\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndi uh, Umuyobozi mukuru Serija, yarasezeye, nkuko Rick yabivuze\nHypothesis: Rick yakubwiye ko nasezeye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Hano hari amafaranga ateganijwe kumeza yanjye kandi, um, uh, ni kuri bene Cutty, iryo niryo zina ryumukiriya\nHypothesis: Umukiriya witwa Cutty abona $10000 buri kwezi\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hano hari amafaranga ateganijwe kumeza yanjye kandi, um, uh, ni kuri bene Cutty, iryo niryo zina ryumukiriya\nHypothesis: Uyu numukiriya witwa Cutty\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Hano hari amafaranga ateganijwe kumeza yanjye kandi, um, uh, ni kuri bene Cutty, iryo niryo zina ryumukiriya\nHypothesis: Ntabakiriya tugira bitwa Cutty\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umukobwa ushobora nkufasha ari munzira yerekeranye no mumujyi\nHypothesis: Umukobwa nkeneye ko amfasha aba kure\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umukobwa ushobora nkufasha ari munzira yerekeranye no mumujyi\nHypothesis: Umukobwa ugiye kumfasha ari murikilometero 5\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umukobwa ushobora nkufasha ari munzira yerekeranye no mumujyi\nHypothesis: Ntamuntu ushobora kumfasha \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko baribagabanyijwe nkabari abafasha mumurima nabo gukora murugo, nuko byari bimeze\nHypothesis: Bose bemejeko bazakorera mumurima\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko baribagabanyijwe nkabari abafasha mumurima nabo gukora murugo, nuko byari bimeze\nHypothesis: Ntibashoboraga kumvikana ninde wari gukorera mumurima nuwo gukorera murugo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko baribagabanyijwe nkabari abafasha mumurima nabo gukora murugo, nuko byari bimeze\nHypothesis: Ntibashoboraga kwemeranya ninde ugomba gukora mumurima w ipamba nande ugomba gukoropa hasi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ndashaka kuvuga ko bafite, nka, babyaranye abana batanu, umwe muri bo yarapfuye\nHypothesis: Abana babo bose bararokotse\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ndashaka kuvuga ko bafite, nka, babyaranye abana batanu, umwe muri bo yarapfuye\nHypothesis: Umwana umwe muribo batanu yarapfuye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndashaka kuvuga ko bafite, nka, babyaranye abana batanu, umwe muri bo yarapfuye\nHypothesis: Umwana wapfuye yavutse arwaye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Yavuze ko hari amarira aturutse mu maso ati, noneho abwira Joe azamuke ku rubaraza\nHypothesis: Ubwo yamubwiraga kuzamuka ku rubaraza yari afite amarira mu maso ye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Yavuze ko hari amarira aturutse mu maso ati, noneho abwira Joe azamuke ku rubaraza\nHypothesis: Yahise ahanagura amarira nyuma yo gusukuma Joe ku rubaraza\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yavuze ko hari amarira aturutse mu maso ati, noneho abwira Joe azamuke ku rubaraza\nHypothesis: Yishimiye cyane kubona Joe ku buryo yatangiye kurira\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nubwo indege yaririkwaka umuriro, kuki yashya kandi igashonga ikoresheje icyerekezo kugirango imirasire isohoke\nHypothesis: Imirasire irashobora kugabanywa mugihe cyumuriro\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nubwo indege yaririkwaka umuriro, kuki yashya kandi igashonga ikoresheje icyerekezo kugirango imirasire isohoke\nHypothesis: Imirasire ishobora gutemba mu gice kiyobora indege imaze gushya\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nubwo indege yaririkwaka umuriro, kuki yashya kandi igashonga ikoresheje icyerekezo kugirango imirasire isohoke\nHypothesis: Imirasire ntishobora gusohoka mugihe cy'umuriro\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Uyu ni Umuyobozi mukuru Serija Clem Francis, wasezeye mu ngabo zirwanira mu kirere muri Amerika\nHypothesis: Umutware yasezeye mu ngabo zirwanira mu kirere muri Amerika\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Uyu ni Umuyobozi mukuru Serija Clem Francis, wasezeye mu ngabo zirwanira mu kirere muri Amerika\nHypothesis: Umutware aherutse gusezera mu byumweru bike bishize\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Uyu ni Umuyobozi mukuru Serija Clem Francis, wasezeye mu ngabo zirwanira mu kirere muri Amerika\nHypothesis: Umuyobozi w'ingabo zirwanira mu kirere muri Amerika yatangiye umwuga we muri iki cyumweru\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Byageze aho hari indege ebyiri cyangwa eshatu zihagera mucyumweru kandi sinari nzi aho ziguruka zigana\nHypothesis: Indege zirenga imwe zihagera buri cyumweru\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Byageze aho hari indege ebyiri cyangwa eshatu zihagera mucyumweru kandi sinari nzi aho ziguruka zigana\nHypothesis: Ubwiyongere bwa ambuteyaje yindege buragoye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Byageze aho hari indege ebyiri cyangwa eshatu zihagera mucyumweru kandi sinari nzi aho ziguruka zigana\nHypothesis: Nta ndege zijya zihagera\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bamaze kugira imyitozo mumyenda yuzuye yumuvuduko kandi byantwaye igihe niba ugiye mumyenda yumuvuduko  yuzuye\nHypothesis: Bifata amezi agera kuri atatu kugirango urangize amahugurwa yo gukoresha ikositimu yumuvuduko yuzuye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Bamaze kugira imyitozo mumyenda yuzuye yumuvuduko kandi byantwaye igihe niba ugiye mumyenda yumuvuduko  yuzuye\nHypothesis: Amahugurwa yo gukoresha ikositimu yumuvuduko yuzuye ifata igihe\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Bamaze kugira imyitozo mumyenda yuzuye yumuvuduko kandi byantwaye igihe niba ugiye mumyenda yumuvuduko  yuzuye\nHypothesis: Turashobora kugutoza gukoresha ikositimu yumuvuduko yuzuye mbere yuko umunsi umwe urangira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nashakaga kuvuga ko nta akaga ko kwinjirana bombe kuko itari guturika, tutitaye nu kuntu yakubise hasi\nHypothesis: Icyibombe cyari cyarahagaritswe nujyendesha indege\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nashakaga kuvuga ko nta akaga ko kwinjirana bombe kuko itari guturika, tutitaye nu kuntu yakubise hasi\nHypothesis: Igisasu nticyari gifite amahirwe yo guturika \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nashakaga kuvuga ko nta akaga ko kwinjirana bombe kuko itari guturika, tutitaye nu kuntu yakubise hasi\nHypothesis: Hariho akaga gakomeye mu guturika kwigisasu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi burya bisa neza nibyo ndikugerageza gukora\nHypothesis: Sinzi neza uko ibi bisa kuri wowe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi burya bisa neza nibyo ndikugerageza gukora\nHypothesis: Ndikugerageza gukora ibi, nkuko bigaragara\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kandi burya bisa neza nibyo ndikugerageza gukora\nHypothesis: Ndikugerageza kurangiza umushinga wanjye mucyumweru gitaha\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ariko uko byagenda kose, inyamaswa zikundi kwirekuza igihe cyose, cyane cyane ihene\nHypothesis: Ihene zahungaga ikiraro cyazo buri munsi\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ariko uko byagenda kose, inyamaswa zikundi kwirekuza igihe cyose, cyane cyane ihene\nHypothesis: Ihene zatorokaga kenshi\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ariko uko byagenda kose, inyamaswa zikundi kwirekuza igihe cyose, cyane cyane ihene\nHypothesis: Ihene zabitswe neza kandi zifite umutekano\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Inzugi zarafunzwe tumaze kwinjira\nHypothesis: Inzugi zose zarizifunguye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Inzugi zarafunzwe tumaze kwinjira\nHypothesis: nitwe twari dufite imfunguzo \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inzugi zarafunzwe tumaze kwinjira\nHypothesis: Twarinjiye nubwo imiryango yari ifunze\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nibwirije rero gufata ibiteranyo ngerageza kubikemura uko biri\nHypothesis: Ndumva nizeye ko ibiteranyo aribyo nkeneye kugirango ibi bikemurwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nibwirije rero gufata ibiteranyo ngerageza kubikemura uko biri\nHypothesis: Nta kimenyetso mfite cyo gukoresha imiteranyo gusa,ndakwinginze umpe ibisobanuro birambuye kugirango menye uko nacyemura iki kibazo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nibwirije rero gufata ibiteranyo ngerageza kubikemura uko biri\nHypothesis: Nzabibara nkurikije byose hamwe\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: kandi ibyo ni byinshi muri byo biterwa nuko banyina bari kumiti\nHypothesis: Ababyeyi ni abanywa ibiyobyabwenge\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: kandi ibyo ni byinshi muri byo biterwa nuko banyina bari kumiti\nHypothesis: Ababyeyi ntabwo bafite inyandiko yimiti cyangwa imiti \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: kandi ibyo ni byinshi muri byo biterwa nuko banyina bari kumiti\nHypothesis: Ababyeyi banywa imiti\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Yego nibyiza rwose,hari ubwo imvura yaguye\nHypothesis: Ntabwo nanga imvura\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yego nibyiza rwose,hari ubwo imvura yaguye\nHypothesis: Nibyiza kandi imvura iragwa \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Yego nibyiza rwose,hari ubwo imvura yaguye\nHypothesis: Biteye ubwoba cyane ibyiri izuba ritajya rirangira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Burya ubuzima bwabantu bufite agaciro, kandi niba ushobora kugorora umuntu\nHypothesis: Ubuzima bwose bwagororwa kandi no guhabwa amahirwe ya kabiri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Burya ubuzima bwabantu bufite agaciro, kandi niba ushobora kugorora umuntu\nHypothesis: Ntabantu bakwiriye kugororwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Burya ubuzima bwabantu bufite agaciro, kandi niba ushobora kugorora umuntu\nHypothesis: Hatitawe kukugorora ubuzima bufite akahe agaciro\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yewe mwana ufite ikibazo kidasanzwe cyo gukoresha insinga\nHypothesis: mbere sinigeze mbona ikibazo nkiki cyo gukoresha insinga \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yewe mwana ufite ikibazo kidasanzwe cyo gukoresha insinga\nHypothesis: Gukoresha insinga ntabwo arikibazo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yewe mwana ufite ikibazo kidasanzwe cyo gukoresha insinga\nHypothesis: Hari ikibazo cyatewe no gukoresha insinga zidasanzwe\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Byumvikana nkibishimishije cyane,yego birantangaje kubona ibintu bingahe bazemera\nHypothesis: Ntabwo ntangazwa na gato nuko babyihanganiye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Byumvikana nkibishimishije cyane,yego birantangaje kubona ibintu bingahe bazemera\nHypothesis: Natangajwe nuko bakwemereye kuhatwara ibiryo nibinyobwa\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Byumvikana nkibishimishije cyane,yego birantangaje kubona ibintu bingahe bazemera\nHypothesis: Ndatangajwe nibyo bashobora gukuramo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yewe ariko uko byagenda kose um abana banjye ubu bafite makumyabiri numwe na makumyabiri nine ubwo ndumva ataringombwa\nHypothesis: Ntabwo aringombwa kuko abana banjye barengeje imyaka makumyabiri\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yewe ariko uko byagenda kose um abana banjye ubu bafite makumyabiri numwe na makumyabiri nine ubwo ndumva ataringombwa\nHypothesis: Nshobora kubikora kuva begeranyije imyaka\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yewe ariko uko byagenda kose um abana banjye ubu bafite makumyabiri numwe na makumyabiri nine ubwo ndumva ataringombwa\nHypothesis: Ningombwa kuva bombi bafite imyaka icumi na cumi n'umwe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yego abantu bashoboraga kuba kukazi umwanya uwariwo wose cyangwa ibyemezo byabo bishobora gutekerezwaho mugihe bagomba gufata icyemezo\nHypothesis: Yego, abantu badashobora gutanga urubanza rufatika\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yego abantu bashoboraga kuba kukazi umwanya uwariwo wose cyangwa ibyemezo byabo bishobora gutekerezwaho mugihe bagomba gufata icyemezo\nHypothesis: Yego, abantu bashobora kuba badashonje\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yego abantu bashoboraga kuba kukazi umwanya uwariwo wose cyangwa ibyemezo byabo bishobora gutekerezwaho mugihe bagomba gufata icyemezo\nHypothesis: Yego, abantu bafite ubushobozi bwo gufata ibyemezo ntibigera babangamrwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: oya baracyariho baracyari murugendo bazenguruka kuva mu mpera za mirongo itandatu\nHypothesis: Batangiye urugendo bazenguruka kuva mbere ya 1970\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: oya baracyariho baracyari murugendo bazenguruka kuva mu mpera za mirongo itandatu\nHypothesis: Bakunda gukora ingendo\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: oya baracyariho baracyari murugendo bazenguruka kuva mu mpera za mirongo itandatu\nHypothesis: Baheruka kurangiza urugendo rwabo ubu vuba\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nigute wakora imyitozo\nHypothesis: Urashobora gusobanura uburyo wakora imyitozo?\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nigute wakora imyitozo\nHypothesis: Nshishikajwe na imyitozo kuko nkeneye ibikorwa bimwe na bimwe byumutima\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nigute wakora imyitozo\nHypothesis: Nyamuneka ureke kuvuga ibyerekeye imyitozo\n\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nibyiza ko aribyo byiza ntabwo narinarigeze mbitekerezaho yego\nHypothesis: Icyo nigitekerezo kitafatika nirengagije icyumweru gishize\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nibyiza ko aribyo byiza ntabwo narinarigeze mbitekerezaho yego\nHypothesis: Iyo ni ingingo nziza\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nibyiza ko aribyo byiza ntabwo narinarigeze mbitekerezaho yego\nHypothesis: Amayoberane uvuga ni ingingo nziza\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: amashuri yincuke iminsi ibiri mu cyumweru babyita umunsi wabaturage bakuru wamashuri yincuke ariko akajya mu ikigo cy'abenegihugu bakuru\nHypothesis: Ikigo cyo kwita ku bana bakora buri munsi kubana bari munsi yimyaka itanu gusa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: amashuri yincuke iminsi ibiri mu cyumweru babyita umunsi wabaturage bakuru wamashuri yincuke ariko akajya mu ikigo cy'abenegihugu bakuru\nHypothesis: Babemerera kujyayo inshuro zirenga ebyiri mu cyumweru niba abageze mu zabukuru babishoboye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: amashuri yincuke iminsi ibiri mu cyumweru babyita umunsi wabaturage bakuru wamashuri yincuke ariko akajya mu ikigo cy'abenegihugu bakuru\nHypothesis: Bavuga ko ari umunsi mukuru wo kwita kubageze mu zabukuru ariko byitwa ikigo gikuru\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: iyo niyo yari intego yabo oh\nHypothesis: Nibyo baharaniraga\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: iyo niyo yari intego yabo oh\nHypothesis: Ntabwo aribyo bifuzaga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: iyo niyo yari intego yabo oh\nHypothesis: Bashoboye kugeze ku ntego zabo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kugenzura imbunda bikeneye gukoresha amaboko abiri\nHypothesis: Kimwe cya kabiri mumakosa yimbunda bituruka kumikoreshereze yukuboko kumwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kugenzura imbunda bikeneye gukoresha amaboko abiri\nHypothesis: Inzira nziza igana kugenzura imbunda ni ugukoresha amaguru yombi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kugenzura imbunda bikeneye gukoresha amaboko abiri\nHypothesis: Koresha amaboko yombi niba ushaka kwitoza kugenzura imbunda\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: kandi uh ariko bitunguranye biva ahantu ntazi aho biva ariko\nHypothesis: Sinzi aho bituruka ariko birihuta\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: kandi uh ariko bitunguranye biva ahantu ntazi aho biva ariko\nHypothesis: Biza byihuse ariko nzi aho bishobora guturuka\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: kandi uh ariko bitunguranye biva ahantu ntazi aho biva ariko\nHypothesis: Biza nka molase kandi nzi neza igihe bizazira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: oya mubyukuri ntanubwo mbimenyereye simbikeka\nHypothesis: Ntacyonzi kubiganye nabyo\nLabel:",
+    "prediction": "entacyo",
+    "answer": "entailment",
+    "raw_output": "entacyo"
+  },
+  {
+    "prompt": "Premise: oya mubyukuri ntanubwo mbimenyereye simbikeka\nHypothesis: Ndi injiji mubijyanye nibyurukundo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: oya mubyukuri ntanubwo mbimenyereye simbikeka\nHypothesis: Maze imyaka myinshi mbyiga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yego urabizi ko yari akomeye \nHypothesis: Ntekereza ko azi ko yari akomeye\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yego urabizi ko yari akomeye \nHypothesis: Oya yari ateye ubwoba\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: yego urabizi ko yari akomeye \nHypothesis: Yego yari mwiza cyane\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yego yatanze igitekerezo cyo kubona uh um a uh um umukoropesho warigukoreshwa\nHypothesis: Yatanze igitekerezo cyokugura icyuho\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yego yatanze igitekerezo cyo kubona uh um a uh um umukoropesho warigukoreshwa\nHypothesis: Yatanze igitekerezo cyo gushaka umukoropesho\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: yego yatanze igitekerezo cyo kubona uh um a uh um umukoropesho warigukoreshwa\nHypothesis: Yashakaga kuhasukura amaraso akoresheje umukoropesho\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: nibibi rwose kubona hanze harabaye irasa hafi mu ibice bitatu uturuka iwacu\nHypothesis: Ibyokurasa byibuze byabaye ibirometero 100 uvuye aho ntuye\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: nibibi rwose kubona hanze harabaye irasa hafi mu ibice bitatu uturuka iwacu\nHypothesis: Iraswa ryari hafi y'urugo rwanjye kandi byanteye ubwoba bwo kujya hanze/gusohoka\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: nibibi rwose kubona hanze harabaye irasa hafi mu ibice bitatu uturuka iwacu\nHypothesis: Habayeho kurasa hafi y'urugo rwanjye, mubyukuri ntabwo bimeze neza muri kano gace\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: uh-huh nibyo rwose ntabwo mubyukuri uh bihoraho\nHypothesis: Ntabwo nemeranya nawe, bihoraho\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: uh-huh nibyo rwose ntabwo mubyukuri uh bihoraho\nHypothesis: Ndatekereza ko ushobora kuba ufite ukuri kubijyanye no guhuzagurika kwayo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: uh-huh nibyo rwose ntabwo mubyukuri uh bihoraho\nHypothesis: Uvuze ukuri kubyerekeranye nubuhamye bwabyo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ndikugerageza kubyihanganira \nHypothesis: Ndagerageza kwihangana\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndikugerageza kubyihanganira \nHypothesis: Nukuri nkora uko nshoboye\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndikugerageza kubyihanganira \nHypothesis: Nzabyirengagiza kandi sinzigera nsubiza amaso inyuma\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Tuzabona ibyinjiriro bwacu  mugihe kizaza cyikoranabuhanga\nHypothesis: Turimo kubaka ibanziriza ryibikenewe kubera ejo hazaza h'ikoranabuhanga\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Tuzabona ibyinjiriro bwacu  mugihe kizaza cyikoranabuhanga\nHypothesis: Twubaka tristoriste, kugirango ejo hazaza hazayoborwe na AI\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Tuzabona ibyinjiriro bwacu  mugihe kizaza cyikoranabuhanga\nHypothesis: Turashaka kwirinda ko ikoranabuhanga ritazatsinda\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kurugero, ntarengwa, ingirabuzimafatizo zose zihinduka ibara ry'umuyugubwe\nHypothesis: Mugihe ntarengwa, kimwe cya kabiri cyingirabuzimafatizo zishobora guhinduka mwibara ry'umuyugubwe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kurugero, ntarengwa, ingirabuzimafatizo zose zihinduka ibara ry'umuyugubwe\nHypothesis: Birashoboka ko ingirabuzimafatizo  zihindura ibara\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kurugero, ntarengwa, ingirabuzimafatizo zose zihinduka ibara ry'umuyugubwe\nHypothesis: Rimwe na rimwe, ingirabuzimafatizo zishobora guhinduka zikaba ubururu\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Daniel Yamins numusore mwiza uzi imibare\nHypothesis: Mr Yamins ni umuhanga mu mibare\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Daniel Yamins numusore mwiza uzi imibare\nHypothesis: Bwana Yamins yibandaho ni algebraic geometrie\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Daniel Yamins numusore mwiza uzi imibare\nHypothesis: Bwana Yamins ni umuhanzi ukomeye, ariko numuhanga mubi cyane mumibare \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Niba kandi aribyo, akenshi baba bari hafi yumupaka?\nHypothesis: Nziko bataja bigera bagenda hafi yumupaka\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Niba kandi aribyo, akenshi baba bari hafi yumupaka?\nHypothesis: Ndashaka kumenya, akenshi baba bari mubwongereza?\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Niba kandi aribyo, akenshi baba bari hafi yumupaka?\nHypothesis: Umuvugizi yashakaga ibisobanuro byerekana ninshuro bajya hafi yumupaka\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kandi, ndatekereza ko hari ibimenyetso bya molekuline byerekana ko urusobe rw'ibinyabuzima rukomeje kwiyubaka mu butegetsi bwarokotse kugira ngo rukwirakwize imirongo\nHypothesis: Ibinyabuzima birahinduka cyane\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kandi, ndatekereza ko hari ibimenyetso bya molekuline byerekana ko urusobe rw'ibinyabuzima rukomeje kwiyubaka mu butegetsi bwarokotse kugira ngo rukwirakwize imirongo\nHypothesis: Ibinyabuzima birahinduka ukurikije ubushyuhe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kandi, ndatekereza ko hari ibimenyetso bya molekuline byerekana ko urusobe rw'ibinyabuzima rukomeje kwiyubaka mu butegetsi bwarokotse kugira ngo rukwirakwize imirongo\nHypothesis: Ibinyabuzima ntibijya bihinduka\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hamwe no gusimbuka, kristu/icyuma gisanzwe ntigishobora kubika amakuru menshi\nHypothesis: Kirisiti zisanzwe zifasha hanini mukubika amakuru menshi cyane\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hamwe no gusimbuka, kristu/icyuma gisanzwe ntigishobora kubika amakuru menshi\nHypothesis: Kirisiti zisanzwe ntabwo ari ingirakamaro cyane mukubika amakuru\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Hamwe no gusimbuka, kristu/icyuma gisanzwe ntigishobora kubika amakuru menshi\nHypothesis: Hariho ubundi bwoko bwa kristu zifite akamaro kanini mukubika amakuru ya geografiya ukoresheje imirasire ya laser\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kubwibyo, abantu bakuru ntibakwiriye kwitwaza ugutoza abazajya mumashuri abanza, nkuko rimwe na rimwe babikora mugihe babafasha kumenya ibisubizo cyangwa indi mirimo isa\nHypothesis: Abanyeshyuri bamashuri abanza asanzwe bashobora gukemura ibisakuzo kuruta gukina imikino yo kwigira\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kubwibyo, abantu bakuru ntibakwiriye kwitwaza ugutoza abazajya mumashuri abanza, nkuko rimwe na rimwe babikora mugihe babafasha kumenya ibisubizo cyangwa indi mirimo isa\nHypothesis: Abanyeshyuri bamashuri abanza ntibakeneye ubufasha bwinshi bwo kwiga kwitwaza\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kubwibyo, abantu bakuru ntibakwiriye kwitwaza ugutoza abazajya mumashuri abanza, nkuko rimwe na rimwe babikora mugihe babafasha kumenya ibisubizo cyangwa indi mirimo isa\nHypothesis: Abanyeshuri bamashuri atangira ntabgo bafite ubumenyi bukenewe bwo kwerekana imiterere kugirango bamenye ibisubizo bonyine\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: [Iki Gihugu] cyasamwe mumudendezo no kwitanga kandi jyitangira igitekerezo cy'uko abantu bose baremwe kimwe\nHypothesis: Inyandiko zerekeye iki cyifuzo zanditswe mu nyandiko nyinshi zinyongera\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: [Iki Gihugu] cyasamwe mumudendezo no kwitanga kandi jyitangira igitekerezo cy'uko abantu bose baremwe kimwe\nHypothesis: Hari abantu bamwe bizeraga ko abantu bose bangana\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: [Iki Gihugu] cyasamwe mumudendezo no kwitanga kandi jyitangira igitekerezo cy'uko abantu bose baremwe kimwe\nHypothesis: Iki gihugu cyashingiye ku myizerere ivuga ko hari abantu bamwe basanzwe baruta abandi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hari ubwo kwiriye kumuhimbaza cyane?\nHypothesis: Nzi neza ko nkeneye kumutsinda kubera kunanirwa kwe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hari ubwo kwiriye kumuhimbaza cyane?\nHypothesis: Ndimo nibaza niba akeneye ko mushimira cyane\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Hari ubwo kwiriye kumuhimbaza cyane?\nHypothesis: Harubwo nkwiriye kumushimira cyane kubikorwa bya piyano?\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Urusobekerane rw'urusobekerane rushobora kubakwa mubipimo bikomeye\nHypothesis: Ibindi bipimo birashobora gukoreshwa mukubaka imiyoboro y'urusobe\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Urusobekerane rw'urusobekerane rushobora kubakwa mubipimo bikomeye\nHypothesis: Imiyoboro y'urusobe ni ingirakamaro cyane muburyo bwo kubika amakuru\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Urusobekerane rw'urusobekerane rushobora kubakwa mubipimo bikomeye\nHypothesis: Imiyoboro izunguruka ntishobora gutekerezwa mubipimo bitandukanye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: (mu buryo buteye ubwoba) Oya, oya, sinshaka ko upfa!\nHypothesis: Sinshaka ko upfa!\nLabel:",
+    "prediction": "enta agreement",
+    "answer": "entailment",
+    "raw_output": "enta agreement"
+  },
+  {
+    "prompt": "Premise: (mu buryo buteye ubwoba) Oya, oya, sinshaka ko upfa!\nHypothesis: Ntabwo mbyitayeho nupfa\nLabel:",
+    "prediction": "entai",
+    "answer": "contradiction",
+    "raw_output": "entai"
+  },
+  {
+    "prompt": "Premise: (mu buryo buteye ubwoba) Oya, oya, sinshaka ko upfa!\nHypothesis: Byambabaza cyane uramutse upfuye!\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Yaramanitswe ku mugaragaro ku ya 19 Werurwe 1875, i San Jose, muri Californiya\nHypothesis: Californiya yakoraga iyicwa rusange kugeza mu 1875\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yaramanitswe ku mugaragaro ku ya 19 Werurwe 1875, i San Jose, muri Californiya\nHypothesis: Yagizwe umwere ku bikorwa byose bibi yakoze maze yoherezwa mu nziraye\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Yaramanitswe ku mugaragaro ku ya 19 Werurwe 1875, i San Jose, muri Californiya\nHypothesis: Yamanitswe azira kwigomeka no kwiba amafarasi\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Mu butegetsi bw'akajagari, inyanja y'icyatsi kibisi irakwirakwira\nHypothesis: Inyanja yari ifite ubururu bwimbitse kandi yoroshye nk'ikirahure\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mu butegetsi bw'akajagari, inyanja y'icyatsi kibisi irakwirakwira\nHypothesis: Inyanja yari yuzuyemo amafi mato yikubitaga ku bwato\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mu butegetsi bw'akajagari, inyanja y'icyatsi kibisi irakwirakwira\nHypothesis: Inyanja yari icyatsi kandi ibonekamo ugusebura \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Icyemezo gishya rwose cyemewe n'amategeko cyifuzaga gukora uko cyakabaye kuva mu mvururu zo mu myaka ya za 1860\nHypothesis: Mu myaka ya za 1870, amategeko yose yari yarasenyutse kandi igihugu cyarimo akaduruvayo \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Icyemezo gishya rwose cyemewe n'amategeko cyifuzaga gukora uko cyakabaye kuva mu mvururu zo mu myaka ya za 1860\nHypothesis: Imyaka ya 1860 yari igihe cy'imivurungano\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Icyemezo gishya rwose cyemewe n'amategeko cyifuzaga gukora uko cyakabaye kuva mu mvururu zo mu myaka ya za 1860\nHypothesis: Iteka rishya ry’amategeko ryifuzaga kwagura uburenganzira bw’umurimo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Yagaragaje ko uburyo ubwo ari bwo bwose bwo mu rwego rwo hejuru bwo gutekereza, rst igaragara mu itumanaho rusange, hagati y’umwana n’abahagarariye umuco we mu gihe bakora ibikorwa bihuriweho.\nHypothesis: Abana ntibashobora gusangira uburyo bwo gutekereza buri hejuru \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yagaragaje ko uburyo ubwo ari bwo bwose bwo mu rwego rwo hejuru bwo gutekereza, rst igaragara mu itumanaho rusange, hagati y’umwana n’abahagarariye umuco we mu gihe bakora ibikorwa bihuriweho.\nHypothesis: Uburobyi nigikorwa kimwe kizwi gisangiwe mumico myinshi itandukanye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Yagaragaje ko uburyo ubwo ari bwo bwose bwo mu rwego rwo hejuru bwo gutekereza, rst igaragara mu itumanaho rusange, hagati y’umwana n’abahagarariye umuco we mu gihe bakora ibikorwa bihuriweho.\nHypothesis: Kugabana ibikorwa bisanzwe rimwe na rimwe bifasha mugusangira uburyo bwo hejuru bwo gutekereza\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Uturere tumwe na tumwe twari dufite rezadores cyangwa rezadoras, abayobozi b'umwuka bayoboye abaturage mu masengesho yo gushyingura, kwizihiza umunsi w'abatagatifu n'igihe cyose padiri batabonetse\nHypothesis: Nta n'umwe mu baturanyi bari bafite abayobozi b'umwuka batari abapadiri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Uturere tumwe na tumwe twari dufite rezadores cyangwa rezadoras, abayobozi b'umwuka bayoboye abaturage mu masengesho yo gushyingura, kwizihiza umunsi w'abatagatifu n'igihe cyose padiri batabonetse\nHypothesis: Uturere tumwe na tumwe twari dufite abayobozi b'umwuka batari abapadiri\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Uturere tumwe na tumwe twari dufite rezadores cyangwa rezadoras, abayobozi b'umwuka bayoboye abaturage mu masengesho yo gushyingura, kwizihiza umunsi w'abatagatifu n'igihe cyose padiri batabonetse\nHypothesis: Bamwe mu bayobozi b'umwuka bari bafite umusatsi wirabura\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Mu ikinamico ya sociodramatike nayo, amahirwe yo gukina no guhuza inshingano zitandukanye birashoboka ko bifasha abana gusobanukirwa itandukaniro no gutandukanya abantu mubyifuzo, imyizerere, n'amarangamutima\nHypothesis: Abana barashobora kwiga uburyo abantu basa kandi nuko batandukanye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Mu ikinamico ya sociodramatike nayo, amahirwe yo gukina no guhuza inshingano zitandukanye birashoboka ko bifasha abana gusobanukirwa itandukaniro no gutandukanya abantu mubyifuzo, imyizerere, n'amarangamutima\nHypothesis: Abana barashobora kubona uburyo amoko atandukanye agiye atandukanye\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Mu ikinamico ya sociodramatike nayo, amahirwe yo gukina no guhuza inshingano zitandukanye birashoboka ko bifasha abana gusobanukirwa itandukaniro no gutandukanya abantu mubyifuzo, imyizerere, n'amarangamutima\nHypothesis: Abana ntibashobora kwiga ikintu na kimwe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ingeso nziza cyane y’itegeko nshinga ry’Ubudage nyuma y’intambara, ni yo mpamvu yahitanye abantu benshi ku butegetsi bw’Abanazi\nHypothesis: Ubutegetsi bw'Abanazi bwarabyemeje\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ingeso nziza cyane y’itegeko nshinga ry’Ubudage nyuma y’intambara, ni yo mpamvu yahitanye abantu benshi ku butegetsi bw’Abanazi\nHypothesis: Ubutegetsi bw'Abanazi bwishe abantu bose babigizemo uruhare\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ingeso nziza cyane y’itegeko nshinga ry’Ubudage nyuma y’intambara, ni yo mpamvu yahitanye abantu benshi ku butegetsi bw’Abanazi\nHypothesis: Ubutegetsi bw'Abanazi bwarabihagaritse\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: umwana Sonja yatangiye kwigana uburakari bw'umukobwa we\nHypothesis: Nta muntu n'umwe wari ufite uburakari\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: umwana Sonja yatangiye kwigana uburakari bw'umukobwa we\nHypothesis: Sonja ni umwana\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: umwana Sonja yatangiye kwigana uburakari bw'umukobwa we\nHypothesis: Sonja yararakaye\nLabel:",
+    "prediction": "enta",
+    "answer": "neutral",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: 6 Mu myaka mirongo itanu n'itanu ibanziriza Intambara y'abenegihugu, Urukiko rwakoresheje ubwo bubasha gake gake\nHypothesis: Rimwe na rimwe Urukiko rwakoresheje ubwo bubasha mu myaka ibarirwa muri za mirongo mbere y'intambara y'abenegihugu\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 6 Mu myaka mirongo itanu n'itanu ibanziriza Intambara y'abenegihugu, Urukiko rwakoresheje ubwo bubasha gake gake\nHypothesis: Urukiko rwakoresheje ubwo bubasha inshuro 4 mu myaka mirongo itanu n'itanu ibanziriza intambara y'abenegihugu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: 6 Mu myaka mirongo itanu n'itanu ibanziriza Intambara y'abenegihugu, Urukiko rwakoresheje ubwo bubasha gake gake\nHypothesis: Urukiko rwakoresheje ubwo bubasha inshuro miliyoni 5 mu myaka mirongo itanu n'itanu ibanziriza intambara y'abenegihugu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ndemeza nyakubahwa ko namenyeshejwe byose\nHypothesis: Ndikukubwira ko nahawe ubumenyi kuri byose\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndemeza nyakubahwa ko namenyeshejwe byose\nHypothesis: Urupfu rw'umupolisi ni rwo nabimenyeshejwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndemeza nyakubahwa ko namenyeshejwe byose\nHypothesis: Haribisobanuro birambuye byinshi narinahishwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Amajwi yahungabanije Kapiteni Blood kubitekerezo bye yaratishimiye\nHypothesis: Kapiteni Blood yashoboye gutekereza ibitekerezo bye bitishimiye nta nkomyi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Amajwi yahungabanije Kapiteni Blood kubitekerezo bye yaratishimiye\nHypothesis: Ibitekerezo bya Kapiteni Blood byaciwe n urusaku\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Amajwi yahungabanije Kapiteni Blood kubitekerezo bye yaratishimiye\nHypothesis: Induru y'imbwa yahinduye ibihuha bya kapiteni\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko sinshobora kwibagirwa ko mugihe ntari mwiza kuruta imbata murugo rwa nyirarume wawe muri Barbados, wankoresheje mwineza runaka\nHypothesis: Wangiriye neza nkiri imbata muri Barbados\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko sinshobora kwibagirwa ko mugihe ntari mwiza kuruta imbata murugo rwa nyirarume wawe muri Barbados, wankoresheje mwineza runaka\nHypothesis: Wangiriye nabi bidasanzwe, kandi umfata nabi kuruta umwanda\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ariko sinshobora kwibagirwa ko mugihe ntari mwiza kuruta imbata murugo rwa nyirarume wawe muri Barbados, wankoresheje mwineza runaka\nHypothesis: Nyokorome yankubitaga cyane burimunsi igihe yari antunze\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ngaho, nko mu bilometero birenga bitatu, hari ubutaka--urukuta rutaringaniye rwicyatsi kibisi nibyo byaribyuzuye iburengerazuba\nHypothesis: Ahantu heza cyane hari harikuboneka\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ngaho, nko mu bilometero birenga bitatu, hari ubutaka--urukuta rutaringaniye rwicyatsi kibisi nibyo byaribyuzuye iburengerazuba\nHypothesis: Ikirwa begereye nticyari gituwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ngaho, nko mu bilometero birenga bitatu, hari ubutaka--urukuta rutaringaniye rwicyatsi kibisi nibyo byaribyuzuye iburengerazuba\nHypothesis: Ntibashoboraga kubona ubutaka ubwaribwo bwose mubirometero, uretse inyanja idashira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ndi intumwa ya Nyiricyubahiro muri ibi bice by'ubugome, hamwe na mwene wabo wa Lord Sunderland hafi ya \nHypothesis: Nyiricyubahiro afite intumwa, kandi ndi umwe muri bo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndi intumwa ya Nyiricyubahiro muri ibi bice by'ubugome, hamwe na mwene wabo wa Lord Sunderland hafi ya \nHypothesis: Nyiricyubahiro yanyohereje hano mucyumweru gishize\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndi intumwa ya Nyiricyubahiro muri ibi bice by'ubugome, hamwe na mwene wabo wa Lord Sunderland hafi ya \nHypothesis: Ntabwo mpabwa amabwiriza na Nyiricyubahiro\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yaravuze uti;Nabikesha wowe- cyangwa nibwiraga ko nabikoze.\nHypothesis: Ntiyigeze atekereza ko hari umwenda akurimo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yaravuze uti;Nabikesha wowe- cyangwa nibwiraga ko nabikoze.\nHypothesis: Yaragufitiye umwenda kubufasha wamuhaye ari umusabirizi udafite amafaranga\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Yaravuze uti;Nabikesha wowe- cyangwa nibwiraga ko nabikoze.\nHypothesis: Yatekereje ko hari ideni akurimo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nari nkwiye kubimenya neza kuruta kuza hafi ya Jamaica nijoro\nHypothesis: Nafashe urugendo rwa hafi ya Jamayike izuba rirenze\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nari nkwiye kubimenya neza kuruta kuza hafi ya Jamaica nijoro\nHypothesis: Nagiye muri Jamaica ndi mu bwato bunini\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nari nkwiye kubimenya neza kuruta kuza hafi ya Jamaica nijoro\nHypothesis: Jyewe n'umugore wanjye twageze muri Jamaica kumangwa\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ibitekerezo byab Blood byari kuri ibi nibindi bintu ubwo yaryamye hariya ku buriri bwamangwa\nHypothesis: Blood yagize inzozi zitatekerejwe ku buriri bwe bwamangwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ibitekerezo byab Blood byari kuri ibi nibindi bintu ubwo yaryamye hariya ku buriri bwamangwa\nHypothesis: Blood yarari mubihuha mugihe yaryamye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ibitekerezo byab Blood byari kuri ibi nibindi bintu ubwo yaryamye hariya ku buriri bwamangwa\nHypothesis: Blood yatekerezaga cyane kubijyanye nubwashitse ubwo aheruka kubona nyina\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nukuri rero, ubwo nzajya nkubwira\nHypothesis: Nibyiza noneho, nzakubwira ibyayo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nukuri rero, ubwo nzajya nkubwira\nHypothesis: Ntajambo nzakubwira \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nukuri rero, ubwo nzajya nkubwira\nHypothesis: Ni ukubera ko wasezeranije ko utazasubiramo ibi ndikukubwira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ah! Ni ubuhe buryo bushobora kuba\nHypothesis: Hari umuntu urikubariza inzira\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ah! Ni ubuhe buryo bushobora kuba\nHypothesis: Ubaza ibibazo ari wenyine kandi nta muntu afite hafiye wo kuganira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ah! Ni ubuhe buryo bushobora kuba\nHypothesis: Ubaza ibibazo arihuta kandi akeneye kumenya byihutirwa inzira yo kunyuramo\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ntabwo ntanga inshingano yumwami byoroheje\nHypothesis: Gutanga inshingano z'umwami binyuranyije n'imyitwarire yanjye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ntabwo ntanga inshingano yumwami byoroheje\nHypothesis: Natekereje cyane ku inshingano z'umwami\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntabwo ntanga inshingano yumwami byoroheje\nHypothesis: Nasinyiye icyemezo cyo gutanga inshingano y'Umwami ntabanje kubitekerezaho bwakabiri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yatahuye ko ashobora gusubira inyuma byihuse\nHypothesis: Yatahuye ko afite umunsi wose wo kwisubiraho\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yatahuye ko ashobora gusubira inyuma byihuse\nHypothesis: Yatahuye ko agomba gukora byihutirwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yatahuye ko ashobora gusubira inyuma byihuse\nHypothesis: Iyo aza kuguma ahantu hamwe, yari kuvumburwa\n\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kandi nyamara yabaye uko yabaye kandi akora ibyo yakoze muri iyi myaka itatu ishize, yavuze uko, ariko yabivuze ababaye ubu, nta na kimwe yakoresheje agasuzuguro\nHypothesis: Ntabwo yishimiye ko yishe abagabo benshi mu myaka itatu ishize\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kandi nyamara yabaye uko yabaye kandi akora ibyo yakoze muri iyi myaka itatu ishize, yavuze uko, ariko yabivuze ababaye ubu, nta na kimwe yakoresheje agasuzuguro\nHypothesis: Yavuze yishimye ibyamubayeho na kamere ye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi nyamara yabaye uko yabaye kandi akora ibyo yakoze muri iyi myaka itatu ishize, yavuze uko, ariko yabivuze ababaye ubu, nta na kimwe yakoresheje agasuzuguro\nHypothesis: Yavuze akoresheje ijwi ribabaje\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndakeka ko aribyo nyuma yimyambarire yawe\nHypothesis: Ndakeka ko aribyo abateye nkawe bakora\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndakeka ko aribyo nyuma yimyambarire yawe\nHypothesis: Nasomye kubijyanye nabateye nkawe, n'umuco wabo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndakeka ko aribyo nyuma yimyambarire yawe\nHypothesis: Mbifata ko ibyo bidasanzwe mubateye nkawe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Gucika intege bya muteye umujinya.\nHypothesis: Mu maso he haratumbye cyane\nLabel:",
+    "prediction": "entaile",
+    "answer": "contradiction",
+    "raw_output": "entaile"
+  },
+  {
+    "prompt": "Premise: Gucika intege bya muteye umujinya.\nHypothesis: Yumvise afite ububarare mu nda\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Gucika intege bya muteye umujinya.\nHypothesis: Mu maso he harihuzuye ubwoba\nLabel:",
+    "prediction": "entaile",
+    "answer": "entailment",
+    "raw_output": "entaile"
+  },
+  {
+    "prompt": "Premise: Yari yaramwitegereje n'amaso amurika, ariko abonye mu maso he yihebye, ndetse n'ubwoba bwimbitse bwamuteye mumusatsi, imvugo ye yarahindutse\nHypothesis: Imvugo ye yarahindutse amaze kubona mu masoye \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Yari yaramwitegereje n'amaso amurika, ariko abonye mu maso he yihebye, ndetse n'ubwoba bwimbitse bwamuteye mumusatsi, imvugo ye yarahindutse\nHypothesis: Mu maso he harabagirana abonye ubwoba mu masoye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Yari yaramwitegereje n'amaso amurika, ariko abonye mu maso he yihebye, ndetse n'ubwoba bwimbitse bwamuteye mumusatsi, imvugo ye yarahindutse\nHypothesis: Ntiyari azi niba yari yamurakariye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Agenda yihuta, azenguruka urukuta rwometseho, anyura mu marembo manini yinjira mu gikari\nHypothesis: Kubera ko amarembo manini yari afunze, yasimbutse hejuru y'uruzitiro, yinjira mu gikari\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Agenda yihuta, azenguruka urukuta rwometseho, anyura mu marembo manini yinjira mu gikari\nHypothesis: Amarembo manini niyo yonyine yinjiraga mu gikari\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Agenda yihuta, azenguruka urukuta rwometseho, anyura mu marembo manini yinjira mu gikari\nHypothesis: Hariho amarembo manini yinjira mu gikari\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Uzayizunguza ku giti, nta gushidikanya, yavuganye agasuzuguro\nHypothesis: Yatekereje ko hari umuntu uzajya ku giti\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Uzayizunguza ku giti, nta gushidikanya, yavuganye agasuzuguro\nHypothesis: Yari umugenzacyaha wafashe umujura\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Uzayizunguza ku giti, nta gushidikanya, yavuganye agasuzuguro\nHypothesis: Yongoreraga uburyo bwo guhunga igihugu kugira ngo yirinde gufungwa\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nigute nshobora kuba inyangamugayo kubafunga? Byari mu masezerano\nHypothesis: Sinashoboraga kwizana ngo mbafunge\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nigute nshobora kuba inyangamugayo kubafunga? Byari mu masezerano\nHypothesis: Narabafunze nkimara kubabona\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nigute nshobora kuba inyangamugayo kubafunga? Byari mu masezerano\nHypothesis: Ntabwo nari kwibabarira, iyo nza kubafunga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: uyu mwaka urangiye ndikumuhiga\nHypothesis: maze umwaka mukurikirana hafi atabizi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: uyu mwaka urangiye ndikumuhiga\nHypothesis: maze hafi icyumweru gusa mukurikirana\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: uyu mwaka urangiye ndikumuhiga\nHypothesis: Mugihe cyumwaka ushize na mukurikiranaga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Inzu ndangamurage ntabwo ikomeye kuri kataloge cyangwa ikirango\nHypothesis: Inzu ndangamurage ntabwo ikunda gushyirwaho ikimenyetso\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Inzu ndangamurage ntabwo ikomeye kuri kataloge cyangwa ikirango\nHypothesis: Inzu ndangamurage ntabwo ifana udutabo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Inzu ndangamurage ntabwo ikomeye kuri kataloge cyangwa ikirango\nHypothesis: Ingingo ikomeye yinzu ndangamurage ni kataloge\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Aya masoko yuguruye kandi ni nahantu hashimishije ho guhaha i Beijing\nHypothesis: Beijing ifite amasoko yuguruye arimo amaduka ashimishije cyane\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Aya masoko yuguruye kandi ni nahantu hashimishije ho guhaha i Beijing\nHypothesis: Amasoko yuguruye i Beijing niyo ashimishije kwisi\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Aya masoko yuguruye kandi ni nahantu hashimishije ho guhaha i Beijing\nHypothesis: Amategeko akomeye i Beijing abuza amasoko yuguruye mu mbibi z'umujyi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ikigobe kinini ku nkombe y’amajyaruguru yuburengerazuba gikora icyambu cyiza, ariko amazi ninyanja birashobora kwandura\nHypothesis: Amazi ninyanja bihora bisukuye\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ikigobe kinini ku nkombe y’amajyaruguru yuburengerazuba gikora icyambu cyiza, ariko amazi ninyanja birashobora kwandura\nHypothesis: Amazi ninyanja birashobora kuba byanduye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ikigobe kinini ku nkombe y’amajyaruguru yuburengerazuba gikora icyambu cyiza, ariko amazi ninyanja birashobora kwandura\nHypothesis: Amazi yanduye kubera umwanda\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ibyo bicu ni amabanki, kandi umuhanda biriho witwa Milla de Oro, cyangwa Golden Mile\nHypothesis: Nta na kimwe mu bicu biri hejuru ya Golden Mile ari banki\n\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ibyo bicu ni amabanki, kandi umuhanda biriho witwa Milla de Oro, cyangwa Golden Mile\nHypothesis: Ibirere biri kuri Golden Mile ni banki\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ibyo bicu ni amabanki, kandi umuhanda biriho witwa Milla de Oro, cyangwa Golden Mile\nHypothesis: Ibicu biri kuri Golden Mile ni ubwoko butandukanye bwubucuruzi, harimo na banki\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kamere ihagije rero, uruhare mu Ntambara ya Kabiri y'Isi Yose rwatangiranye na gahunda yo guhugura ikirere cy’Ubwongereza Commonwealth, ikoresheje ikirere cyiza cya Kanada mu gutegura abaderevu ku rugamba\nHypothesis: Kanada yari ifite ikirere gifite umutekano\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kamere ihagije rero, uruhare mu Ntambara ya Kabiri y'Isi Yose rwatangiranye na gahunda yo guhugura ikirere cy’Ubwongereza Commonwealth, ikoresheje ikirere cyiza cya Kanada mu gutegura abaderevu ku rugamba\nHypothesis: Ikirere cya Kanada nticyari gifite misile\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kamere ihagije rero, uruhare mu Ntambara ya Kabiri y'Isi Yose rwatangiranye na gahunda yo guhugura ikirere cy’Ubwongereza Commonwealth, ikoresheje ikirere cyiza cya Kanada mu gutegura abaderevu ku rugamba\nHypothesis: Ikirere cya Kanada cyari giteye akaga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi bakomeza kwihangana no gufasha, nubwo bazi ko inkombe zabo nziza zitakiri izabo gusa\nHypothesis: Bararakaye kandi barakarira abantu bose dore ko bagomba gusangira inkombe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi bakomeza kwihangana no gufasha, nubwo bazi ko inkombe zabo nziza zitakiri izabo gusa\nHypothesis: ubu bagomba gusangira inkombe nabandi bantu \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kandi bakomeza kwihangana no gufasha, nubwo bazi ko inkombe zabo nziza zitakiri izabo gusa\nHypothesis: Baribatunze ibirometero magana atanu byimbere yinyanja\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kublai Khan yubatse umurwa mukuru we mu 1279 ku nkombe z'ikiyaga cya Beihai cya Beijing, aho ubu butunzi bwe bwa cyami bukomeje kugaragara kugeza uyu munsi\nHypothesis: Kublai Khan yashinze umurwa mukuru muri Tayiwani\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kublai Khan yubatse umurwa mukuru we mu 1279 ku nkombe z'ikiyaga cya Beihai cya Beijing, aho ubu butunzi bwe bwa cyami bukomeje kugaragara kugeza uyu munsi\nHypothesis: Kublai Khan afite ubutunzi muri Beijing\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kublai Khan yubatse umurwa mukuru we mu 1279 ku nkombe z'ikiyaga cya Beihai cya Beijing, aho ubu butunzi bwe bwa cyami bukomeje kugaragara kugeza uyu munsi\nHypothesis: Kublai Khan yari umuntu wubahwa cyane\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kwishyira hamwe byoroshye n’umuryango w’Abongereza gusa amashuri y’abaporotesitanti yemeye abana babo Abayahudi bo mu Burayi bw’iburasirazuba barangirije kumamashuri y’abakire ya Westmount cyangwa bimukira i Toronto\nHypothesis: Abayahudi bo mu Burayi bw'i Burasirazuba bumvikananga neza nabantu bose\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kwishyira hamwe byoroshye n’umuryango w’Abongereza gusa amashuri y’abaporotesitanti yemeye abana babo Abayahudi bo mu Burayi bw’iburasirazuba barangirije kumamashuri y’abakire ya Westmount cyangwa bimukira i Toronto\nHypothesis: Abayahudi ntabwo bakenewe nabandi baturage\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kwishyira hamwe byoroshye n’umuryango w’Abongereza gusa amashuri y’abaporotesitanti yemeye abana babo Abayahudi bo mu Burayi bw’iburasirazuba barangirije kumamashuri y’abakire ya Westmount cyangwa bimukira i Toronto\nHypothesis: Abayahudi biyunze byoroshye n'umuryango w'Abongereza\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Niba bishoboka, imenyereze umugambi mbere\nHypothesis: Ntujye mu mugambi mbere; bizangiza kwishimisha nyuma\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Niba bishoboka, imenyereze umugambi mbere\nHypothesis: Gerageza gusobanukirwa numugambi mbere, niba ubishoboye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Niba bishoboka, imenyereze umugambi mbere\nHypothesis: Uzasanga isomo ryoroshye nushobora gusobanukirwa numugambi wigitabo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inzu ye yo kumushyingura, m 27 (88 ft) munsi yubutaka, ikozwe muri marimari kandi ifite metero kare 1200 (13,000 sq ft)\nHypothesis: Yashyinguwe mu nsi ya metero zirenga 20\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Inzu ye yo kumushyingura, m 27 (88 ft) munsi yubutaka, ikozwe muri marimari kandi ifite metero kare 1200 (13,000 sq ft)\nHypothesis: Yari umuntu ukomeye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inzu ye yo kumushyingura, m 27 (88 ft) munsi yubutaka, ikozwe muri marimari kandi ifite metero kare 1200 (13,000 sq ft)\nHypothesis: Inzu ye yo kumushyingura ikozwe mu mbaho\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Wibuke guhisha ibintu byose byoroshye kuva ku inkende \nHypothesis: Hisha ibyo utunze kuva ku inkende \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Wibuke guhisha ibintu byose byoroshye kuva ku inkende \nHypothesis: Inkende zishishikajwe cyane nibintu byinshi, harimo na nibyo utunze byawe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Wibuke guhisha ibintu byose byoroshye kuva ku inkende \nHypothesis: Ntugomba guhisha inkende ibyo utunze \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imyaka igera ku 1.400 mbere yuko Ingoro ya Estei yubakwa, Milreu yari inzu nini yumuntu ukomeye mugihugu\nHypothesis: Milreu yari kilometero 10 uvuye kubintu byose\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Imyaka igera ku 1.400 mbere yuko Ingoro ya Estei yubakwa, Milreu yari inzu nini yumuntu ukomeye mugihugu\nHypothesis: Milreu yari hanze mu gihugu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imyaka igera ku 1.400 mbere yuko Ingoro ya Estei yubakwa, Milreu yari inzu nini yumuntu ukomeye mugihugu\nHypothesis: Milreu yari rwagati mu mujyi\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ubushyuhe bwo mu nyanja buratandukanye hagati ya 18e na 24e C (64-75e F)\nHypothesis: Ubushyuhe bwo mu nyanja buhora buhinduka, ariko ntibujya munsi bukonje\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ubushyuhe bwo mu nyanja buratandukanye hagati ya 18e na 24e C (64-75e F)\nHypothesis: Ubushyuhe bwo mu nyanja buhora kumwanya umwe umwaka wose\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ubushyuhe bwo mu nyanja buratandukanye hagati ya 18e na 24e C (64-75e F)\nHypothesis: Urebye ubushyuhe buba buri hejuru kumanywa, iyo hashyushye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Parike y'igihugu ya Kinabalu ni kamwe mu turere dutandatu turinzwe muri gihugu\nHypothesis: Parike y'igihugu ya Kinabalu ifite inzovu icumi n'imvubu esheshatu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Parike y'igihugu ya Kinabalu ni kamwe mu turere dutandatu turinzwe muri gihugu\nHypothesis: Iguhugu gifite uturere turinzwe, harimo na parike y'igihugu ya Kinabalu\nLabel:",
+    "prediction": "entai",
+    "answer": "entailment",
+    "raw_output": "entai"
+  },
+  {
+    "prompt": "Premise: Parike y'igihugu ya Kinabalu ni kamwe mu turere dutandatu turinzwe muri gihugu\nHypothesis: Muri rusange hari uturere dutatu turinzwe mugihugu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Uzareba amashusho yinkuru ya Anne na Amsterdam hamwe namafoto nibihangano byicyo gihe\nHypothesis: Ntamafoto uzabona\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Uzareba amashusho yinkuru ya Anne na Amsterdam hamwe namafoto nibihangano byicyo gihe\nHypothesis: Uzabona amafoto\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Uzareba amashusho yinkuru ya Anne na Amsterdam hamwe namafoto nibihangano byicyo gihe\nHypothesis: Uzabona amwe mumafoto yambere\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Treasure Beach nigice cyonyine cyo kuruhukiramo wavuga, hamwe namahoteri make gusa arambuye hejuru yumusenyi hatatu\nHypothesis: Ntabwo haboneka mahoteri menshi kubantu basura Treasure Beach\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Treasure Beach nigice cyonyine cyo kuruhukiramo wavuga, hamwe namahoteri make gusa arambuye hejuru yumusenyi hatatu\nHypothesis: Hari hoteri imwe yinyenyeri enye iboneka kubakerarugendo basura Treasure Beach\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Treasure Beach nigice cyonyine cyo kuruhukiramo wavuga, hamwe namahoteri make gusa arambuye hejuru yumusenyi hatatu\nHypothesis: Treasure Beach ni imwe muri resitora nyinshi ziri muri kariya gace\n\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Impeshyi izana ikirere gishyushye (ariko ntabwo gishyushye cyane) ubushyuhe bwo mu nyanja, bituma biba byiza kwibira, guswera, nindi siporo yamazi\nHypothesis:  Burigihe ni dogere 100 cyangwa birengeje mugihe cyizuba\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Impeshyi izana ikirere gishyushye (ariko ntabwo gishyushye cyane) ubushyuhe bwo mu nyanja, bituma biba byiza kwibira, guswera, nindi siporo yamazi\nHypothesis: Ubusanzwe ni 75 mugihe cyizuba\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Impeshyi izana ikirere gishyushye (ariko ntabwo gishyushye cyane) ubushyuhe bwo mu nyanja, bituma biba byiza kwibira, guswera, nindi siporo yamazi\nHypothesis: Harubushyuhe bwinshi mugihe cyizuba\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mu byuzi harimo kimwe gituwe n'abashyitsi bajugunya mu biceri bizeye ko bazakubita umwe ku mutwe wakanyamasyo, inzira yizewe yo kugera ku mahirwe\nHypothesis: Abantu ntibigera bajugunyamo amafaranga kuko bitera umwaku mubi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mu byuzi harimo kimwe gituwe n'abashyitsi bajugunya mu biceri bizeye ko bazakubita umwe ku mutwe wakanyamasyo, inzira yizewe yo kugera ku mahirwe\nHypothesis: Abantu bajugunyamo ibiceri nubwo ikimenyetso kibibujije\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mu byuzi harimo kimwe gituwe n'abashyitsi bajugunya mu biceri bizeye ko bazakubita umwe ku mutwe wakanyamasyo, inzira yizewe yo kugera ku mahirwe\nHypothesis: Abantu bajugunya ibiceri mumazi\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Umujyi wa Nafplio uri ku cyambu hakorerwa ibirindiro byiza byo kuzenguruka , cyangwa nahantu ho gusangirira ibya saa sita mugihe uri murugendo rwawe\nHypothesis: Nafplio hafite icyerekezo cyiza\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umujyi wa Nafplio uri ku cyambu hakorerwa ibirindiro byiza byo kuzenguruka , cyangwa nahantu ho gusangirira ibya saa sita mugihe uri murugendo rwawe\nHypothesis: Nafplio ni ishingiro ribi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umujyi wa Nafplio uri ku cyambu hakorerwa ibirindiro byiza byo kuzenguruka , cyangwa nahantu ho gusangirira ibya saa sita mugihe uri murugendo rwawe\nHypothesis: Nafplio ni ishingiro ryiza\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: I Prinsengracht, Otto Frank n'umuryango we bihishe mu cyumba cy’ubucuruzi bwabo imyaka irenga ibiri mbere yuko bavumburwa\nHypothesis: Otto Frank bamufashe kumunsi wa kabiri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: I Prinsengracht, Otto Frank n'umuryango we bihishe mu cyumba cy’ubucuruzi bwabo imyaka irenga ibiri mbere yuko bavumburwa\nHypothesis: Otto Frank yarihishe mumezi arenga 25\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: I Prinsengracht, Otto Frank n'umuryango we bihishe mu cyumba cy’ubucuruzi bwabo imyaka irenga ibiri mbere yuko bavumburwa\nHypothesis: Otto Frank yarihishe kugeza igihe Abanazi bamubonye\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Uturere twinshi na za leta zibanze bakeneye inyongera ya bacunga mari. \nHypothesis: Leta zibanze zikora amatejyeko yazo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Uturere twinshi na za leta zibanze bakeneye inyongera ya bacunga mari. \nHypothesis: Leta zibanze ntacyo zikenera \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Uturere twinshi na za leta zibanze bakeneye inyongera ya bacunga mari. \nHypothesis: Hari bindi byinyongera bikenewe byatazwe na leta zibanze.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ishami rishizwe intangzamakuru numutekano bakora amahugurwa hagati yibyiciro 8 na 12 mukwezi \nHypothesis: Umutwe wumutekano ujyira amahugurwa 9 mu kwezi \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ishami rishizwe intangzamakuru numutekano bakora amahugurwa hagati yibyiciro 8 na 12 mukwezi \nHypothesis: Umutwe wumutekano ujyira amahugurwa umunsi umwe mukwezi  \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ishami rishizwe intangzamakuru numutekano bakora amahugurwa hagati yibyiciro 8 na 12 mukwezi \nHypothesis: Umutwe wumutekano ujyira amahugurwa menshi mu mwaka \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ariko, mubyibanze ikorana buhanga ryarangijwe kare\nHypothesis: Ikorana buhanga ryagize ikiciro cya mbere \nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko, mubyibanze ikorana buhanga ryarangijwe kare\nHypothesis: Ikorana buhanga ryaje muciciro cya nyuma \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ariko, mubyibanze ikorana buhanga ryarangijwe kare\nHypothesis: Hatabayeho igihe cyibanze , ikoranabuhanga ryashoboraga gushirwa muciciro cyanyuma \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ingaruka, abashingamatejyeko ba leta nabandi bayobozi batangeye ubundi buryo bwogutekereza, kwinjizamo izindi nzira zo kujyeza kuntego no gukoresha amakuru mashya kubafasha mugushiraho  ibyemezo\nHypothesis: Abahagarariye leta bariguhindura imikorere\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ingaruka, abashingamatejyeko ba leta nabandi bayobozi batangeye ubundi buryo bwogutekereza, kwinjizamo izindi nzira zo kujyeza kuntego no gukoresha amakuru mashya kubafasha mugushiraho  ibyemezo\nHypothesis: Abahagarariye leta barikujyerajyeza kongera ingufu mugutekereza bitandukanye\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ingaruka, abashingamatejyeko ba leta nabandi bayobozi batangeye ubundi buryo bwogutekereza, kwinjizamo izindi nzira zo kujyeza kuntego no gukoresha amakuru mashya kubafasha mugushiraho  ibyemezo\nHypothesis: Abahagarariye leta banze guhindura imibereho yabo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Amadosiye akeneye gusobanurwa kubera abakiriya basoma urundi rurimi rutari icyongereza\nHypothesis: Amadosiye yemerewe kuba mucyongereza gusa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Amadosiye akeneye gusobanurwa kubera abakiriya basoma urundi rurimi rutari icyongereza\nHypothesis: Amadosiye ashobora gushirwa mucyongereza cyangwa ikirusiya. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Amadosiye akeneye gusobanurwa kubera abakiriya basoma urundi rurimi rutari icyongereza\nHypothesis: Amadosiye ashobora gushirwa muzindi ndimi.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Izindi mpano ziri munzira kandi zirateganijwe \nHypothesis: Byinshi mumbaraga zacu biri mukifuzo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Izindi mpano ziri munzira kandi zirateganijwe \nHypothesis: Ntakindi dufite giteganijwe imbere \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Izindi mpano ziri munzira kandi zirateganijwe \nHypothesis: Haricyo dufite giteganijwe \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ukubiyemo igihe, gusiba dosiye zumwimerere za komputa no kubura uruhushya  ryo kujyera kuma dosiye akenewe\nHypothesis: basibye amadosiye ya komputa yo muri IBM\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ukubiyemo igihe, gusiba dosiye zumwimerere za komputa no kubura uruhushya  ryo kujyera kuma dosiye akenewe\nHypothesis: Basibye amadosiye yumwimerere ya komputa \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ukubiyemo igihe, gusiba dosiye zumwimerere za komputa no kubura uruhushya  ryo kujyera kuma dosiye akenewe\nHypothesis: Babitse amadosiye yose yumwimerere\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umwe mubahagarariye , wari wabasuye mbere , yongeye gusura uwatanze isoko rishya kugirango asubize ibibazo, no kuganira kubibazo byagaragaye mubimwe mubisabwa\nHypothesis: Uhagarariye yasuye mugihe cyisaha \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Umwe mubahagarariye , wari wabasuye mbere , yongeye gusura uwatanze isoko rishya kugirango asubize ibibazo, no kuganira kubibazo byagaragaye mubimwe mubisabwa\nHypothesis: Habayeho usurwa nuhagarariye \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Umwe mubahagarariye , wari wabasuye mbere , yongeye gusura uwatanze isoko rishya kugirango asubize ibibazo, no kuganira kubibazo byagaragaye mubimwe mubisabwa\nHypothesis: Ntabwo twasuwe \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nkwizigama ntabwo bigira ingaruka kubutunzi gusa ahubwo nubutunzi bugira ingaruka kuburyo abantu bahitamo kuzigama\nHypothesis: Amahitamo niba wazigama cyagwa hoya , bivana nubutunzi  umuntu afite \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nkwizigama ntabwo bigira ingaruka kubutunzi gusa ahubwo nubutunzi bugira ingaruka kuburyo abantu bahitamo kuzigama\nHypothesis: ubutunzi no kwizigama ntibigira isano muburyo aribwo bwose\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nkwizigama ntabwo bigira ingaruka kubutunzi gusa ahubwo nubutunzi bugira ingaruka kuburyo abantu bahitamo kuzigama\nHypothesis: Abakire birashoboka ko bizigama byinshi mubyobinjiza \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Murujyero , umuryango twizemo warufite ijyero ebyiri zasabaga ko sosiete ihita ikoresha ubucyuruzi bushya noguhundura imikorere kujyirango bajyere kumikurire yubucuruzi\nHypothesis: Nubwo rwose hari ibintu bibiri bisabwa , ntibyari bikenewe kujyirango sosiete ikore ihinduka mumiyoborere yayo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Murujyero , umuryango twizemo warufite ijyero ebyiri zasabaga ko sosiete ihita ikoresha ubucyuruzi bushya noguhundura imikorere kujyirango bajyere kumikurire yubucuruzi\nHypothesis: Guhuza sosiete ibyiri mwishirahamwe rimwe , noguhindura imiyoborere, byateje ingaruka zamacyakubiri mumikorere\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Murujyero , umuryango twizemo warufite ijyero ebyiri zasabaga ko sosiete ihita ikoresha ubucyuruzi bushya noguhundura imikorere kujyirango bajyere kumikurire yubucuruzi\nHypothesis: Twasuzumye amasosiete yahujwe, twihutiye guhundura imikorere kujyirango tujyere kubyifuzo byabo byubucuruzi\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: uko byaribimeze , twari dufite impujyejyeko , kwishyurwa byari gusinkwa   mbere yo kwemeza ko habayeho ijyendo.\nHypothesis: Twarituziko kwishyurwa bizatinda \nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: uko byaribimeze , twari dufite impujyejyeko , kwishyurwa byari gusinkwa   mbere yo kwemeza ko habayeho ijyendo.\nHypothesis: twizeye ko kwishyurwa byarigukorwa mbere y'ijyenzura\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: uko byaribimeze , twari dufite impujyejyeko , kwishyurwa byari gusinkwa   mbere yo kwemeza ko habayeho ijyendo.\nHypothesis: Twacyetse ko kwishyurwa byari gukorwa mbere kandi hakabamo uburiganya. \nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ikoranabuhanga rirakoreshwa cyane mumikorere yubucuruzi muri aya masosiete kuko iterambere rifatwa nkiryemeza ubucuruzi ntabwo ari igikoresho gusa. \nHypothesis: Sofutiware ipanga igihe nimwe mwiterambere ubucuruzi bwibandaho cyane. \nLabel:",
+    "prediction": "entaile",
+    "answer": "neutral",
+    "raw_output": "entaile"
+  },
+  {
+    "prompt": "Premise: Ikoranabuhanga rirakoreshwa cyane mumikorere yubucuruzi muri aya masosiete kuko iterambere rifatwa nkiryemeza ubucuruzi ntabwo ari igikoresho gusa. \nHypothesis: ikorana buhanga nigikoresho ntabwo bishoboza ubucuruz i\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ikoranabuhanga rirakoreshwa cyane mumikorere yubucuruzi muri aya masosiete kuko iterambere rifatwa nkiryemeza ubucuruzi ntabwo ari igikoresho gusa. \nHypothesis: Ubu bucuruzi bushimagira ikoranabuhanga cyane \nLabel:",
+    "prediction": "enta",
+    "answer": "entailment",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: ibitekerezo bibiri biboneka mubitabo , bizakenerwa mugutanga amakuru mubushakashatsi buzaza\nHypothesis: Ibitabo birashobora guhindura uburyo bwubushakashatsi\nLabel:",
+    "prediction": "enta",
+    "answer": "neutral",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: ibitekerezo bibiri biboneka mubitabo , bizakenerwa mugutanga amakuru mubushakashatsi buzaza\nHypothesis: ibitabo birashobora guhindura ubushakashatsi muminsi irimbere\nLabel:",
+    "prediction": "entaile",
+    "answer": "entailment",
+    "raw_output": "entaile"
+  },
+  {
+    "prompt": "Premise: ibitekerezo bibiri biboneka mubitabo , bizakenerwa mugutanga amakuru mubushakashatsi buzaza\nHypothesis: ntakindi cyogukora muguhindura ubushakashatsi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imirongo igizwe nudusanduku, irerekana urujyero rwimibare hamwe nimirongo igizwe na diyama irerekana igihombo cyo kwimura akazi kuyindi sosiete. \nHypothesis: imirongo irabara urujyero rwubutumwa kuri 10 kwijana \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Imirongo igizwe nudusanduku, irerekana urujyero rwimibare hamwe nimirongo igizwe na diyama irerekana igihombo cyo kwimura akazi kuyindi sosiete. \nHypothesis: imirongo ntakindi yerekana uretse inzira. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imirongo igizwe nudusanduku, irerekana urujyero rwimibare hamwe nimirongo igizwe na diyama irerekana igihombo cyo kwimura akazi kuyindi sosiete. \nHypothesis: imirongo irerekana urujyero  ruri muribuributumwa. \nLabel:",
+    "prediction": "entaila",
+    "answer": "entailment",
+    "raw_output": "entaila"
+  },
+  {
+    "prompt": "Premise: Hifashijwe nijyenzura ryingaruka, Centrelink yatangije uburyo bwokwirinda na kwigisha abafitemo inyungu nabakozi ibisabwa mugukora raporo yibyinjira. \nHypothesis: Centrelink ntabwo yarizi uko bakemura ikibazo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hifashijwe nijyenzura ryingaruka, Centrelink yatangije uburyo bwokwirinda na kwigisha abafitemo inyungu nabakozi ibisabwa mugukora raporo yibyinjira. \nHypothesis: Centrelink yarifite uburyo bwinshi  bwo kwigisha abantu uko bakora raporo yibyinjiye kuko leta yariri gutakaza amafaranga menshi mumakosa. \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hifashijwe nijyenzura ryingaruka, Centrelink yatangije uburyo bwokwirinda na kwigisha abafitemo inyungu nabakozi ibisabwa mugukora raporo yibyinjira. \nHypothesis: Centrelink yarifite uburyo bwinshi bwo kwijyisha abantu kugura raporo yibyinjiye. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ibi byateje imyigaragabyo yukuntu byaribikozwe mbere yuko amasosiete yongera gushora imari ihenze mubikoresho byobukorikori no kubaka ibikoresho byibicuruzwa. \nHypothesis: Bashoboraga kwerekana uko igishushanyo cyakoraga\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ibi byateje imyigaragabyo yukuntu byaribikozwe mbere yuko amasosiete yongera gushora imari ihenze mubikoresho byobukorikori no kubaka ibikoresho byibicuruzwa. \nHypothesis: berekaga isosiete ko bitaribyo gukora inganda nshya\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ibi byateje imyigaragabyo yukuntu byaribikozwe mbere yuko amasosiete yongera gushora imari ihenze mubikoresho byobukorikori no kubaka ibikoresho byibicuruzwa. \nHypothesis: Ntabwo baribazi uko bigaragabya kungaruka zubushoramari\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ingufu z'amajyepfo ya Carolina byatanze undi musaruro mumwaka ukurikira\nHypothesis: Ntihabayeho ubufatanye mumajyepfo ya Carolina \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ingufu z'amajyepfo ya Carolina byatanze undi musaruro mumwaka ukurikira\nHypothesis: SC bakoze hamwe \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ingufu z'amajyepfo ya Carolina byatanze undi musaruro mumwaka ukurikira\nHypothesis: Abademokarate n'abarepublikani bo mumajepfo ya Carolina barakorana \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nkuko byatangajwe ninama yimiyoborera ya 605(b), impamyabushobozi ntabwo byatazwe bitandukanye nubuyobozi bwubucuruzi buto (SBA)Umukuru wubujyanama \nHypothesis: Ubuyobozi ntabwo bwatanze SBA impamya bushobozi, babirekeye ibiro byisuzuma\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nkuko byatangajwe ninama yimiyoborera ya 605(b), impamyabushobozi ntabwo byatazwe bitandukanye nubuyobozi bwubucuruzi buto (SBA)Umukuru wubujyanama \nHypothesis: Ubuyobozi ntabwo bwatanze impamye bushobozi kuri (SBA)\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nkuko byatangajwe ninama yimiyoborera ya 605(b), impamyabushobozi ntabwo byatazwe bitandukanye nubuyobozi bwubucuruzi buto (SBA)Umukuru wubujyanama \nHypothesis: Ubuyobozi bwatanze Impamya bushobozi (SBA) kuri buriwese wayisabaga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Iyo ihuzwa ryamahoteli nibiciro ribaye, ijyenzura ryijyendo rirakorwa \nHypothesis: Hoteli nyinshi zigihugu zemera kwishyura kwi karita yinguzanyo \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Iyo ihuzwa ryamahoteli nibiciro ribaye, ijyenzura ryijyendo rirakorwa \nHypothesis: Urujyendo rwa jyenzurwaga nimyishyurire ya hoteli \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Iyo ihuzwa ryamahoteli nibiciro ribaye, ijyenzura ryijyendo rirakorwa \nHypothesis: Ntaburyo bwo kujyenzura ko urujyendo rwabaye cyangwa hoya\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Urujyero, twasuye umurwa mukuru wigihugu ufite ingo zirenga 600 za sosiete za sofutiware\nHypothesis: Imijyi mikuru iherereye aheza kubyirekeye sosiete za sofutiweya\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Urujyero, twasuye umurwa mukuru wigihugu ufite ingo zirenga 600 za sosiete za sofutiware\nHypothesis: Imujyi umwe ufite sossiete za sofutiweya nyinshi\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Urujyero, twasuye umurwa mukuru wigihugu ufite ingo zirenga 600 za sosiete za sofutiware\nHypothesis: Amasosiete ya sofutiweya yirinda imijyi mikuru kubera impanvu zamatejyeko \nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Mugupima imikorere, biragoye kujyera kubutungane\nHypothesis: urashobora kuba intungane iyo ushizeho imbaraga zihajyije. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mugupima imikorere, biragoye kujyera kubutungane\nHypothesis: Ntushobora kuba intungane\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mugupima imikorere, biragoye kujyera kubutungane\nHypothesis: Ntushobora kuba intungane kuko twese turi abanyantegenye\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Umuvandimwe wakodesheje icyumba cya Hazmi and Mihdhar muri 2000 numuturage winyanga mugayo wubahiriza amatejyeko , kandi ufite umubano mwiza nabapolisi na FBI.\nHypothesis: Hazmi na mihdar baguze inzu kandi nta kuvugana numuntu ariwe wese. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umuvandimwe wakodesheje icyumba cya Hazmi and Mihdhar muri 2000 numuturage winyanga mugayo wubahiriza amatejyeko , kandi ufite umubano mwiza nabapolisi na FBI.\nHypothesis: Hazmi na  Mihdar bakodesheje icyumba umwaka wose kuri $500 kumunsi\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Umuvandimwe wakodesheje icyumba cya Hazmi and Mihdhar muri 2000 numuturage winyanga mugayo wubahiriza amatejyeko , kandi ufite umubano mwiza nabapolisi na FBI.\nHypothesis: Hazmi na Mihdar bakodesheje icyumba \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: kubwurugendo rwabo rwo muri Bosnia, reba raporo yiberereza ,nibibazo bya  bagize  Saudi Al Qaeda  ukwakira 3,2004.\nHypothesis: Umunyamuryango wa al Qaeda yagiye muri Bosiniya inshuro 18 muri 2001 \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: kubwurugendo rwabo rwo muri Bosnia, reba raporo yiberereza ,nibibazo bya  bagize  Saudi Al Qaeda  ukwakira 3,2004.\nHypothesis: Umunyamuryango wa al Qaeda yagiye muri Bosiniya \nLabel:",
+    "prediction": "enta",
+    "answer": "entailment",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: kubwurugendo rwabo rwo muri Bosnia, reba raporo yiberereza ,nibibazo bya  bagize  Saudi Al Qaeda  ukwakira 3,2004.\nHypothesis: Ntagihamya kerekana ko umunyamuryango wa al Qaeda yagiye Bosiniya\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Jane yasabye umukozi wa New York ushinzwe gushakisha Mihdhar kujyirango assinye ku ifishi y' emeza FISA ivuga ko umukozi agomba kwijyejyesera amakuru ya FISA.\nHypothesis: Jane yasabye FISA ko bemera ukwakira fomu ya sinkweho numucyamanza wa  federasiyo\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Jane yasabye umukozi wa New York ushinzwe gushakisha Mihdhar kujyirango assinye ku ifishi y' emeza FISA ivuga ko umukozi agomba kwijyejyesera amakuru ya FISA.\nHypothesis: Jane yasabye ko fomu yemeza ya FISA isinkwa\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Jane yasabye umukozi wa New York ushinzwe gushakisha Mihdhar kujyirango assinye ku ifishi y' emeza FISA ivuga ko umukozi agomba kwijyejyesera amakuru ya FISA.\nHypothesis: Jane yavuzeko fomu ya FISA  yokwemeza itarigobwa\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ntakintu kigaragara nakimwe kubijyanye numutekano  ujyanye nigenzura nyirizina.\nHypothesis: Ikimenyetso cyerekana ,  cyamenyekanye barigukora inyenzura. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntakintu kigaragara nakimwe kubijyanye numutekano  ujyanye nigenzura nyirizina.\nHypothesis: Ingenzura rishingiye kubushishozi bwumukozi unyenzura kuri gatsutamo.\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntakintu kigaragara nakimwe kubijyanye numutekano  ujyanye nigenzura nyirizina.\nHypothesis: Ahobagenzurira ntabwo bashoboye kubona igihamya kiberekeye\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: khallad yatanze virisiyo ya kabiri yitwa ko bose batatu bajyenze  hamwe kuri karachi\nHypothesis: Khallad yavuze ko ntacyo yarazi  kuri batatu muribo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: khallad yatanze virisiyo ya kabiri yitwa ko bose batatu bajyenze  hamwe kuri karachi\nHypothesis: Khallad yavuze ko batatu baba barajyenze hamwe \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: khallad yatanze virisiyo ya kabiri yitwa ko bose batatu bajyenze  hamwe kuri karachi\nHypothesis: Khallad yavuze ko 50% bishoboka ko batatu bagiye karachi hamwe mu kwa kira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Raporo yabashizwe ingenzura , yibibazo byukwakiri 1 2002 \nHypothesis: Binalshibh yabajijwe nishami rya  FBI .\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Raporo yabashizwe ingenzura , yibibazo byukwakiri 1 2002 \nHypothesis: Binalshibh yabajijwe muri 2002 \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Raporo yabashizwe ingenzura , yibibazo byukwakiri 1 2002 \nHypothesis: Binalshibh ntiyijyeze avugishwa kandi yarabuze\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mihdhar yabonye viza nshya yimisi ibiri nyuma  yinama ya CIA-FBI muri  New york \nHypothesis: Mihdhar yarafite visa yo kwinjira muri leta zunze umwe zamerika \nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mihdhar yabonye viza nshya yimisi ibiri nyuma  yinama ya CIA-FBI muri  New york \nHypothesis: Mihdar ntabwo yabonye visa , ntabwo yijyeze aza \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mihdhar yabonye viza nshya yimisi ibiri nyuma  yinama ya CIA-FBI muri  New york \nHypothesis: Mihdhar yahawe viza kuko ntackibazo yaributeze \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nyuma yimyika ibiri yiperereza FBI ntabwo bashoboye kubona undi bakorana  cyngwa inkomoko ye \nHypothesis: FBI ntabwo bashoboye kubona umugabo , nyuma yo kuva Florida muri 2001\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nyuma yimyika ibiri yiperereza FBI ntabwo bashoboye kubona undi bakorana  cyngwa inkomoko ye \nHypothesis: FBI ntabwo bashoboye kumenya uwo yariwe \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nyuma yimyika ibiri yiperereza FBI ntabwo bashoboye kubona undi bakorana  cyngwa inkomoko ye \nHypothesis: FBI bamenye uwo yariwe nuko bahita bamushira muburoko \nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Mukibazo cy'abanyamerika 11 , Imenyeshwa risazwe ryanyuma ryo mundege  ryi 8:13 zamugitondo\nHypothesis: Habayeho imenyeshwa rivuye muri amerika 11. \nLabel:",
+    "prediction": "enta",
+    "answer": "entailment",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: Mukibazo cy'abanyamerika 11 , Imenyeshwa risazwe ryanyuma ryo mundege  ryi 8:13 zamugitondo\nHypothesis: Habayeho imenyeshwa rivuye muri  amerika 11 buri minota 5 \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Mukibazo cy'abanyamerika 11 , Imenyeshwa risazwe ryanyuma ryo mundege  ryi 8:13 zamugitondo\nHypothesis: Ntihijeze habaho imenyeshwa  rivuye muri amerika 11. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: gusobanukirwa , bigomba   ubufatanye bwihuse kandi bukomeye na guverinoma y'Ubudage, biragoye  bigoye kubibona.\nHypothesis: Iyo ijyenzura iza kurangira, byarikwerekana aho abashikishwa batatu baherereye \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: gusobanukirwa , bigomba   ubufatanye bwihuse kandi bukomeye na guverinoma y'Ubudage, biragoye  bigoye kubibona.\nHypothesis: Guverinoma yubudage yagize ibibazo bitoroshye mugukoresha iperereza.\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: gusobanukirwa , bigomba   ubufatanye bwihuse kandi bukomeye na guverinoma y'Ubudage, biragoye  bigoye kubibona.\nHypothesis: Iperereza ryarikorohera leta mugukorwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ubushobozi bwari buke bwo kujyirango bongere nokubavugurura\nHypothesis: Ntabwo bahinduye programe yabo yingenzura\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ubushobozi bwari buke bwo kujyirango bongere nokubavugurura\nHypothesis: Ntibakoze byinshi muguhindura ibintu \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ubushobozi bwari buke bwo kujyirango bongere nokubavugurura\nHypothesis: Bakoresheje imbaraga nyinshi muguhindura buri kintu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imeri irasobanura , iragaragaza ko yari yitiranyije ibintu byinshi by’ubuvumo n’inzitizi zemewe n'amategeko zo guhanahana amakuru n’amategeko agenga imikoreshereze y’abakozi abashinjabyaha  bakoresheje amakuru yakusanyijwe binyuze mu nzira z’ubutasi.\nHypothesis: Abasesenguzi batanze isesengura ryunvikana cyane\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Imeri irasobanura , iragaragaza ko yari yitiranyije ibintu byinshi by’ubuvumo n’inzitizi zemewe n'amategeko zo guhanahana amakuru n’amategeko agenga imikoreshereze y’abakozi abashinjabyaha  bakoresheje amakuru yakusanyijwe binyuze mu nzira z’ubutasi.\nHypothesis: Umusesenguzi ntabwo yasobanutse muri byinshi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imeri irasobanura , iragaragaza ko yari yitiranyije ibintu byinshi by’ubuvumo n’inzitizi zemewe n'amategeko zo guhanahana amakuru n’amategeko agenga imikoreshereze y’abakozi abashinjabyaha  bakoresheje amakuru yakusanyijwe binyuze mu nzira z’ubutasi.\nHypothesis: raporo yamusesenguzi  yarivangavanze ntamuntu washoboraga kuyisoma. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bamwe mu bapolisi bashinzwe gufasha mu kwimura ingazi, abandi bashinzwe kwihutisha kwimuka muri plaza, ihura  na sitasiyo ya PATH.\nHypothesis: Abarinzi babonye isuzumwa ryabo \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Bamwe mu bapolisi bashinzwe gufasha mu kwimura ingazi, abandi bashinzwe kwihutisha kwimuka muri plaza, ihura  na sitasiyo ya PATH.\nHypothesis: Abarinzi barakurikirznye bihutira kujya aho baribakenewe\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Bamwe mu bapolisi bashinzwe gufasha mu kwimura ingazi, abandi bashinzwe kwihutisha kwimuka muri plaza, ihura  na sitasiyo ya PATH.\nHypothesis: Abarinzi bahawe akazi bikurikiranye nubukuru bwabo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Muri nzeri amakuru atangaje yaraje avuye Afuganistani \nHypothesis: Twabonye amakuru avuye muri Afuganistani \nLabel:",
+    "prediction": "enta",
+    "answer": "entailment",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: Muri nzeri amakuru atangaje yaraje avuye Afuganistani \nHypothesis: Ntacyo twunvuse kivuye muri Afuganistani kujyeza muri ukwakira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Muri nzeri amakuru atangaje yaraje avuye Afuganistani \nHypothesis: Twamenyeshejwe integanya yigitero muri nzeri 9\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: kudashyikirana byari ikintu gikomeye mu kigo cy’ubucuruzi cy’isi, Pentagon, na Somerset County, Pennsylvania, ahabereye impanuka, aho ibigo byinshi n’inkiko nyinshi byashubije.\nHypothesis: Imenyeshwa ryakoze neza kuri 9/11\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: kudashyikirana byari ikintu gikomeye mu kigo cy’ubucuruzi cy’isi, Pentagon, na Somerset County, Pennsylvania, ahabereye impanuka, aho ibigo byinshi n’inkiko nyinshi byashubije.\nHypothesis: Abantu bagize ibihe bitoroshye mugutanga amakuru ku Icyuruzi Ryisi yose  kuko umuriro wari wagiye na telephone zazimye  \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: kudashyikirana byari ikintu gikomeye mu kigo cy’ubucuruzi cy’isi, Pentagon, na Somerset County, Pennsylvania, ahabereye impanuka, aho ibigo byinshi n’inkiko nyinshi byashubije.\nHypothesis: Abantu bagize igihe kitoroshye  Kuvugisha ihuriro ryisi ryubucuruzi\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Gushakisha amakuru yububiko muburyo  byoroshye byashoboraga kwihutisha kubwi impushya zo gutwara, kwandikisha imodoka, no kurutonde rwa terefone.\nHypothesis: Abajyenzuzi basabye gushikira ububiko bwa makuru yikorana buhanga \nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Gushakisha amakuru yububiko muburyo  byoroshye byashoboraga kwihutisha kubwi impushya zo gutwara, kwandikisha imodoka, no kurutonde rwa terefone.\nHypothesis: Andi makuru atandukanye yarabonetse kuva mububiko bwamakuru yikorana buhanga\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Gushakisha amakuru yububiko muburyo  byoroshye byashoboraga kwihutisha kubwi impushya zo gutwara, kwandikisha imodoka, no kurutonde rwa terefone.\nHypothesis: Ntaburyo bwari buhari kubona amakuru ariyoyose kunteruro zari zisazwe zihari\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Avuga ko yakekaga ko bikorwa byose, umuyobozi yari yitandukanije  na Hazmi na Mihdhar, ariko hari mbere yuko babona ubufasha bakeneye.\nHypothesis: Umushingwa bikorwa yahise uvugisha ubuyobozi kandi yanga gufasha bishoboka byose \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Avuga ko yakekaga ko bikorwa byose, umuyobozi yari yitandukanije  na Hazmi na Mihdhar, ariko hari mbere yuko babona ubufasha bakeneye.\nHypothesis: Umushingwa bikorwa yatanze ubufasha nubwo rwose yabutanze nabi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Avuga ko yakekaga ko bikorwa byose, umuyobozi yari yitandukanije  na Hazmi na Mihdhar, ariko hari mbere yuko babona ubufasha bakeneye.\nHypothesis: Ubufasha bwikubiyemo amafaranga nuburyo bwo kubona impapuro zinzira \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Muri 2003 iyi myanya yakuweho , itera bwoba ryahise ryakirwa nkibindi byicyiro , 315\nHypothesis: Ibintu byose bijyanye nitera bwoba byitaweho cyane \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Muri 2003 iyi myanya yakuweho , itera bwoba ryahise ryakirwa nkibindi byicyiro , 315\nHypothesis: Ibikorwa byose byitera bwoba byahawe intera imwe \nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Muri 2003 iyi myanya yakuweho , itera bwoba ryahise ryakirwa nkibindi byicyiro , 315\nHypothesis: Burigikorwa kitera bwoba gifatwa ikwacyo nogushirwa muntera yaco cyonyine \nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: uyu mwofisiye wabonya etaje ya majyepfo igwa yabivuve kuri ESU umutwe uri mumajyaruguru mumabwiriza ye yogufasha\nHypothesis: Ntawasigaye muri itaje yabajyaruguru nyuma yo itaje yamajyepfo ingwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: uyu mwofisiye wabonya etaje ya majyepfo igwa yabivuve kuri ESU umutwe uri mumajyaruguru mumabwiriza ye yogufasha\nHypothesis: Etaji yamajyepfo yaguye iminota 30 mbere yuko umurinzi uvugisha ikigo cya ESU muri etaje yamajyaruguru \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: uyu mwofisiye wabonya etaje ya majyepfo igwa yabivuve kuri ESU umutwe uri mumajyaruguru mumabwiriza ye yogufasha\nHypothesis: Umurinzi yabonye etaje yamajyepfo ingwa. \nLabel:",
+    "prediction": "enta",
+    "answer": "entailment",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: Indianapolis nihamwe muhantu abakini ba tiatre bakorera kubwinshi\nHypothesis: Abakinyi ba teatre bakunda indianapolis kubera ibindi bigo bihari\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Indianapolis nihamwe muhantu abakini ba tiatre bakorera kubwinshi\nHypothesis: Niba  uri umukinyi wa teatre ugomba gutekereza kwimuka muri Indianapolis\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Indianapolis nihamwe muhantu abakini ba tiatre bakorera kubwinshi\nHypothesis: Biragoye kubona akazi muri indianpolis , niba ukina muri movi cyangwa teatre, ikenshi numujyi witerambere\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Dutanga ubufasha kuri telephone amasaha 24 ku munsi, iminsi 7 mu cyumweru  kunyura mukurinda inkomoko amakuru an amp: umurongo wa gufasha\nHypothesis: Abantu bashobora kutuvugisha kuri email \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Dutanga ubufasha kuri telephone amasaha 24 ku munsi, iminsi 7 mu cyumweru  kunyura mukurinda inkomoko amakuru an amp: umurongo wa gufasha\nHypothesis: Turajyerwaho kuri telephone agihe aricyocyose buri munsi\nLabel:",
+    "prediction": "entailement",
+    "answer": "entailment",
+    "raw_output": "entailement"
+  },
+  {
+    "prompt": "Premise: Dutanga ubufasha kuri telephone amasaha 24 ku munsi, iminsi 7 mu cyumweru  kunyura mukurinda inkomoko amakuru an amp: umurongo wa gufasha\nHypothesis: Twakira ihamagarwa hejuru yijana buri kuwambere no kuwagatanu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Aya makarito azaguma mubifuniko  kujyeza ubwo impanto zindi zizafungurwa\nHypothesis: Aya makarito harimo ibisasu\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Aya makarito azaguma mubifuniko  kujyeza ubwo impanto zindi zizafungurwa\nHypothesis: Aya makarito azafungurwa mbere yayandi makarito\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Aya makarito azaguma mubifuniko  kujyeza ubwo impanto zindi zizafungurwa\nHypothesis: Aya makarito ntazafungurwa igihe kinini \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nidukomeza kugabanya ibiciro byacu, Tuzabejyera , abadutega amatwi tubasaba inkunga  mudufashe gujyera kubyifuzo. \nHypothesis: Kujyirango dukomeze ibiciro bya  tike zacu munsi ya $ 10, tuzasaba ubanyamuryango bacu bose badubtega amatwi  gutanga inkunga ya $25\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nidukomeza kugabanya ibiciro byacu, Tuzabejyera , abadutega amatwi tubasaba inkunga  mudufashe gujyera kubyifuzo. \nHypothesis: twashoboraga gukomeza ibiciro byacu hasi iyo twabaga tubishaka, ntamafaraga yanyu dukoresheje ariko umukuru wacu yakunze kwishimisha \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nidukomeza kugabanya ibiciro byacu, Tuzabejyera , abadutega amatwi tubasaba inkunga  mudufashe gujyera kubyifuzo. \nHypothesis: Inkunga yanyu yadufashije yadufashije kurekera ibiciro hasi. \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Byaradufashije mugutanga inyigisho, gutanga inkunga kubana bajyera kuri 400 bo muri indianpolis\nHypothesis: Turashima ibitanze kunkunga zabo twashoboye gutumira  beyonce mukwiyejyereza abana bipfubyi ba indianpolis \nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Byaradufashije mugutanga inyigisho, gutanga inkunga kubana bajyera kuri 400 bo muri indianpolis\nHypothesis: Twaritwizeye kujyirira abana  umunsi mukuru wa noheli , are ntiturashobora kujyira icyo twabagirira. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Byaradufashije mugutanga inyigisho, gutanga inkunga kubana bajyera kuri 400 bo muri indianpolis\nHypothesis: Twashoboye gufasha abana benshi ba indianpolis\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ubusazwe umuntu yashobora  gukora inkunga itanditwe ya $1,000 cyangwa kwihuriro ryabayobozi.\nHypothesis: ubuntu arashobora kwitabira nyuma yogutanga inkunga $50\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ubusazwe umuntu yashobora  gukora inkunga itanditwe ya $1,000 cyangwa kwihuriro ryabayobozi.\nHypothesis: Abantu barashobora kwitabira , niba batanze inkunga nini.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ubusazwe umuntu yashobora  gukora inkunga itanditwe ya $1,000 cyangwa kwihuriro ryabayobozi.\nHypothesis: Abenshi bahisemo gutanga inkunga kwitsinda ryabayobozi.\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inkunga yawe murikigihe irashobora kwogera inyishyu yimisoro yumwaka \nHypothesis: Niba utanze inkunga ya $1,000 uzashobora kugabanyirizwa ibisoro\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inkunga yawe murikigihe irashobora kwogera inyishyu yimisoro yumwaka \nHypothesis: bitangaje, abajyira nama bimisoro bashobora kukujyira inama yokudatanga inkunga\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inkunga yawe murikigihe irashobora kwogera inyishyu yimisoro yumwaka \nHypothesis: Urashobo kubona igabanyirizwa ryimisoro k'unkuga yawe\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nkuko mubizi, abanyamuryango biyi itsinda harimo inshuti na nabatanze inkunga $1,000 cyangwa abanyeshuri bamategeko\nHypothesis: Bamwe muriyigrupe batanze inkunga hejuru ya $100k kwishuri\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nkuko mubizi, abanyamuryango biyi itsinda harimo inshuti na nabatanze inkunga $1,000 cyangwa abanyeshuri bamategeko\nHypothesis: Dufite abantu muriyi tsinda batanza inkunga hejuru $1.000 kwishuri ryamategeko\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nkuko mubizi, abanyamuryango biyi itsinda harimo inshuti na nabatanze inkunga $1,000 cyangwa abanyeshuri bamategeko\nHypothesis: Turapanga kubaza iritsinda kutanga inkunga yamafaranga kwishuri ariko ntibyabayeho mbere\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ndi umwana urigukura muri 50, mubyanshimishije nibuka  kwari kujya kureba uko bakina filime ya teatre\nHypothesis: Nangaga kujya kureba aho berekana filime  ndi umwana , niyo mpanvu nabaye umuseyantiste\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ndi umwana urigukura muri 50, mubyanshimishije nibuka  kwari kujya kureba uko bakina filime ya teatre\nHypothesis: Nakundaga kujya kureba teatre ndi umwana \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ndi umwana urigukura muri 50, mubyanshimishije nibuka  kwari kujya kureba uko bakina filime ya teatre\nHypothesis: teatre na kundaga cyane yari ibyerekeranye nubwiza ninyamaswa\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Buriwese ujyerwaho niyi barwa atange $18\nHypothesis: buriwese ujyerwaho niyi barwa ntutange amafaranga yawe nukubeshya\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Buriwese ujyerwaho niyi barwa atange $18\nHypothesis: Nutanga $18 tuzaguha impano\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Buriwese ujyerwaho niyi barwa atange $18\nHypothesis: Twizeyeko abazabona impano bose baza tanga impano \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Tangukanya gusa igice cyo hasi, reba ingero zikoreshwa, ukore impinduka zose kuri aderesi yawe nibikenewe hanyuma wohereze mu ibahasha ifunze.\nHypothesis: Turagusaba kudakora impindura kuri adrese yacu. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Tangukanya gusa igice cyo hasi, reba ingero zikoreshwa, ukore impinduka zose kuri aderesi yawe nibikenewe hanyuma wohereze mu ibahasha ifunze.\nHypothesis: Hari ibarwa yumweru ifite adrese yanyu kuriyo \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Tangukanya gusa igice cyo hasi, reba ingero zikoreshwa, ukore impinduka zose kuri aderesi yawe nibikenewe hanyuma wohereze mu ibahasha ifunze.\nHypothesis: Urabyemerewe gukora impinduka kuri adrese yawe , niba ubona bishoboka.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ishuri ryubuvuzi rikeneye ubwitange bwawe kujyirango rikomeze ibikorwa byayo byokwigisha neza\nHypothesis: Nyaboneka tanga inkunga ya $100 miliyoni kwi shuri byubuvuzi cyagwa uzatakaza  igishushanyo cyo kwibukiraho\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ishuri ryubuvuzi rikeneye ubwitange bwawe kujyirango rikomeze ibikorwa byayo byokwigisha neza\nHypothesis: Ishuri ryubuvuzi ryageze kubyifuzo byaryo ryubukungu , kuryu nta yandi mafaranga rikeneye . \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ishuri ryubuvuzi rikeneye ubwitange bwawe kujyirango rikomeze ibikorwa byayo byokwigisha neza\nHypothesis: Turizera ko uzatanga inkunga kwishuri ryubuvuzi\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 80% babitabiriye bafite inyongera zubumenyi mugukemura ibibazo \nHypothesis: Abarenze igice cyabitabiriye barafite inyongera mubumenyi bwo gukemura ibibazo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: 80% babitabiriye bafite inyongera zubumenyi mugukemura ibibazo \nHypothesis: Ni kimwe cya kane gusa bafite inyongera mubumenyi bwo gukemura ibibazo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: 80% babitabiriye bafite inyongera zubumenyi mugukemura ibibazo \nHypothesis: Hari abitabiriye barenze 100\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nyaboneka ntusitare kuri liste yacu yabatera nkunga\nHypothesis: Byaba bikojeje isoni uhagaritse gutanga inkunga\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nyaboneka ntusitare kuri liste yacu yabatera nkunga\nHypothesis: liste yacu ya baterankunga ishirwa ahagaragara kujyirangi isi iyibone, ndaba saba ikizere, ntabwo mwakwishimira gukorwa nisoni bene ako kajyeni. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nyaboneka ntusitare kuri liste yacu yabatera nkunga\nHypothesis: Dufite abaterankunga benshi , uhagarike gutera inkunga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Abazemererwa kuwinjira mukibuga nabazaba bafite  komputa na modemu\nHypothesis: Abantu ntocyo bagomba gujyira kwinjira  mukibuga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Abazemererwa kuwinjira mukibuga nabazaba bafite  komputa na modemu\nHypothesis: Abantu bakineye komputa na modemu kwinjira mukibuga \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Abazemererwa kuwinjira mukibuga nabazaba bafite  komputa na modemu\nHypothesis: Abantu bagomba kuba bafite komputa na modemu mugihe barikwinjira mukibuga\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kugurisha amatike nabitabira ntabwo bihagije kuzuza gahunda zacu\nHypothesis: Mugihe tuba dufite abagurisha amatike za hagararira gahunda zacu\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kugurisha amatike nabitabira ntabwo bihagije kuzuza gahunda zacu\nHypothesis: gahunda yacu yose ikeneye ubufasha bwamafaranga binyuze mukugurisha amatike nabitabira benshi. \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kugurisha amatike nabitabira ntabwo bihagije kuzuza gahunda zacu\nHypothesis: Kugurisha amatike nubwitabire bifashe 70% yamafaranga azakoreshwa muri gahunda yacu\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Buri mpano nshya ije ifite akamaro. \nHypothesis: Buri mpano irandikwa ikanavugwa muri raporo yacu ya buri kwezi \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Buri mpano nshya ije ifite akamaro. \nHypothesis: Muri mpano ifite akamaro kuri burikintu\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Buri mpano nshya ije ifite akamaro. \nHypothesis: mpano zirenze $100 zingira akamaro\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: turacyafite urujyendo runini kujyera kuntego yacu ya $365,000 kuva munshuti nabafatabuguzi   nka wowe. \nHypothesis: Intego yacu yamafaranga irashikira %300,000\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: turacyafite urujyendo runini kujyera kuntego yacu ya $365,000 kuva munshuti nabafatabuguzi   nka wowe. \nHypothesis: Turizera kuzakuba gatatu intego yacu yamafaranga \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: turacyafite urujyendo runini kujyera kuntego yacu ya $365,000 kuva munshuti nabafatabuguzi   nka wowe. \nHypothesis: Ntabwo dufite igipimo kubyrekeye amafaranga \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ivuriro  ryacu ryimyitozo yagisivire  rimaze igihe kinini ikora , kandi vubaha twongeyeho ivuriro ryabashizwe ubyuburinzi nabaregwa \nHypothesis: ivuriro ryacu ryimyitozo ya gisivire  rimaze imyake umunane rikora\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ivuriro  ryacu ryimyitozo yagisivire  rimaze igihe kinini ikora , kandi vubaha twongeyeho ivuriro ryabashizwe ubyuburinzi nabaregwa \nHypothesis: Ivuriro ryacu ryimyitozo yagisivire rizihiziriza  umwaka umwe rimaze rikora. \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ivuriro  ryacu ryimyitozo yagisivire  rimaze igihe kinini ikora , kandi vubaha twongeyeho ivuriro ryabashizwe ubyuburinzi nabaregwa \nHypothesis: ivurinro ryimitozo ryagiturage rimaze umwaka urenga rikora\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ibituruka mwigurishwa ryamatike ntabwo yishura ikiguzi kiyi gahunda \nHypothesis: biragaragara ko ikiguzi kizi gahunda bitaza shikirwa nikizava mwigurishwa ryamatike\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ibituruka mwigurishwa ryamatike ntabwo yishura ikiguzi kiyi gahunda \nHypothesis: ikiguzi kizi gahundi kirahenze cyane \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: ibituruka mwigurishwa ryamatike ntabwo yishura ikiguzi kiyi gahunda \nHypothesis: ikizava mwigurishwa ryamatike bizishyura ikiguzi kizi gahunda\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Omnia vincit amor (keretse niba ukoa buri cyumweru : Brit Hume (Fox News Ku cyumweru ) yatekereje impamvu Lewinsky ashobora kuba atari usigaranye icyifuzo cya perezida.\nHypothesis: Brit hume ayoboye itangaza muri Fox \nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Omnia vincit amor (keretse niba ukoa buri cyumweru : Brit Hume (Fox News Ku cyumweru ) yatekereje impamvu Lewinsky ashobora kuba atari usigaranye icyifuzo cya perezida.\nHypothesis: Brit Hume akorera CNN \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Omnia vincit amor (keretse niba ukoa buri cyumweru : Brit Hume (Fox News Ku cyumweru ) yatekereje impamvu Lewinsky ashobora kuba atari usigaranye icyifuzo cya perezida.\nHypothesis: Brit Hume akorera fox\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Byinshi byakozwe muguha akazi Michael Apted biryo azane ubwinshi bwabantu. \nHypothesis: Mkichael Apted yahinduye imikorere mugutsindagiza mugukuramo mugukuramo abakozi badashimishije \nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Byinshi byakozwe muguha akazi Michael Apted biryo azane ubwinshi bwabantu. \nHypothesis: Michael Apted yahawe akazi  mukogera ubushobozi mumikorere\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Byinshi byakozwe muguha akazi Michael Apted biryo azane ubwinshi bwabantu. \nHypothesis: Uruhererekane rwari rukonje runarambiranye , bityo byaringobwa guha akazi Michael Apted kugirango yongereho ububasha kumuntu  ku giti cye kugirango yongere amanota.\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kubona ummukobwa wambaye pariki yera na bote. \nHypothesis: Umukobwa yambaye umwambaro wogusigana\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kubona ummukobwa wambaye pariki yera na bote. \nHypothesis: Umukobwa yambaye imyenda yera\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kubona ummukobwa wambaye pariki yera na bote. \nHypothesis: umukobwa yambaye ibitukura hose\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Icyo filime yasize nukuvuga uko Kaufman yavugaga kubyerekeye urupfu rwe\nHypothesis: Filime ntabwo ivuga Kaufman atangaza urupfu rwe \nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Icyo filime yasize nukuvuga uko Kaufman yavugaga kubyerekeye urupfu rwe\nHypothesis: filime yagize ikiganiro na Kaufman kubyerekeye urupfu rwe\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Icyo filime yasize nukuvuga uko Kaufman yavugaga kubyerekeye urupfu rwe\nHypothesis: Filime yakunzwe cyane, nubwo itarifite  amakuru yose yingenzi kuri Kaufman.\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Rockefeller yerekanye akababaro mugihe  Avenging Angel Tarbell yatangiraga kwihindura  umubiri muri McClure.\nHypothesis: Rockefeller yahaye abashakashatsi ba kanseri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Rockefeller yerekanye akababaro mugihe  Avenging Angel Tarbell yatangiraga kwihindura  umubiri muri McClure.\nHypothesis: Rockfeller yaratangaga\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Rockefeller yerekanye akababaro mugihe  Avenging Angel Tarbell yatangiraga kwihindura  umubiri muri McClure.\nHypothesis: Rockefeller yarumunyabugugu\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: muri iyi minsi ishize  mu rubanza rw’ubucuruzi i New York, Klayman yasanze ashinjwa ku rundi ruhande  kubogama \nHypothesis: Klayman yarezwe ashinjwa kubogama  muri Californiya.\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: muri iyi minsi ishize  mu rubanza rw’ubucuruzi i New York, Klayman yasanze ashinjwa ku rundi ruhande  kubogama \nHypothesis: Klayman ntabwo yari yiteze gushijwa kubogama\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: muri iyi minsi ishize  mu rubanza rw’ubucuruzi i New York, Klayman yasanze ashinjwa ku rundi ruhande  kubogama \nHypothesis: Hari ibirego byo kubogama  kuri Klayman.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ntawiteze gusubiramo ibigo bye,  kwataka umunyamabanga w’umurimo muri Amerika \nHypothesis: Abahagarariye itsinda bambara kostime\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ntawiteze gusubiramo ibigo bye,  kwataka umunyamabanga w’umurimo muri Amerika \nHypothesis: umuntu yariyiteguye ko abahagarariye umushinga bitanga \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntawiteze gusubiramo ibigo bye,  kwataka umunyamabanga w’umurimo muri Amerika \nHypothesis: ntawaruziko abahagarariye itsinda babura\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: nubwo kurera bigira ingaruka zikomeye kumikorere ya siporo, ntibisobanura ko kamere ya muntu isinziriye.\nHypothesis: Abirukanga bavukana ubushobozi bwose \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: nubwo kurera bigira ingaruka zikomeye kumikorere ya siporo, ntibisobanura ko kamere ya muntu isinziriye.\nHypothesis: Kwirukanga bijyira ingaruka cyane bivanye nimyitozo kurusha kubivukana\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: nubwo kurera bigira ingaruka zikomeye kumikorere ya siporo, ntibisobanura ko kamere ya muntu isinziriye.\nHypothesis: Menshi mubiyemeje kwirukanga , bajyira imyitozo mumasaha umunane buri cyumweru \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndi murugo namenye ko leta zunze ubumwe bahagaritse ibikoresho \nHypothesis: Nkunda politiki \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ndi murugo namenye ko leta zunze ubumwe bahagaritse ibikoresho \nHypothesis: Nize ibyerekeye leta zunze ubumwe\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ndi murugo namenye ko leta zunze ubumwe bahagaritse ibikoresho \nHypothesis: Namenye ko leta zunze ubumwe zahagaritse ibikoresho muburyo bubiri mbere yuko ntaha \nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Itangazamakuru rya kera kandi rinini ku isi-Oxford-rimaze gutangaza ko rihagaritse urutonde rw’imivugo.\nHypothesis: Urutonde rw'imivugo muri Oxford ntiruzakomeza\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Itangazamakuru rya kera kandi rinini ku isi-Oxford-rimaze gutangaza ko rihagaritse urutonde rw’imivugo.\nHypothesis: Kaminuza yicyubahiro ntabwo ifite inkunga zo gukomeza kuba kurutonde ruzwi.\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Itangazamakuru rya kera kandi rinini ku isi-Oxford-rimaze gutangaza ko rihagaritse urutonde rw’imivugo.\nHypothesis: Kaminuza yiyemeje kurinda ibyivugo  kandi ko itazayihagarika \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hari impano itangwa  yum#ubuntu ariko \nHypothesis: impano itagwa nubuntu , blender ebyiri kuri buri muntu \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hari impano itangwa  yum#ubuntu ariko \nHypothesis: Ntakibazo cyabantu gihari ubungubu \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hari impano itangwa  yum#ubuntu ariko \nHypothesis: Aya samakuru mabi kubantu \nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Imikino ntabwo ariyo yonyine yo gusheta kuri iyi site \nHypothesis: Gusheta kubya politike no kuma tora biremewe kuri izi site \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Imikino ntabwo ariyo yonyine yo gusheta kuri iyi site \nHypothesis: Izi site zemera gusheta  kumikino gusa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Imikino ntabwo ariyo yonyine yo gusheta kuri iyi site \nHypothesis: izi site zemera gusheta kuri gahunda zinyuranye \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Muri kanama 25, nyuma yihuriro ryaba demokrate rifunguye umujyi wa birukanga N.J Johnson yarafite imyaka 56 , uburi gatatu yakangishije kuva mumyitoreze yumukuru wigihugu\nHypothesis: Johnson yiyunvisemo kubura ubufasha \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Muri kanama 25, nyuma yihuriro ryaba demokrate rifunguye umujyi wa birukanga N.J Johnson yarafite imyaka 56 , uburi gatatu yakangishije kuva mumyitoreze yumukuru wigihugu\nHypothesis: Johnson ntiyigeze atekereza kuvamo \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Muri kanama 25, nyuma yihuriro ryaba demokrate rifunguye umujyi wa birukanga N.J Johnson yarafite imyaka 56 , uburi gatatu yakangishije kuva mumyitoreze yumukuru wigihugu\nHypothesis: Johnson yakangishije kuvamo \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Lamar Alexander yaretse ikifuzocye cyokuba umukuru wigihugu \nHypothesis: Umuntu umwe yarabiretse ikifuzo cye cyo kuba umukuru wigihugu \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Lamar Alexander yaretse ikifuzocye cyokuba umukuru wigihugu \nHypothesis: Lamar Alexander yanze kureka kwiyamamariza kuba umukuru wigihugu \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Lamar Alexander yaretse ikifuzocye cyokuba umukuru wigihugu \nHypothesis: Umugabo Alexander byabeye ngobwa ko abireka nyuma yamafoto ye yikoza soni  yerekanwe \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hejuru yiyi nyandiko ibabaje-yubwisanzure bwabaturage no gukoresha nabi FBI mu iperereza ryambere ry’ibiro bya White House, byaje kumenyekana nka Filegate.\nHypothesis: White house ifite inshinga matwi za FBI kuba kandida ba politike \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hejuru yiyi nyandiko ibabaje-yubwisanzure bwabaturage no gukoresha nabi FBI mu iperereza ryambere ry’ibiro bya White House, byaje kumenyekana nka Filegate.\nHypothesis: White house bakoresha FBI nabi \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Hejuru yiyi nyandiko ibabaje-yubwisanzure bwabaturage no gukoresha nabi FBI mu iperereza ryambere ry’ibiro bya White House, byaje kumenyekana nka Filegate.\nHypothesis: White house ikoresha FBI neza \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Tung yarahiye  gukuraho abagwiza mitungo, ariko abenshi barakeka ko abamushingikiye bazaba babi kurusha abamwunva \nHypothesis: Tung ntabwo aha agaciro abagwiza mutungo \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Tung yarahiye  gukuraho abagwiza mitungo, ariko abenshi barakeka ko abamushingikiye bazaba babi kurusha abamwunva \nHypothesis: Tung akeka ko abangwiza mutungo nta myitwarire bafite \nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Tung yarahiye  gukuraho abagwiza mitungo, ariko abenshi barakeka ko abamushingikiye bazaba babi kurusha abamwunva \nHypothesis: Tung arashaka kuyobora abagwiza mitungo \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ibirego kubibazo byimitwaro, abakozi b'indenge bahagaritse ijyendo muburyo budasobanutse , basaba indishyi zibyononekaye \nHypothesis: Abantu icumi batakaje imitwaro yabo \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ibirego kubibazo byimitwaro, abakozi b'indenge bahagaritse ijyendo muburyo budasobanutse , basaba indishyi zibyononekaye \nHypothesis: Abantu bateye impaka kumitwaro yabo \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ibirego kubibazo byimitwaro, abakozi b'indenge bahagaritse ijyendo muburyo budasobanutse , basaba indishyi zibyononekaye \nHypothesis: Ntampaka zarizihari \nLabel:",
+    "prediction": "entaiment",
+    "answer": "contradiction",
+    "raw_output": "entaiment"
+  },
+  {
+    "prompt": "Premise: Lawrence Singleton, uzwi cyane gufata ku ngufu , aka vuna akaboko kuwahohotewe hanyuma akamara imyaka umunani gusa muri gereza, yatawe muri yombi yateye icyuma umugore muri Floride.\nHypothesis: amaze guntera icyuma no gukata amaboko umuntu yajyerajyeje kuyahisha mukintu bashiramo imyanda\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Lawrence Singleton, uzwi cyane gufata ku ngufu , aka vuna akaboko kuwahohotewe hanyuma akamara imyaka umunani gusa muri gereza, yatawe muri yombi yateye icyuma umugore muri Floride.\nHypothesis: Byari ibisazwe kuri buri wese ko igihe yamaze ari ifungwa ko cyamuhinduye mumyitwarireye\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Lawrence Singleton, uzwi cyane gufata ku ngufu , aka vuna akaboko kuwahohotewe hanyuma akamara imyaka umunani gusa muri gereza, yatawe muri yombi yateye icyuma umugore muri Floride.\nHypothesis: Umugabo Singleton yafashweho icyaha cyogufata kungufu muri Florida\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: ikinyamakuru cya Republic, Charles Lane aravugako amakuru yifata kungufu arinyongera kuri raporo ya Gabriel marquez avuga umunyamakuru utari inyangamugayo \nHypothesis: Charles Lane numunyamakuru\nLabel:",
+    "prediction": "entaile",
+    "answer": "entailment",
+    "raw_output": "entaile"
+  },
+  {
+    "prompt": "Premise: ikinyamakuru cya Republic, Charles Lane aravugako amakuru yifata kungufu arinyongera kuri raporo ya Gabriel marquez avuga umunyamakuru utari inyangamugayo \nHypothesis: Charles lane agurisha amamodoka \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: ikinyamakuru cya Republic, Charles Lane aravugako amakuru yifata kungufu arinyongera kuri raporo ya Gabriel marquez avuga umunyamakuru utari inyangamugayo \nHypothesis: Charles lane yatsindiye igihembo cya pulitzer\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Inzu yurukiko ntabwo ariyo yonyine ihuriro rya politike muri washington  muri iki gitondo\nHypothesis: Inzu yurukiko ntabwo ariyo yonyine ya politike muri washington \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Inzu yurukiko ntabwo ariyo yonyine ihuriro rya politike muri washington  muri iki gitondo\nHypothesis: Umunsi wa politike utangira mugitondo \nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Inzu yurukiko ntabwo ariyo yonyine ihuriro rya politike muri washington  muri iki gitondo\nHypothesis: Hari ubwinshi bwa babeshyi  mu nzu yurukiko \nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Umuntu arashobora gutekereza umushoferi wimodoka ikora imihanda  ari gukora umuhanda mwiterambere rishya  riyobowe na Hey loyd\nHypothesis: Umuntu ashobora gutekereza umushoferi wimodoka nini ikora imihanda ayacyinje\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Umuntu arashobora gutekereza umushoferi wimodoka ikora imihanda  ari gukora umuhanda mwiterambere rishya  riyobowe na Hey loyd\nHypothesis: umuntu ashobora gutekereza umushoferi ukoresha imodoka ikora umuhanda \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Umuntu arashobora gutekereza umushoferi wimodoka ikora imihanda  ari gukora umuhanda mwiterambere rishya  riyobowe na Hey loyd\nHypothesis: Ntabwo ushobora gutekereza umushoferi utwara imodoka icukura umuhanda\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ibi nabishize muri raporo yibarwa nandikiye Dokiteri , biragaragara ko itamushimishije nuko anyoherereza kaki kuriyo noheri\nHypothesis: Ndizeye ko Dokiteri yabonye ibarwa namwoherereje\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ibi nabishize muri raporo yibarwa nandikiye Dokiteri , biragaragara ko itamushimishije nuko anyoherereza kaki kuriyo noheri\nHypothesis: Ntabwo nariye keki dokiteri yanyoherereje kuriyo noheri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ibi nabishize muri raporo yibarwa nandikiye Dokiteri , biragaragara ko itamushimishije nuko anyoherereza kaki kuriyo noheri\nHypothesis: Muganga yanyoherereje icupa rya divayi kuri noheri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Iyi kipe yarizwi mbere ku izina ritazibagirana Beaneaters (ku bw'amatsiko, rishobora no gufatwa nk'izina ry'Ubuhinde.\nHypothesis: ikipe yahinduye izina kuko ritaririzwi cyane \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Iyi kipe yarizwi mbere ku izina ritazibagirana Beaneaters (ku bw'amatsiko, rishobora no gufatwa nk'izina ry'Ubuhinde.\nHypothesis: Ikipe yarifite izina mbere yiringiri ryakesweho ko ari irihimbano ryo mubuhinde\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Iyi kipe yarizwi mbere ku izina ritazibagirana Beaneaters (ku bw'amatsiko, rishobora no gufatwa nk'izina ry'Ubuhinde.\nHypothesis: ikipe yijyeze izina rimwe gusa \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntabwo nashoboye kubona icyo bisobanuye mugitabo \nHypothesis: nabonye igisobanuro mugitabo \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntabwo nashoboye kubona icyo bisobanuye mugitabo \nHypothesis: Narebye mugitabo ariko ntabwo nabonye igisobanuro \nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Ntabwo nashoboye kubona icyo bisobanuye mugitabo \nHypothesis: Igitabo nakoresheje cyari igitabo gisazwe \nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ubuntu yakora ibyo gute ?\nHypothesis: Bishoboka gute abantu benshi gukora ubusa ?\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ubuntu yakora ibyo gute ?\nHypothesis: Byashoboka gute umuntu akore iki kibi ?\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ubuntu yakora ibyo gute ?\nHypothesis: Bishoboka gute umuntu gukora iki ?\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Byongeye, ikubiyemo amagambo gusa azwi ko yavutse mu kinyejana cya makumyabiri, nk'uko Ijambo ry'ibanze ribivuga, ariko rikuraho imvugo ya gisirikare yo mu ntangiriro z'ikinyejana cya 20.\nHypothesis: Ukurikije ijambo ry'ibanze, rikubiyemo amagambo yavutse mu kinyejana cya makumyabiri ariko agasibanganya yavutse mbere.\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Byongeye, ikubiyemo amagambo gusa azwi ko yavutse mu kinyejana cya makumyabiri, nk'uko Ijambo ry'ibanze ribivuga, ariko rikuraho imvugo ya gisirikare yo mu ntangiriro z'ikinyejana cya 20.\nHypothesis: Ifite invugo zose zatangiye mubihe byibanze\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Byongeye, ikubiyemo amagambo gusa azwi ko yavutse mu kinyejana cya makumyabiri, nk'uko Ijambo ry'ibanze ribivuga, ariko rikuraho imvugo ya gisirikare yo mu ntangiriro z'ikinyejana cya 20.\nHypothesis: Hari invugo zitandukanye zahambere yikinyejana cya makumyabiri\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umuntu aramutse afite inyandiko ya 1984, arashobora kwanga kugura iki gitabo nkinyongera kandi gihenze\nHypothesis: Inyandiko yo muri 1984 niyo nziza murizo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Umuntu aramutse afite inyandiko ya 1984, arashobora kwanga kugura iki gitabo nkinyongera kandi gihenze\nHypothesis: Igitabo sishyo kugurishwa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Umuntu aramutse afite inyandiko ya 1984, arashobora kwanga kugura iki gitabo nkinyongera kandi gihenze\nHypothesis: Igisimbura ni make kurusha igitabo \nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bernstein arasobanura muntangiriro \nHypothesis: Bernstein ntabwo asobanura byimbitse\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bernstein arasobanura muntangiriro \nHypothesis: Bernstein asobanura gusa mumperezo \nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Bernstein arasobanura muntangiriro \nHypothesis: Intangiriro ifite ibisobanuro\nLabel:",
+    "prediction": "enta",
+    "answer": "entailment",
+    "raw_output": "enta"
+  },
+  {
+    "prompt": "Premise: Ntabwo bisabwa ko aya masomo ahagarikwa, gusa ko bigoye, nubwo nyuma yimyaka igera kuri makumyabiri yo kwishyiriraho, kugirango umuntu wo hanze amenye byinshi bisekeje kuri bo\nHypothesis: Ndetse abavuga kavukire rimwe na rimwe bagira ikibazo kubijaynye no gusetsa\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Ntabwo bisabwa ko aya masomo ahagarikwa, gusa ko bigoye, nubwo nyuma yimyaka igera kuri makumyabiri yo kwishyiriraho, kugirango umuntu wo hanze amenye byinshi bisekeje kuri bo\nHypothesis: Urwenya muri rusange nikimwe mubintu byoroshye kubaturutse hanze kubyumva\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Ntabwo bisabwa ko aya masomo ahagarikwa, gusa ko bigoye, nubwo nyuma yimyaka igera kuri makumyabiri yo kwishyiriraho, kugirango umuntu wo hanze amenye byinshi bisekeje kuri bo\nHypothesis: Aya masomo aragoye kubaturutse hanze kubyumva\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Hanyuma, umuntu agomba kwitondera kurambura cyane bitera kugira ibisobanuro bitandukanye\nHypothesis: Abanditsi mubusanzwe bakoreshwa kugirango bafate amakosa nkaya\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hanyuma, umuntu agomba kwitondera kurambura cyane bitera kugira ibisobanuro bitandukanye\nHypothesis: Kurambura ninzira nziza yo kwemeza ko ibisobanuro byamagambo bisobanuwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hanyuma, umuntu agomba kwitondera kurambura cyane bitera kugira ibisobanuro bitandukanye\nHypothesis: Ibisobanuro birashobora guhinduka mugihe ugerageza gutanga ibisobanuro birebire\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kora kumutwe wawe nubushyuhe bigutere kuribwa numutwe\nHypothesis: Gukoresha ubushyuhe kumutwe wumuntu ninzira nziza yo kunoza ibitekerezo byabo no kwibanda\nLabel:",
+    "prediction": "neutral",
+    "answer": "contradiction",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Kora kumutwe wawe nubushyuhe bigutere kuribwa numutwe\nHypothesis: Ubushyuhe bukabije burashobora gutera umutwe mubihe bimwe bimwe\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kora kumutwe wawe nubushyuhe bigutere kuribwa numutwe\nHypothesis: Uyu munsi yari dogere eshanu hejuru yikigereranyo cyigihe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Nta wundi mwuga ukize cyane mumuco wo kwihesha agaciro\nHypothesis: Indi myuga myinshi itekereza cyane kubiganye nabo gusa\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nta wundi mwuga ukize cyane mumuco wo kwihesha agaciro\nHypothesis: Imyuga myinshi ifite imigenzo yo kwihesha agaciro\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nta wundi mwuga ukize cyane mumuco wo kwihesha agaciro\nHypothesis: Ntayindi mirimo ifite umuco ukomeye wo kunegura ubwayo\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Kandi hamwe nibisobanuro byubwibone, iyo myenda yabonye amazina ashimishije muri lore yaho ikoresha izo sobriquets mukwandikirana kwihariye, kuganira salo, no gusubiramo bitemewe\nHypothesis: Impapuro nta cyubahiro na kimwe zigira\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi hamwe nibisobanuro byubwibone, iyo myenda yabonye amazina ashimishije muri lore yaho ikoresha izo sobriquets mukwandikirana kwihariye, kuganira salo, no gusubiramo bitemewe\nHypothesis: Izo mpapuro ntabwo zifite icyubahiro cyiza\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Kandi hamwe nibisobanuro byubwibone, iyo myenda yabonye amazina ashimishije muri lore yaho ikoresha izo sobriquets mukwandikirana kwihariye, kuganira salo, no gusubiramo bitemewe\nHypothesis: Izo mpapuro zifite amazimwe menshi kuva kubagore bo murugo\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Niba lite/urumuri rusobanura gusa ibiranga byeri (urugero)\nHypothesis: Inzoga irashobora kugira tagi ya lite cyangwa urumuri\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Niba lite/urumuri rusobanura gusa ibiranga byeri (urugero)\nHypothesis: Lite n'umucyo bikoreshwa gusa mugusobanura vino na whisky\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Niba lite/urumuri rusobanura gusa ibiranga byeri (urugero)\nHypothesis: Inzoga ya Lite ntabwo ifite ijanisha ryinshi ryinzoga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Izina ridakenewe cyane ryarakoreshejwe ndetse naho ryabaga ridajenewe cyangwa no mubundi buryo bwari budakenewe\nHypothesis: Abantu birabagora gushakisha irindi zina\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Izina ridakenewe cyane ryarakoreshejwe ndetse naho ryabaga ridajenewe cyangwa no mubundi buryo bwari budakenewe\nHypothesis: Izina rikoreshwa cyane\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Izina ridakenewe cyane ryarakoreshejwe ndetse naho ryabaga ridajenewe cyangwa no mubundi buryo bwari budakenewe\nHypothesis: Izina rigomba gukoreshwa cyane\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hejuru yibi byose, dufite ukuri kudashimishije ko kwandika neza mubyukuri rimwe na rimwe bitazibagirana, muguhuza ikibazo\n\nHypothesis: Abantu birashoboka cyane ko biibuka inyandiko mibi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Hejuru yibi byose, dufite ukuri kudashimishije ko kwandika neza mubyukuri rimwe na rimwe bitazibagirana, muguhuza ikibazo\n\nHypothesis: Inyandiko yanditse neza akenshi iroroshye kuyibuka kuruta inyandiko yanditse nabi\nLabel:",
+    "prediction": "neutral",
+    "answer": "entailment",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Hejuru yibi byose, dufite ukuri kudashimishije ko kwandika neza mubyukuri rimwe na rimwe bitazibagirana, muguhuza ikibazo\n\nHypothesis: Inyandiko yanditse neza irahenda cyane kuyikuzamo mubwinshi\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Abongereza bahanganye niyi myitwarire kandi hari ukuntu bahangayitse, Abongereza bemeye ko bubaha bakoresheje ijambo\nHypothesis: Abongereza ntibubahaga\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Abongereza bahanganye niyi myitwarire kandi hari ukuntu bahangayitse, Abongereza bemeye ko bubaha bakoresheje ijambo\nHypothesis: Abongereza bigaruriye ubukungu bwisi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "neutral",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Abongereza bahanganye niyi myitwarire kandi hari ukuntu bahangayitse, Abongereza bemeye ko bubaha bakoresheje ijambo\nHypothesis: Abongereza bagurishije byinshi kwisi\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Rimwe na rimwe, ni bwo buryo bworoshye\nHypothesis: Birashobora kugorana kubimenya rimwe na rimwe\nLabel:",
+    "prediction": "contradiction",
+    "answer": "entailment",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Rimwe na rimwe, ni bwo buryo bworoshye\nHypothesis: Bitera urusaku ruke cyane tubikesha ubwitonzi bwa moteri ikingiwe\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Rimwe na rimwe, ni bwo buryo bworoshye\nHypothesis: Buri gihe byari byoroshye cyane kubimenyera kure\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nkuko bigenda, byanze bikunze, hari imvugo yihariye yicyongereza mubwongereza kuruta muri Amerika ya ruguru, kandi umuntu wese umaze igihe cyose abatega amatwi azi ko bamwe batumvikana\nHypothesis: Ubwongereza bufite imvugo nyinshi zitandukanye zicyongereza, zirenjyeje izo muri Amerika ya ruguru\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Nkuko bigenda, byanze bikunze, hari imvugo yihariye yicyongereza mubwongereza kuruta muri Amerika ya ruguru, kandi umuntu wese umaze igihe cyose abatega amatwi azi ko bamwe batumvikana\nHypothesis: Imvugo yo muri Amerika yamajyaruguru nubwongereza irasa neza, kandi abantu ntibashobora gutandukanya itandukaniro riri hagati yabo\nLabel:",
+    "prediction": "contradiction",
+    "answer": "contradiction",
+    "raw_output": "contradiction"
+  },
+  {
+    "prompt": "Premise: Nkuko bigenda, byanze bikunze, hari imvugo yihariye yicyongereza mubwongereza kuruta muri Amerika ya ruguru, kandi umuntu wese umaze igihe cyose abatega amatwi azi ko bamwe batumvikana\nHypothesis: Abantu bo muri Amerika ya ruguru bafite ikibazo cyo gusobanukirwa kimwe cya kabiri cyimvugo yicyongereza kivugwa\nLabel:",
+    "prediction": "entailment",
+    "answer": "neutral",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Umunyamakuru wa Tennessee yakoresheje ikirere cy’imbwa kubushyuhe,bwikirere kitagira imvura,gishobora guturuka ku kumibereho y’imbwa bisobanuye yuko arigihe cyizuba cyo muri Kanama\nHypothesis: Nkuko uwabimenyesheje abitangaza ngo ikirere cy’imbwa cyakoreshejwe mu gusobanura imvura yibihe\nLabel:",
+    "prediction": "entailment",
+    "answer": "contradiction",
+    "raw_output": "entailment"
+  },
+  {
+    "prompt": "Premise: Umunyamakuru wa Tennessee yakoresheje ikirere cy’imbwa kubushyuhe,bwikirere kitagira imvura,gishobora guturuka ku kumibereho y’imbwa bisobanuye yuko arigihe cyizuba cyo muri Kanama\nHypothesis: Kamena na Nyakanga nabyo haba hari ubushyuhe cyane muri Tennessee\nLabel:",
+    "prediction": "neutral",
+    "answer": "neutral",
+    "raw_output": "neutral"
+  },
+  {
+    "prompt": "Premise: Umunyamakuru wa Tennessee yakoresheje ikirere cy’imbwa kubushyuhe,bwikirere kitagira imvura,gishobora guturuka ku kumibereho y’imbwa bisobanuye yuko arigihe cyizuba cyo muri Kanama\nHypothesis: Ikirere kirashyushye kandi nta mvura ijya igwa mu iminsi myinshi ya Kanama\nLabel:",
+    "prediction": "entailment",
+    "answer": "entailment",
+    "raw_output": "entailment"
+  }
+]

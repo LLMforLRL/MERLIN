@@ -1,0 +1,79 @@
+[
+  {
+    "question": "A wata makaranta akwai yara mata 308 da maza 318 . akwai malamai 36 nawa ne dalibai a wannan makaranta ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n A wata makaranta akwai yara mata 308 da maza 318 . akwai malamai 36 nawa ne dalibai a wannan makaranta ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "626.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There are 308 girls.\n    * There are 318 boys.\n    * There are 36 teachers.\n\n* **We want to find:**\n    * The total number of students.\n\n* **To find the total number of students, we need to add the number of girls and the number of boys.**\n\nSo, the total number of students is 308 + 318 = 626.\n\n\n#### 626 \nThe answer is: 626"
+  },
+  {
+    "question": "Randy yana amfani da tubalan 36 don gina hasumiya . idan yana da tubalan 59 nawa tubalan suka rage ?",
+    "answer": 23.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Randy yana amfani da tubalan 36 don gina hasumiya . idan yana da tubalan 59 nawa tubalan suka rage ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "23.0",
+    "output": "Let's break down the problem:\n\n* **Randy used 36 blocks:** This means we need to subtract 36 from the total number of blocks.\n* **Randy had 59 blocks:** This is the starting number of blocks.\n\nTo find out how many blocks are left, we subtract the number of blocks used from the total number of blocks:\n\n59 - 36 = 23\n\n**Answer:** Randy has 23 blocks left. \n"
+  },
+  {
+    "question": "sai ya je ganin an girbe lemu . ya gano cewa suna girbe buhu 8 a kowace rana . kwana nawa zai dauka kafin a girbe buhu 24 na lemu ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sai ya je ganin an girbe lemu . ya gano cewa suna girbe buhu 8 a kowace rana . kwana nawa zai dauka kafin a girbe buhu 24 na lemu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "24.0",
+    "output": "Let's break this problem down:\n\n* **We know:** They harvest 8 lemons each day.\n* **We want to find:** How many days it will take to harvest 24 lemons.\n\nTo find the answer, we can divide the total number of lemons (24) by the number of lemons harvested each day (8):\n\n24 lemons / 8 lemons per day = 3 days\n\nIt will take **3 days** to harvest 24 lemons. \n"
+  },
+  {
+    "question": "sun yanke shawarar gudanar da bikin a bayan gidansu . suna da tebur guda 4 kuma kowane tebur yana da kujeru guda 3 . idan jimillar mutane 14 zasu halarci bikin nawa kujeru zasu saya ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sun yanke shawarar gudanar da bikin a bayan gidansu . suna da tebur guda 4 kuma kowane tebur yana da kujeru guda 3 . idan jimillar mutane 14 zasu halarci bikin nawa kujeru zasu saya ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break this down:\n\n* **They have 4 tables:** This means they have a total of 4 * 3 = 12 chairs. \n* **14 people will attend the party:**  They need to buy enough chairs for all 14 people.\n\nSince they already have 12 chairs, they need to buy 14 - 12 = 2 more chairs.\n\n\n**Answer:** They will buy 2 chairs. \n"
+  },
+  {
+    "question": "Frank yana karanta wasu littattafai kowane littafi yana da shafuka 249 kuma ya dauki Frank kwana 3 ya gama kowane littafi shafuka nawa yake karantawa a rana ?",
+    "answer": 83.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yana karanta wasu littattafai kowane littafi yana da shafuka 249 kuma ya dauki Frank kwana 3 ya gama kowane littafi shafuka nawa yake karantawa a rana ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "83.0",
+    "output": "Let's break down the problem:\n\n* **Frank reads some books:** This means we don't know the exact number of books he reads.\n* **Each book has 249 pages:** This is a constant value for each book.\n* **It takes Frank 3 days to finish each book:** This means he reads for 3 days to complete one book.\n\nTo find out how many pages he reads per day, we need to divide the total number of pages in a book by the number of days it takes him to finish it.\n\nSo, Frank reads 249 pages / 3 days = 83 pages per day.\n\n\n#### 83\nThe answer is: 83"
+  },
+  {
+    "question": "Frank yana karanta littafin da ya fi so . Littafin yana da surori 3 kowannensu yana da shafuka 594 . Ya ɗauki Frank kwanaki 607 don kammala littafin .",
+    "answer": 198.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yana karanta littafin da ya fi so . Littafin yana da surori 3 kowannensu yana da shafuka 594 . Ya ɗauki Frank kwanaki 607 don kammala littafin . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.94",
+    "output": "Let's break down the problem:\n\n1. **Calculate the total number of pages:**\n   - The book has 3 chapters, and each chapter has 594 pages.\n   - Total pages = 3 chapters * 594 pages/chapter = 1782 pages\n\n2. **Calculate the number of pages read per day:**\n   - Frank took 607 days to finish the book.\n   - Pages read per day = Total pages / Number of days = 1782 pages / 607 days = 2.94 pages/day (approximately)\n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Za a iya sayen fakitin DVD guda 6 da dala 120 . Nawa ne farashin kowane fakiti ?",
+    "answer": 20.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Za a iya sayen fakitin DVD guda 6 da dala 120 . Nawa ne farashin kowane fakiti ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "20.0",
+    "output": "\nTo find the cost of each DVD, we need to divide the total cost by the number of DVDs.\n\nThe total cost is $120 and there are 6 DVDs.\n\nSo, the cost of each DVD is $120 / 6 = $20.\n\n\nThe answer is: 20\nThe answer is: 20"
+  },
+  {
+    "question": "A lokacin hutun bazara yara 61619 daga gundumar Lawrence sun zauna a gida sauran kuma sun tafi sansani jimillar yara a gundumar Lawrence 91676 ne kimanin yara nawa ne a gundumar Lawrence suka tafi sansani ?",
+    "answer": 30057.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n A lokacin hutun bazara yara 61619 daga gundumar Lawrence sun zauna a gida sauran kuma sun tafi sansani jimillar yara a gundumar Lawrence 91676 ne kimanin yara nawa ne a gundumar Lawrence suka tafi sansani ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "30057.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * 61619 children stayed home.\n    * The total number of children in Lawrence County is 91676.\n\n* **We want to find:**\n    * The number of children who went to camp.\n\n* **To find the number of children who went to camp, we can subtract the number of children who stayed home from the total number of children.**\n\n\nLet's calculate: 91676 - 61619 = 30057\n\n**Answer:** Approximately 30057 children from Lawrence County went to camp. \n"
+  },
+  {
+    "question": "akwai mutane 8 a cikin bas. a tashar da ta biyo baya mutane 12 sun hau bas din kuma mutane 3 sun sauka. mutane nawa ke cikin bas din yanzu?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n akwai mutane 8 a cikin bas. a tashar da ta biyo baya mutane 12 sun hau bas din kuma mutane 3 sun sauka. mutane nawa ke cikin bas din yanzu? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Here's how to solve the problem step-by-step:\n\n1. **Start with the initial number of people:** There were 8 people in the bus.\n2. **Add the number of people who boarded:** 12 people boarded the bus, so we add 12 to the initial number: 8 + 12 = 20\n3. **Subtract the number of people who got off:** 3 people got off the bus, so we subtract 3 from the total: 20 - 3 = 17\n\n**Answer:** There are now 17 people in the bus. \n"
+  },
+  {
+    "question": "A tashar , mutane 13 suka hau bas din . Da farko mutane 4 ne suke cikin bas din . Mutane nawa ke cikin bas din yanzu ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n A tashar , mutane 13 suka hau bas din . Da farko mutane 4 ne suke cikin bas din . Mutane nawa ke cikin bas din yanzu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "\n1. **Start with the initial number of people in the bus:** There were 4 people in the bus initially.\n\n2. **Add the number of people who got on the bus:** 13 people got on the bus.\n\n3. **Calculate the total number of people:** 4 + 13 = 17\n\n4. **Answer the question:** There are now 17 people in the bus.\n\n\n#### 17 \nThe answer is: 17"
+  },
+  {
+    "question": "A tashar jirgin kasa mutane 8 suka hau jirgin . da farko mutane 11 ne a cikin jirgin . mutane nawa ne a cikin jirgin yanzu ?",
+    "answer": 19.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n A tashar jirgin kasa mutane 8 suka hau jirgin . da farko mutane 11 ne a cikin jirgin . mutane nawa ne a cikin jirgin yanzu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "19.0",
+    "output": "Let's break it down:\n\n* **Start:** There were 11 people on the train.\n* **Action:** 8 more people boarded the train.\n* **To find:** How many people are on the train now?\n\nTo find the total number of people, we need to add the number of people who were already on the train to the number of people who boarded.\n\n11 + 8 = 19\n\n**Answer:** There are now 19 people on the train. \n"
+  }
+]

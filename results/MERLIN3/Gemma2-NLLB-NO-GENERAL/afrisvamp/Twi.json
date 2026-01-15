@@ -1,0 +1,380 @@
+[
+  {
+    "question": "Da biara Ryan de nnɔnhwerew 6 sua Borɔfo kasa ne nnɔnhwerew 2 sua China kasa .",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Da biara Ryan de nnɔnhwerew 6 sua Borɔfo kasa ne nnɔnhwerew 2 sua China kasa . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "\nIt seems like you're asking me to translate this Twi phrase into English. \n\nHere's a breakdown:\n\n* **Da biara** means \"every day\"\n* **Ryan de** means \"Ryan does\"\n* **nnɔnhwerew 6 sua** means \"6 hours of\" (learning) English\n* **ne** means \"and\"\n* **nnɔnhwerew 2 sua** means \"2 hours of\" (learning) Chinese\n\nPutting it all together, the phrase translates to: **Every day, Ryan does 6 hours of English and 2 hours of Chinese.** \n\n\nLet me know if you have any other phrases you'd like me to translate! \n"
+  },
+  {
+    "question": "da biara Ryan de nnɔnhwerew 6 sua Engiresi kasa na ɔde nnɔnhwerew 7 sua China kasa . sɛ osua nna 5 a , nnɔnhwerew dodow ahe na ɔde sua Engiresi kasa ne China kasa ?",
+    "answer": 65.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n da biara Ryan de nnɔnhwerew 6 sua Engiresi kasa na ɔde nnɔnhwerew 7 sua China kasa . sɛ osua nna 5 a , nnɔnhwerew dodow ahe na ɔde sua Engiresi kasa ne China kasa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "65.0",
+    "output": "Let's break down the problem:\n\n* **English:** Ryan studies English for 6 hours each day.\n* **Chinese:** Ryan studies Chinese for 7 hours each day.\n* **Total daily study time:** 6 hours (English) + 7 hours (Chinese) = 13 hours\n* **Number of days:** 5 days\n\nTo find the total study time for both languages over 5 days, we multiply the total daily study time by the number of days:\n\n13 hours/day * 5 days = 65 hours\n\n**Answer:** Ryan spends a total of 65 hours studying English and Chinese over 5 days. \nThe answer is: 65 \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "da biara Ryan de nnɔnhwerew 5 sua Engiresi kasa na ɔde nnɔnhwerew 4 sua China kasa . sɛ ɔde nnɔnhwerew 6 sua a , nnɔnhwerew dodow ahe na ɔde sua China kasa ?",
+    "answer": 24.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n da biara Ryan de nnɔnhwerew 5 sua Engiresi kasa na ɔde nnɔnhwerew 4 sua China kasa . sɛ ɔde nnɔnhwerew 6 sua a , nnɔnhwerew dodow ahe na ɔde sua China kasa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 5 hours studying English and 4 hours studying Chinese.**\n* **We need to find out how many hours he spends studying Chinese if he studies for a total of 6 hours.**\n\nTo solve this, we can set up a proportion:\n\n*  5 hours English / 4 hours Chinese = 6 hours total / x hours Chinese\n\nTo solve for x, we can cross-multiply:\n\n* 5 hours English * x hours Chinese = 4 hours Chinese * 6 hours total\n\nSimplifying:\n\n* 5x = 24\n\nDividing both sides by 5:\n\n* x = 4.8\n\n**Answer:** Ryan spends 4.8 hours studying Chinese if he studies for a total of 6 hours. \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "da biara Ryan de nnɔnhwerew 4 sua Engiresi kasa na ɔde nnɔnhwerew 6 sua China kasa . sɛ osua nnafua 86 a , nnɔnhwerew ahe na ɔde sua Engiresi kasa ne China kasa da biara ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n da biara Ryan de nnɔnhwerew 4 sua Engiresi kasa na ɔde nnɔnhwerew 6 sua China kasa . sɛ osua nnafua 86 a , nnɔnhwerew ahe na ɔde sua Engiresi kasa ne China kasa da biara ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 4 hours studying English and 6 hours studying Chinese each day.**  \n* **He studies for a total of 86 days.**\n\nTo find out how many hours he spends studying English and Chinese each day, we need to calculate the total hours spent studying each subject over the 86 days.\n\n* **Total hours studying English:** 4 hours/day * 86 days = 344 hours\n* **Total hours studying Chinese:** 6 hours/day * 86 days = 516 hours\n\nNow we can find the average hours spent studying each subject per day:\n\n* **Average hours studying English:** 344 hours / 86 days = 4 hours/day\n* **Average hours studying Chinese:** 516 hours / 86 days = 6 hours/day\n\n\n**Answer:** Ryan spends 4 hours studying English and 6 hours studying Chinese each day. \n"
+  },
+  {
+    "question": "da biara Ryan de nnɔnhwerew 3 sua Engiresi ne China kasa . sɛ ɔde nnɔnhwerew 2 sua Engiresi kasa da biara a , nnɔnhwerew ahe na ɔde sua China kasa ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n da biara Ryan de nnɔnhwerew 3 sua Engiresi ne China kasa . sɛ ɔde nnɔnhwerew 2 sua Engiresi kasa da biara a , nnɔnhwerew ahe na ɔde sua China kasa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 3 hours studying English and Chinese each day.**  \n* **If he spends 2 hours studying English each day, how many hours does he spend studying Chinese?**\n\nTo find out how many hours Ryan spends studying Chinese, we can subtract the time he spends studying English from his total study time:\n\n3 hours (total study time) - 2 hours (English study time) = 1 hour (Chinese study time)\n\n\n**Answer:** Ryan spends 1 hour studying Chinese each day. \nThe answer is 1. \n"
+  },
+  {
+    "question": "nhoma bi wɔ ti abien . Ti a edi kan no yɛ nkratafa 48 . Ti a ɛto so abien no yɛ nkratafa 11 . Nkratafa ahe na ɛwɔ ti a edi kan no mu sen nea ɛwɔ ti a ɛto so abien no ?",
+    "answer": 37.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti abien . Ti a edi kan no yɛ nkratafa 48 . Ti a ɛto so abien no yɛ nkratafa 11 . Nkratafa ahe na ɛwɔ ti a edi kan no mu sen nea ɛwɔ ti a ɛto so abien no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "37.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** The problem tells us that there are two chapters in a book. The first chapter has 48 pages and the second chapter has 11 pages. We need to find the difference in the number of pages between the first and second chapters.\n\n* **Calculate the difference:** To find the difference, we subtract the number of pages in the second chapter from the number of pages in the first chapter: 48 - 11 = 37\n\n* **Answer:** The first chapter has 37 more pages than the second chapter. \n\n\n####  37 \nThe answer is: 37"
+  },
+  {
+    "question": "nhoma bi wɔ ti abien . Ti a edi kan no yɛ nkratafa 37 . Ti a ɛto so abien no yɛ nkratafa 80 . Nkratafa ahe na ɛwɔ ti a ɛto so abien no mu sen ti a edi kan no ?",
+    "answer": 43.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti abien . Ti a edi kan no yɛ nkratafa 37 . Ti a ɛto so abien no yɛ nkratafa 80 . Nkratafa ahe na ɛwɔ ti a ɛto so abien no mu sen ti a edi kan no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "43.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** The problem tells us that there are two chapters in a book. The first chapter has 37 pages, and the second chapter has 80 pages. We need to find the difference in the number of pages between the second chapter and the first chapter.\n\n* **Calculate the difference:** To find the difference, we subtract the number of pages in the first chapter from the number of pages in the second chapter: 80 - 37 = 43\n\n* **Answer:** The second chapter has 43 more pages than the first chapter. \n\n\n#### 43 \nThe answer is: 43"
+  },
+  {
+    "question": "nhoma bi wɔ ti abien . ti a edi kan no yɛ nkratafa 60 . sɛ nhoma no mu nyinaa yɛ nkratafa 93 a , nkratafa ahe na ɛwɔ ti a ɛto so abien no mu ?",
+    "answer": 33.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti abien . ti a edi kan no yɛ nkratafa 60 . sɛ nhoma no mu nyinaa yɛ nkratafa 93 a , nkratafa ahe na ɛwɔ ti a ɛto so abien no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "33.0",
+    "output": "\nHere's how to solve the problem:\n\n**1. Understand the problem:**\n\nThe book has two chapters. The first chapter has 60 pages. We know the total number of pages in the book is 93. We need to find out how many pages are in the second chapter.\n\n**2. Set up the equation:**\n\nLet 'x' represent the number of pages in the second chapter.  We can write the equation:\n\n60 + x = 93\n\n**3. Solve for x:**\n\nTo isolate 'x', subtract 60 from both sides of the equation:\n\n60 + x - 60 = 93 - 60\n\nThis simplifies to:\n\nx = 33\n\n\n**Answer:** The second chapter has 33 pages. \nThe answer is: 33"
+  },
+  {
+    "question": "nhoma bi wɔ ti ahorow 2 . Ti a ɛto so abien no yɛ nkratafa 36 . sɛ nhoma no mu wɔ nkratafa 67 a , nkratafa ahe na ɛwɔ ti a edi kan no mu ?",
+    "answer": 31.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti ahorow 2 . Ti a ɛto so abien no yɛ nkratafa 36 . sɛ nhoma no mu wɔ nkratafa 67 a , nkratafa ahe na ɛwɔ ti a edi kan no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "31.0",
+    "output": "Here's how to solve the problem:\n\n**1. Understand the Problem:**\n\nThe book has 2 chapters. The second chapter has 36 pages. The total number of pages in the book is 67. We need to find out how many pages are in the first chapter.\n\n**2. Set Up the Equation:**\n\nLet 'x' represent the number of pages in the first chapter.  We know:\n\n* x + 36 = 67 \n\n**3. Solve for x:**\n\nTo isolate 'x', subtract 36 from both sides of the equation:\n\nx + 36 - 36 = 67 - 36\n\nx = 31\n\n\n**Answer:** There are 31 pages in the first chapter. \nThe answer is: 31"
+  },
+  {
+    "question": "nhoma bi wɔ ti ahorow 3 . Ti a edi kan yɛ nkratafa 66 tenten , ti a ɛto so abien yɛ nkratafa 35 tenten na ti a ɛto so abiɛsa yɛ nkratafa 24 tenten . Nkratafa dodow ahe na nhoma no wɔ ?",
+    "answer": 125.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti ahorow 3 . Ti a edi kan yɛ nkratafa 66 tenten , ti a ɛto so abien yɛ nkratafa 35 tenten na ti a ɛto so abiɛsa yɛ nkratafa 24 tenten . Nkratafa dodow ahe na nhoma no wɔ ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "125.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Add the number of pages in each chapter:** 66 + 35 + 24 = 125\n\nThe book has a total of 125 pages. \n\n\n#### 125 \nThe answer is: 125"
+  },
+  {
+    "question": "nhoma bi wɔ ti ahorow 3 . Ti a edi kan no yɛ nkratafa 91 tenten , ti a ɛto so abien no yɛ nkratafa 23 tenten , na ti a ɛto so abiɛsa no yɛ nkratafa 25 tenten . Nkratafa ahe na ɛwɔ ti a edi kan no mu sen ti a ɛto so abien no ?",
+    "answer": 68.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti ahorow 3 . Ti a edi kan no yɛ nkratafa 91 tenten , ti a ɛto so abien no yɛ nkratafa 23 tenten , na ti a ɛto so abiɛsa no yɛ nkratafa 25 tenten . Nkratafa ahe na ɛwɔ ti a edi kan no mu sen ti a ɛto so abien no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "68.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Identify the key information:**\n    * The first chapter is 91 pages long.\n    * The second chapter is 23 pages long.\n    * We need to find the difference in pages between the first and second chapters.\n\n* **Set up the subtraction:**\n    * 91 (pages in the first chapter) - 23 (pages in the second chapter)\n\n* **Calculate the difference:**\n    * 91 - 23 = 68\n\n* **Answer:** The first chapter has 68 more pages than the second chapter. \n\n\nThe answer is: 68 \nThe complete sentence is: Ti a edi kan no wɔ nkratafa 68 mu sen ti a ɛto so abien no. \n"
+  },
+  {
+    "question": "nhoma bi wɔ ti ahorow 3 . Ti a edi kan no yɛ nkratafa 53 tenten , ti a ɛto so abien no yɛ nkratafa 75 tenten na ti a ɛto so abiɛsa no yɛ nkratafa 21 tenten . Nkratafa ahe na ɛwɔ ti a edi kan no mu sen ti a ɛto so abiɛsa no ?",
+    "answer": 32.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti ahorow 3 . Ti a edi kan no yɛ nkratafa 53 tenten , ti a ɛto so abien no yɛ nkratafa 75 tenten na ti a ɛto so abiɛsa no yɛ nkratafa 21 tenten . Nkratafa ahe na ɛwɔ ti a edi kan no mu sen ti a ɛto so abiɛsa no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "32.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Identify the key information:**\n    * The first chapter is 53 pages long.\n    * The second chapter is 75 pages long.\n    * The third chapter is 21 pages long.\n\n* **Determine what we need to find:**\n    * The difference in pages between the first and third chapters.\n\n* **Calculate the difference:**\n    * Subtract the number of pages in the third chapter from the number of pages in the first chapter: 53 - 21 = 32\n\n* **Answer:** There are 32 more pages in the first chapter than in the third chapter. \n\n\nLet me know if you'd like to try another problem! \nThe answer is: 32"
+  },
+  {
+    "question": "Ti 31 na ɛwɔ nhoma bi mu . Ti biara tenten yɛ nkratafa 61 . Nkratafa dodow ahe na nhoma no kura ?",
+    "answer": 1891.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ti 31 na ɛwɔ nhoma bi mu . Ti biara tenten yɛ nkratafa 61 . Nkratafa dodow ahe na nhoma no kura ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1891.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** The problem tells us there are 31 chapters in a book and each chapter has 61 pages. We need to find the total number of pages in the book.\n\n* **Use multiplication:** To find the total number of pages, we multiply the number of chapters by the number of pages per chapter: 31 chapters * 61 pages/chapter = 1891 pages.\n\n\n**Answer:** The book has 1891 pages. \n"
+  },
+  {
+    "question": "nhoma bi wɔ ti abien a ɛwɔ nkratafa 23 mu . Ti a edi kan no tenten yɛ nkratafa 10 . Nkratafa dodow ahe na ɛwɔ ti a edi kan no mu ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti abien a ɛwɔ nkratafa 23 mu . Ti a edi kan no tenten yɛ nkratafa 10 . Nkratafa dodow ahe na ɛwɔ ti a edi kan no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Total pages:** The book has 23 pages.\n* **Pages in the first chapter:** The first chapter has 10 pages.\n* **Pages in the second chapter:** To find the number of pages in the second chapter, subtract the number of pages in the first chapter from the total number of pages: 23 - 10 = 13 pages.\n\n**Answer:** There are 13 pages in the second chapter. \nThe answer is: 13 \nThe complete sentence is:  Nkratafa dodow ahe na ɛwɔ ti a edi kan no mu  \n"
+  },
+  {
+    "question": "nhoma bi wɔ ti abien a emu biara kura nkratafa 81 . ti a ɛto so abien no tenten yɛ nkratafa 68 . nkratafa ahe na ɛwɔ ti a ɛto so abien no mu ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nhoma bi wɔ ti abien a emu biara kura nkratafa 81 . ti a ɛto so abien no tenten yɛ nkratafa 68 . nkratafa ahe na ɛwɔ ti a ɛto so abien no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "68.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** The problem tells us that there are two chapters in a book, and each chapter has 81 pages. The second chapter has 68 pages. We need to find the number of pages in the second chapter.\n\n* **Identify the given information:**\n    * Each chapter has 81 pages.\n    * The second chapter has 68 pages.\n\n* **Determine the solution:**  The problem already states that the second chapter has 68 pages.\n\n\n**Answer:** The second chapter has 68 pages. \n"
+  },
+  {
+    "question": "wɔ sukuu bi mu no mmabaa 34 ne mmarimaa 841 . mmarimaa dodow ahe na ɛwɔ sukuu no mu sen mmabaa ?",
+    "answer": 807.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n wɔ sukuu bi mu no mmabaa 34 ne mmarimaa 841 . mmarimaa dodow ahe na ɛwɔ sukuu no mu sen mmabaa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "807.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Find the difference:** To find out how many more boys there are than girls, we need to subtract the number of girls from the number of boys.\n\n* **Calculate:** 841 - 34 = 807\n\n**Answer:** There are 807 more boys than girls in the school. \nThe answer is: 807 \n"
+  },
+  {
+    "question": "wɔ sukuu bi mu no mmabaa 902 ne mmarimaa 811 . mmabaa 44 bi nso abɛka sukuu no ho . mmabaa baahe na wɔwɔ sukuu no mu seesei ?",
+    "answer": 946.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n wɔ sukuu bi mu no mmabaa 902 ne mmarimaa 811 . mmabaa 44 bi nso abɛka sukuu no ho . mmabaa baahe na wɔwɔ sukuu no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "946.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of girls:** 902\n* **Add the new girls:** + 44\n* **Calculate the total number of girls:** 902 + 44 = 946\n\n**Answer:** There are now 946 girls in the school. \nThe answer is: 946 \n"
+  },
+  {
+    "question": "wɔ sukuu bi mu no mmabaa 732 ne mmarimaa 761 . mmabaa 682 ne mmarimaa 8 bi de wɔn ho bɔɔ sukuu no mu . mmabaa baahe na wɔwɔ sukuu no mu seesei ?",
+    "answer": 1414.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n wɔ sukuu bi mu no mmabaa 732 ne mmarimaa 761 . mmabaa 682 ne mmarimaa 8 bi de wɔn ho bɔɔ sukuu no mu . mmabaa baahe na wɔwɔ sukuu no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1414.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of girls:** There were 732 girls.\n* **Add the new girls:** 682 more girls joined the school.\n* **Calculate the total number of girls:** 732 + 682 = 1414 girls\n\n**Answer:** There are now 1414 girls in the school. \n"
+  },
+  {
+    "question": "wɔ sukuu bi mu no , mmabaa 135 ne mmarimaa 214 na wɔwɔ hɔ . mmabaa 496 ne mmarimaa 910 na wɔabɛka sukuu no ho . mmarimaa ahe na wɔwɔ sukuu no mu seesei ?",
+    "answer": 1124.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n wɔ sukuu bi mu no , mmabaa 135 ne mmarimaa 214 na wɔwɔ hɔ . mmabaa 496 ne mmarimaa 910 na wɔabɛka sukuu no ho . mmarimaa ahe na wɔwɔ sukuu no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1124.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of boys:** There were 214 boys in the school.\n* **Add the new number of boys:** 910 new boys joined the school.\n* **Calculate the total number of boys:** 214 + 910 = 1124 boys\n\n**Answer:** There are now 1124 boys in the school. \n"
+  },
+  {
+    "question": "sukuu bi wɔ hɔ a mmeawa 308 na mmarima 318 wɔ hɔ . akyerɛkyerɛfo 36 nso wɔ hɔ .",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sukuu bi wɔ hɔ a mmeawa 308 na mmarima 318 wɔ hɔ . akyerɛkyerɛfo 36 nso wɔ hɔ . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "36.0",
+    "output": "\nLet's break down the information given:\n\n* **sookuu bi wɔ hɔ:** This means \"there is a school.\"\n* **mmeawa 308 na mmarima 318 wɔ hɔ:** This means \"there are 308 girls and 318 boys in the school.\"\n* **akyekyerefo 36 nso wɔ hɔ:** This means \"there are also 36 teachers in the school.\"\n\nTo complete the request, we need to know what the task is. \n\nPlease provide the complete instruction so I can help you with the response. \n"
+  },
+  {
+    "question": "sukuu bi wɔ hɔ a mmeawa 315 na mmarima 309 wɔ hɔ . akyerɛkyerɛfo 772 nso wɔ hɔ . nnipa ahe na wɔwɔ saa sukuu no mu ?",
+    "answer": 1396.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sukuu bi wɔ hɔ a mmeawa 315 na mmarima 309 wɔ hɔ . akyerɛkyerɛfo 772 nso wɔ hɔ . nnipa ahe na wɔwɔ saa sukuu no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1396.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Girls:** 315\n* **Boys:** 309\n* **Teachers:** 772\n\nTo find the total number of people, we add these numbers together: 315 + 309 + 772 = 1396\n\n**Answer:** There are 1396 people in the school. \nThe answer is: 1396 \n"
+  },
+  {
+    "question": "Jack nyaa nkrataa 3 ne e-mail 64 anɔpa no . Afei ɔnyaa nkrataa 5 ne e-mail 54 awia no .",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack nyaa nkrataa 3 ne e-mail 64 anɔpa no . Afei ɔnyaa nkrataa 5 ne e-mail 54 awia no . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "118.0",
+    "output": "Let's break down the problem:\n\n* **Jack received 3 letters and 64 emails in the morning.**\n* **He then received 5 letters and 54 emails in the afternoon.**\n\nTo find the total number of letters and emails Jack received, we need to add the number of letters and emails from both the morning and afternoon.\n\n* **Total letters:** 3 + 5 = 8\n* **Total emails:** 64 + 54 = 118\n\n**Therefore, Jack received a total of 8 letters and 118 emails.** \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Jack nyaa nkrataa 5 ne e-mail 6 anɔpa no . Afei ɔnyaa nkrataa 9 ne e-mail 7 awia no .",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack nyaa nkrataa 5 ne e-mail 6 anɔpa no . Afei ɔnyaa nkrataa 9 ne e-mail 7 awia no . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "Let's break down the Twi sentence and figure out what Jack received.\n\n* **\"Jack nyaa nkrataa 5 ne e-mail 6 anɔpa no\"** means \"Jack received 5 letters and 6 emails in the morning.\"\n* **\"Afei ɔnyaa nkrataa 9 ne e-mail 7 awia no\"** means \"Then he received 9 letters and 7 emails in the afternoon.\"\n\nTo find the total number of letters and emails Jack received, we need to add the number of letters and emails from both the morning and afternoon.\n\n* **Total letters:** 5 + 9 = 14\n* **Total emails:** 6 + 7 = 13\n\n\nLet me know if you'd like to try another Twi sentence! \n"
+  },
+  {
+    "question": "Jack nyaa e-mail ahorow 9 da biara . Sɛ ɔnyaa e-mail ahorow 7 anɔpa na ebi nso wɔ awiabere a , ɛnneɛ nkrataa dodow ahe na Jack nyaa awiabere no ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack nyaa e-mail ahorow 9 da biara . Sɛ ɔnyaa e-mail ahorow 7 anɔpa na ebi nso wɔ awiabere a , ɛnneɛ nkrataa dodow ahe na Jack nyaa awiabere no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Jack receives 9 emails every day.**\n* **He received 7 emails in the morning.**\n* **To find out how many emails he received in the afternoon, we subtract the number of morning emails from the total number of daily emails.**\n\n9 - 7 = 2\n\n**Answer:** Jack received 2 emails in the afternoon. \nThe answer is: 2 \n"
+  },
+  {
+    "question": "Paul nyaa kratafa 65 sɛ n'awoda akyɛde. wɔ sukuu afe no mu no ɔde kratafa 213 maa ne nnamfo bere a ɔhweree kratafa 16 no. kratafa dodow ahe na na ayera anaasɛ wɔama?",
+    "answer": 229.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul nyaa kratafa 65 sɛ n'awoda akyɛde. wɔ sukuu afe no mu no ɔde kratafa 213 maa ne nnamfo bere a ɔhweree kratafa 16 no. kratafa dodow ahe na na ayera anaasɛ wɔama? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "197.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the total number of pages Paul had:** 65\n* **Subtract the number of pages he gave away:** 65 - 213 = -148\n* **Since we got a negative number, it means he didn't have enough pages to give away.** \n* **He lost 16 pages, so we need to find the difference between the number of pages he lost and the number he gave away:** 16 - 213 = -197\n\n* **The negative result means he lost more pages than he gave away.**\n\n\n**Answer:** Paul lost 197 pages. \nThe word \"ahe\" in the question means \"more\" or \"additional\". \n"
+  },
+  {
+    "question": "Paul nyaa krataa a krado 589 wom wɔ n'awoda no. Wɔ sukuu afe no mu no , ɔmaa ne nnamfo krado 571 bere a ɔhweree krado 161 no. Krado dodow ahe na ɔde maa ne nnamfo sen nea ɔhweree no?",
+    "answer": 410.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul nyaa krataa a krado 589 wom wɔ n'awoda no. Wɔ sukuu afe no mu no , ɔmaa ne nnamfo krado 571 bere a ɔhweree krado 161 no. Krado dodow ahe na ɔde maa ne nnamfo sen nea ɔhweree no? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "410.0",
+    "output": "Let's break down the problem:\n\n* **Paul received 589 cards on his birthday.**  \n* **He gave away 571 cards to his friends.**\n* **He lost 161 cards.**\n\nTo find out how many more cards he gave away than he lost, we need to subtract the number of lost cards from the number of cards given away:\n\n571 cards (given away) - 161 cards (lost) = 410 cards\n\n**Answer:** Paul gave away 410 more cards to his friends than he lost. \nThe answer is 410. \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Paul nyaa kratafa 110 sɛ n'awoda akyɛde. wɔ sukuu afe no mu no ɔde kratafa 90 maa ne nnamfo bere a ɔhweree kratafa 412 no. kratafa dodow ahe na ɔhweree sen nea ɔde maa ne nnamfo no?",
+    "answer": 322.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul nyaa kratafa 110 sɛ n'awoda akyɛde. wɔ sukuu afe no mu no ɔde kratafa 90 maa ne nnamfo bere a ɔhweree kratafa 412 no. kratafa dodow ahe na ɔhweree sen nea ɔde maa ne nnamfo no? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "392.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the total number of pages Paul had:** 110\n* **Subtract the number of pages he gave to his friends:** 110 - 90 = 20\n* **Subtract the number of pages he lost from the remaining pages:** 20 - 412 = -392\n\nThe answer is -392. This means Paul lost 392 more pages than he gave to his friends. \n\n\nLet me know if you'd like to try another problem! \nThe answer is: -392"
+  },
+  {
+    "question": "Dave nyaa apps 15 ne files 24 wɔ ne fon no so . bere a ɔyii apps ne files no bi no na ɔwɔ apps 21 ne files 4 a aka . apps dodow ahe na aka wɔ ne fon no so sen files ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dave nyaa apps 15 ne files 24 wɔ ne fon no so . bere a ɔyii apps ne files no bi no na ɔwɔ apps 21 ne files 4 a aka . apps dodow ahe na aka wɔ ne fon no so sen files ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dave had 15 apps and 24 files.\n* **After deleting:** He has 21 apps and 4 files left.\n\nTo find out how many more apps are left than files, we need to subtract the number of files from the number of apps:\n\n21 apps - 4 files = 17\n\n**Answer:** There are 17 more apps left on his phone than files. \nThe answer is: 17 \n"
+  },
+  {
+    "question": "Dave nyaa apps 11 ne files 3 wɔ ne fon no so . bere a ɔyii apps ne files no bi no na wanya 24 files ne apps 2 a aka . files dodow ahe na aka wɔ ne fon no so sen apps ?",
+    "answer": 22.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dave nyaa apps 11 ne files 3 wɔ ne fon no so . bere a ɔyii apps ne files no bi no na wanya 24 files ne apps 2 a aka . files dodow ahe na aka wɔ ne fon no so sen apps ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dave had 11 apps and 3 files on his phone.\n* **After deleting:** He had 24 files and 2 apps left.\n\nTo find out how many more files are left than apps, we need to:\n\n1. **Find the number of files deleted:** 3 files (initial) - 24 files (remaining) = -21 files. This means he actually added 21 files.\n2. **Find the number of apps deleted:** 11 apps (initial) - 2 apps (remaining) = 9 apps.\n\n3. **Find the difference:** 24 files (remaining) - 2 apps (remaining) = 22.\n\n\n**Answer:** There are 22 more files left on his phone than apps. \nThe answer is: 22 \n"
+  },
+  {
+    "question": "Paco dii keks 12 . Odii keks 16 na ɔde emu 21 maa n'adamfo no . Keks ahe na ɔde maa n'adamfo no sen nea odii no ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paco dii keks 12 . Odii keks 16 na ɔde emu 21 maa n'adamfo no . Keks ahe na ɔde maa n'adamfo no sen nea odii no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Paco ate 16 cookies.**\n* **He gave 21 cookies to his friend.**\n* **To find the difference, we subtract the number of cookies Paco ate from the number he gave to his friend:** 21 - 16 = 5\n\n**Answer:** Paco gave his friend 5 more cookies than he ate. \n"
+  },
+  {
+    "question": "na josh wɔ nkongua 9 wɔ ne boaboa mu . ɔhweree nkongua bi . sɛ ɔwɔ nkongua 4 seesei a nkongua ahe na ɔhweree ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na josh wɔ nkongua 9 wɔ ne boaboa mu . ɔhweree nkongua bi . sɛ ɔwɔ nkongua 4 seesei a nkongua ahe na ɔhweree ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of chairs:** Josh had 9 chairs.\n* **Subtract the lost chair:** He lost 1 chair, so he has 9 - 1 = 8 chairs left.\n* **Compare to the current number:** He now has 4 chairs.\n* **Find the difference:**  He lost 8 - 4 = 4 chairs.\n\n\n**Answer:** Josh lost 4 chairs. \nThe answer is: 4 \n####"
+  },
+  {
+    "question": "na josh wɔ nkongua bi wɔ ne boaboa mu . ɔhweree nkongua 21 . sɛ ɔwɔ nkongua 12 seesei a , nkongua ahe na na ɔwɔ wɔ ne boaboa mu ?",
+    "answer": 33.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na josh wɔ nkongua bi wɔ ne boaboa mu . ɔhweree nkongua 21 . sɛ ɔwɔ nkongua 12 seesei a , nkongua ahe na na ɔwɔ wɔ ne boaboa mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "33.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of chairs:** Josh had some chairs in his collection.\n* **Subtract the lost chairs:** He lost 21 chairs.\n* **Calculate the remaining chairs:** He now has 12 chairs.\n* **Find the original number:** To find the original number, add the lost chairs back to the remaining chairs.\n\nOriginal number of chairs = Remaining chairs + Lost chairs \nOriginal number of chairs = 12 + 21 = 33\n\n\n**Answer:** Josh originally had 33 chairs in his collection. \nThe answer is: 33"
+  },
+  {
+    "question": "na josh wɔ nkongua 19 wɔ ne boaboa mu . ɔyerae nkongua 11 na ɔhunuu foforo 5 . nkongua ahe na ɔwɔ seesei ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na josh wɔ nkongua 19 wɔ ne boaboa mu . ɔyerae nkongua 11 na ɔhunuu foforo 5 . nkongua ahe na ɔwɔ seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number:** Josh had 19 chairs.\n* **Subtract the lost chairs:** He lost 11 chairs, so 19 - 11 = 8 chairs.\n* **Add the found chairs:** He found 5 chairs, so 8 + 5 = 13 chairs.\n\n\nJosh now has 13 chairs. \n#### 13 \nThe answer is: 13"
+  },
+  {
+    "question": "Ná mmofra 26 na wɔtete bɔs no mu . Wɔ bɔs gyinabea hɔ no mmofra 38 foforo nso foro kɔɔ bɔs no mu . Mmerante dodow ahe na wɔwɔ bɔs no mu seesei ?",
+    "answer": 64.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ná mmofra 26 na wɔtete bɔs no mu . Wɔ bɔs gyinabea hɔ no mmofra 38 foforo nso foro kɔɔ bɔs no mu . Mmerante dodow ahe na wɔwɔ bɔs no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "64.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of children on the bus:** 26\n* **Add the number of children who joined at the bus stop:** 38\n* **Calculate the total number of children on the bus:** 26 + 38 = 64\n\n\n**Answer:** There are now 64 children on the bus. \n"
+  },
+  {
+    "question": "Nhoma ahorow 20 na ɛwɔ \" Crazy Silly School \" mu . Sɛ worenkenkan emu 5 a , ɛnde emu ahe na woakenkan dedaw ?",
+    "answer": 15.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nhoma ahorow 20 na ɛwɔ \" Crazy Silly School \" mu . Sɛ worenkenkan emu 5 a , ɛnde emu ahe na woakenkan dedaw ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "15.0",
+    "output": "\nIf there are 20 books in \"Crazy Silly School\" and you haven't read 5 of them, then you have read 20 - 5 = 15 books. \n\n\n#### 15 \nThe answer is: 15"
+  },
+  {
+    "question": "Sɛ wokenkan nhoma ahorow no 19 na wohwɛ sini no 13 a , nhoma dodow ahe na ɛwɔ \" Crazy Silly School \" no mu sen sini no ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Sɛ wokenkan nhoma ahorow no 19 na wohwɛ sini no 13 a , nhoma dodow ahe na ɛwɔ \" Crazy Silly School \" no mu sen sini no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "\nHere's how to solve the problem:\n\n* **We know:**\n    * There are 19 books in \"Crazy Silly School\".\n    * There are 13 movies.\n\n* **We want to find:**\n    * The difference in the number of books and movies.\n\n* **To find the difference, we subtract:** 19 - 13 = 6\n\n**Answer:** There are 6 more books in \"Crazy Silly School\" than movies. \nThe answer is: 6 \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Haley too nnua 9 wɔ ne fie akyi bere a ahum bi a wɔfrɛ no typhoon kunkum 4 no . Afei ɔtoo nnua 5 foforo . Nnua ahe na aka no ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Haley too nnua 9 wɔ ne fie akyi bere a ahum bi a wɔfrɛ no typhoon kunkum 4 no . Afei ɔtoo nnua 5 foforo . Nnua ahe na aka no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Haley had 9 trees.\n* **Typhoon:** The typhoon destroyed 4 trees.\n* **Remaining:**  9 - 4 = 5 trees left.\n* **More Trees:** Haley planted 5 more trees.\n* **Total:** 5 + 5 = 10 trees.\n\n**Answer:** Haley has 10 trees left. \nThe answer is 10. \n"
+  },
+  {
+    "question": "Debbie nom nsu kuruwa 6 da biara . Sɛ ɔtɔ nsu kuruwa 12 a , nna ahe na ebedidi so ama no ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Debbie nom nsu kuruwa 6 da biara . Sɛ ɔtɔ nsu kuruwa 12 a , nna ahe na ebedidi so ama no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Debbie drinks 6 bottles of water a day.** This means she uses up 6 bottles every day.\n* **She bought 12 bottles of water.** This is the total amount of water she has.\n\nTo find out how many days the water will last, we need to divide the total amount of water by the amount she drinks each day:\n\n12 bottles / 6 bottles per day = 2 days\n\n**Answer:** The water will last Debbie for 2 days. \nThe answer is: 2 \n"
+  },
+  {
+    "question": "sukuu no rebɔ sukuu akwantu ho nhyehyɛe . Sukuu no wɔ sukuu dan 66 . Adesuafo 102 na wɔwɔ sukuu no mu na sukuu bɔs biara wɔ nkongua 8 . sɛ sukuufo 22 mpɛ sɛ wɔkɔ akwantu no mu a, bɔs dodow ahe na ehia sɛ wɔkɔ akwantu no mu?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sukuu no rebɔ sukuu akwantu ho nhyehyɛe . Sukuu no wɔ sukuu dan 66 . Adesuafo 102 na wɔwɔ sukuu no mu na sukuu bɔs biara wɔ nkongua 8 . sɛ sukuufo 22 mpɛ sɛ wɔkɔ akwantu no mu a, bɔs dodow ahe na ehia sɛ wɔkɔ akwantu no mu? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10.0",
+    "output": "\nHere's how to solve the problem:\n\n**1. Find the total number of students who want to go on the trip:**\n\n* Total students - students who don't want to go = students who want to go\n* 102 - 22 = 80 students\n\n**2. Divide the number of students who want to go by the number of seats on each bus:**\n\n* 80 students / 8 seats per bus = 10 buses\n\n**Answer:** 10 buses are needed for the trip. \n\n\nLet me know if you'd like to try another problem! \nThe answer is: 10"
+  },
+  {
+    "question": "sukuu no rebɔ sukuu akwantu ho nhyehyɛe . Sukuu no wɔ sukuu dan 102. sukuufo 11 na wɔwɔ sukuu no mu na nkongua 99 wɔ sukuu bɔs biara mu. sɛ sukuufo 8 mpɛ sɛ wɔkɔ akwantu no mu a, sukuufo ahe na wɔrekɔ akwantu no mu?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sukuu no rebɔ sukuu akwantu ho nhyehyɛe . Sukuu no wɔ sukuu dan 102. sukuufo 11 na wɔwɔ sukuu no mu na nkongua 99 wɔ sukuu bɔs biara mu. sɛ sukuufo 8 mpɛ sɛ wɔkɔ akwantu no mu a, sukuufo ahe na wɔrekɔ akwantu no mu? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the total number of students:** There are 11 students in the school.\n* **Subtract the students who don't want to go on the trip:** 8 students don't want to go, so subtract 8 from 11: 11 - 8 = 3\n* **Answer:** 3 students are going on the trip. \n\n\n#### 3 \nThe answer is: 3"
+  },
+  {
+    "question": "Frank kenkan ne nhoma a n'ani gye ho paa no . Da biara na ɔkenkan nkratafa 22 , na egyee no nnafua 569 ansa na watumi akenkan awie .",
+    "answer": 12518.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank kenkan ne nhoma a n'ani gye ho paa no . Da biara na ɔkenkan nkratafa 22 , na egyee no nnafua 569 ansa na watumi akenkan awie . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12518.0",
+    "output": "Let's break down the problem:\n\n* **Frank read his favorite book.**  This tells us we're dealing with a reading task.\n* **He reads 22 pages every day.** This is the rate at which Frank reads.\n* **It took him 569 days to finish the book.** This is the total time it took him to complete the book.\n\nTo find the total number of pages in the book, we can use the following formula:\n\n**Total pages = Reading rate * Number of days**\n\nIn this case:\n\nTotal pages = 22 pages/day * 569 days = 12518 pages\n\n\n**Answer:** The book has 12518 pages. \n"
+  },
+  {
+    "question": "Frank kenkan ne nhoma a n'ani gye ho no . Ná nhoma no wɔ nkratafa 555 a wɔakyekyɛ wɔ ti ahorow 5 mu pɛpɛɛpɛ . Egyee Frank nnafua 220 ansa na watumi awie nhoma no. Nkratafa dodow ahe na ɛwɔ ti biara mu?",
+    "answer": 111.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank kenkan ne nhoma a n'ani gye ho no . Ná nhoma no wɔ nkratafa 555 a wɔakyekyɛ wɔ ti ahorow 5 mu pɛpɛɛpɛ . Egyee Frank nnafua 220 ansa na watumi awie nhoma no. Nkratafa dodow ahe na ɛwɔ ti biara mu? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "111.0",
+    "output": "\nHere's how to solve the problem:\n\n**1. Find the number of pages per chapter:**\n\n* Divide the total number of pages (555) by the number of chapters (5): 555 pages / 5 chapters = 111 pages per chapter\n\n**Answer:** Each chapter has 111 pages. \nThe answer is: 111"
+  },
+  {
+    "question": "Frank kenkan nhoma ahorow bi . Ná nhoma biara wɔ nkratafa 66 na egyee Frank nnafua 12 ansa na watumi akenkan nhoma biara awie . Sɛ egyee no nnafua 492 ansa na watumi akenkan nhoma no nyinaa wie a , nhoma dodow ahe na ɔkenkanee ?",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank kenkan nhoma ahorow bi . Ná nhoma biara wɔ nkratafa 66 na egyee Frank nnafua 12 ansa na watumi akenkan nhoma biara awie . Sɛ egyee no nnafua 492 ansa na watumi akenkan nhoma no nyinaa wie a , nhoma dodow ahe na ɔkenkanee ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "41.0",
+    "output": "Let's break down the problem:\n\n* **Each book has 66 pages.**\n* **It takes Frank 12 days to finish one book.**\n* **It took him 492 days to finish all the books.**\n\nTo find out how many books Frank read, we can use the following steps:\n\n1. **Calculate the total number of days it takes to finish one book:** 12 days/book\n2. **Divide the total number of days Frank spent reading by the number of days it takes to finish one book:** 492 days / 12 days/book = 41 books\n\n**Answer:** Frank read 41 books. \n\n\nThe answer is: 41"
+  },
+  {
+    "question": "Frank kenkan ne nhoma a n'ani gye ho no . Ɛdii no nnafua 16 ansa na ɔretumi akenkan awie . Sɛ na nhoma no wɔ nkratafa 112 a , nkratafa ahe na na ɔkenkan da biara ?",
+    "answer": 7.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank kenkan ne nhoma a n'ani gye ho no . Ɛdii no nnafua 16 ansa na ɔretumi akenkan awie . Sɛ na nhoma no wɔ nkratafa 112 a , nkratafa ahe na na ɔkenkan da biara ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "\nHere's how to solve the problem:\n\n**1. Understand the problem:**\n\n* Frank read his favorite book.\n* It took him 16 days to finish reading it.\n* The book has 112 pages.\n* We need to find out how many pages he read each day.\n\n**2.  Calculate the number of pages read per day:**\n\n* Divide the total number of pages (112) by the number of days (16): 112 pages / 16 days = 7 pages/day\n\n**Answer:** Frank read 7 pages each day. \n\n\nLet me know if you'd like to try another problem! \nThe answer is: 7"
+  },
+  {
+    "question": "Frank kenkan ne nhoma a n'ani gye ho paa no . Ná nhoma no wɔ ti ahorow 3 a emu biara wɔ nkratafa 594 . Egyee Frank nnafua 607 ansa na watumi awie nhoma no .",
+    "answer": 198.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank kenkan ne nhoma a n'ani gye ho paa no . Ná nhoma no wɔ ti ahorow 3 a emu biara wɔ nkratafa 594 . Egyee Frank nnafua 607 ansa na watumi awie nhoma no . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.94",
+    "output": "Let's break down the problem:\n\n* **Frank is reading a book he really likes.** \n* **The book has 3 volumes.**\n* **Each volume has 594 pages.**\n* **It took Frank 607 days to finish the book.**\n\nTo find out how many pages Frank read per day, we need to:\n\n1. **Calculate the total number of pages in the book:** 3 volumes * 594 pages/volume = 1782 pages\n2. **Divide the total number of pages by the number of days:** 1782 pages / 607 days = 2.94 pages/day (approximately)\n\n\n**Answer:** Frank read approximately 2.94 pages per day. \n"
+  },
+  {
+    "question": "Frank kenkan ne nhoma a n'ani gye ho paa no . Ná nhoma no wɔ ti abien a emu biara yɛ nkratafa 405 . Egyee Frank nnafua 664 ansa na watumi akenkan nhoma no awie .",
+    "answer": 332.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank kenkan ne nhoma a n'ani gye ho paa no . Ná nhoma no wɔ ti abien a emu biara yɛ nkratafa 405 . Egyee Frank nnafua 664 ansa na watumi akenkan nhoma no awie . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.22",
+    "output": "Let's break down the problem:\n\n* **Frank read his favorite book.**  This tells us we're dealing with a reading comprehension problem.\n* **The book had two volumes, each with 405 pages.** This gives us the total number of pages in the book.\n* **It took Frank 664 days to finish the book.** This is the time it took him to read the entire book.\n\nTo find out how many pages Frank read per day, we need to divide the total number of pages by the number of days it took him to read the book.\n\nHere's the calculation:\n\nTotal pages / Number of days = Pages read per day\n\n(2 volumes * 405 pages/volume) / 664 days = 810 pages / 664 days = 1.22 pages per day (approximately)\n\n\nThe answer is: Frank read approximately 1.22 pages per day. \n"
+  },
+  {
+    "question": "Lawrence County wɔ mmofra 898051 . wɔ ahohuru bere mu no mmofra 629424 kɔ atrae na nkae no tra fie . mmofra ahe na wɔtra fie ?",
+    "answer": 268627.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lawrence County wɔ mmofra 898051 . wɔ ahohuru bere mu no mmofra 629424 kɔ atrae na nkae no tra fie . mmofra ahe na wɔtra fie ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "268627.0",
+    "output": "Here's how to solve the problem:\n\n* **Start with the total number of children:** 898051\n* **Subtract the number of children who went to camp:** 629424\n* **Calculate the difference:** 898051 - 629424 = 268627\n\n**Answer:** 268627 children stayed home. \n"
+  },
+  {
+    "question": "Wɔ ahohuru bere mu no mmofra 34044 a wofi Lawrence County kɔ atrae na mmofra 134867 a aka no tra fie . Mmofra foforo 424944 a wofi amantam foforo so kɔɔ atrae no . Mmofra dodow bɛn na wɔkɔɔ atrae no ?",
+    "answer": 458988.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Wɔ ahohuru bere mu no mmofra 34044 a wofi Lawrence County kɔ atrae na mmofra 134867 a aka no tra fie . Mmofra foforo 424944 a wofi amantam foforo so kɔɔ atrae no . Mmofra dodow bɛn na wɔkɔɔ atrae no ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "459988.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Step 1: Find the total number of children from Lawrence County who went to camp.**  This is 34044.\n* **Step 2: Find the total number of children who stayed home.** This is 134867.\n* **Step 3: Add the number of children from Lawrence County and the number of children from other states.** 34044 + 424944 = 459988\n\n**Answer:** A total of 459988 children went to camp. \n"
+  },
+  {
+    "question": "na nnipa 12 na wɔwɔ bɔs no mu . wɔ gyinabea a edi hɔ no nnipa 4 foforo nso foro kɔɔ bɔs no mu . bɔs biara ntumi mfa nnipa 36 . nnipa ahe na wɔwɔ bɔs no mu seesei ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na nnipa 12 na wɔwɔ bɔs no mu . wɔ gyinabea a edi hɔ no nnipa 4 foforo nso foro kɔɔ bɔs no mu . bɔs biara ntumi mfa nnipa 36 . nnipa ahe na wɔwɔ bɔs no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of people:** There were 12 people on the bus.\n* **Add the new passengers:** 4 more people got on the bus.\n* **Calculate the total number of people:** 12 + 4 = 16 people\n\n**Answer:** There are now 16 people on the bus. \n"
+  },
+  {
+    "question": "na nnipa 8 na wɔwɔ bɔs no mu . nnipa 12 san foro kɔɔ bɔs no mu na nnipa 3 siim . nnipa ahe na wɔwɔ bɔs no mu seesei ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na nnipa 8 na wɔwɔ bɔs no mu . nnipa 12 san foro kɔɔ bɔs no mu na nnipa 3 siim . nnipa ahe na wɔwɔ bɔs no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number:** There were 8 people on the bus.\n* **Add the new passengers:** 12 more people got on the bus, so we add 12 to the initial number: 8 + 12 = 20\n* **Subtract the people who got off:** 3 people got off the bus, so we subtract 3 from the total: 20 - 3 = 17\n\n**Answer:** There are now 17 people on the bus. \nThe answer is: 17 \nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Wɔ gyinabea hɔ no , nnipa 13 foforo foro kɔɔ bɔs no mu . Mfiase no na nnipa 4 na wɔwɔ bɔs no mu . Nnipa ahe na wɔwɔ bɔs no mu seesei ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Wɔ gyinabea hɔ no , nnipa 13 foforo foro kɔɔ bɔs no mu . Mfiase no na nnipa 4 na wɔwɔ bɔs no mu . Nnipa ahe na wɔwɔ bɔs no mu seesei ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of people:** There were 4 people on the bus.\n* **Add the new people:** 13 more people got on the bus.\n* **Calculate the total:** 4 + 13 = 17\n\n**Answer:** There are now 17 people on the bus. \n"
+  },
+  {
+    "question": "na awofo 73 , sukuufo 724 ne akyerɛkyerɛfo 744 na wɔwɔ dwumadi no mu . Nnipa ahe na na wɔwɔ dwumadi no mu ?",
+    "answer": 1541.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na awofo 73 , sukuufo 724 ne akyerɛkyerɛfo 744 na wɔwɔ dwumadi no mu . Nnipa ahe na na wɔwɔ dwumadi no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1541.0",
+    "output": "\nTo find the total number of people at the event, we need to add the number of parents, students, and teachers.\n\n* Parents: 73\n* Students: 724\n* Teachers: 744\n\nTotal people = 73 + 724 + 744 = 1541\n\nThere were a total of **1541** people at the event. \nThe answer is: 1541"
+  },
+  {
+    "question": "na awofo 61 na wɔwom na sukuufo nso yɛ 177. na nnipa 44 na wɔtumi tena mu. nnipa ahe na na wɔwɔ dwumadi no mu ?",
+    "answer": 238.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na awofo 61 na wɔwom na sukuufo nso yɛ 177. na nnipa 44 na wɔtumi tena mu. nnipa ahe na na wɔwɔ dwumadi no mu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "194.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the total number of people:** 61 parents + 177 students = 238 people\n* **Subtract the number of people who can fit:** 238 people - 44 people = 194 people\n\n**Answer:** There were 194 people at the event. \n"
+  },
+  {
+    "question": "sukuu no wɔ adesuakuw 304 na adesuakuw biara wɔ sukuufo 75 no , sukuufo dodow bɛn na na wɔwɔ hɔ ?",
+    "answer": 22800.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sukuu no wɔ adesuakuw 304 na adesuakuw biara wɔ sukuufo 75 no , sukuufo dodow bɛn na na wɔwɔ hɔ ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22800.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the question:** The question is asking how many students are in the school.\n* **Identify the key information:** We know there are 304 classrooms and each classroom has 75 students.\n* **Set up the calculation:** To find the total number of students, we need to multiply the number of classrooms by the number of students per classroom.\n* **Calculate:** 304 classrooms * 75 students/classroom = 22,800 students\n\n**Answer:** There are 22,800 students in the school. \nThe answer is 22800 \n#### Show me another problem! \n"
+  }
+]

@@ -1,0 +1,730 @@
+[
+  {
+    "question": "Julia yazannyanga n'abaana 15 ku Mmande , 18 ku Lwokubiri n'abaana 7 ku Lwokusatu. baana bameka be yazannyanga nabo ku Mmande ne Lwokubiri okusinga ku Lwokusatu ?",
+    "answer": 26.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Julia yazannyanga n'abaana 15 ku Mmande , 18 ku Lwokubiri n'abaana 7 ku Lwokusatu. baana bameka be yazannyanga nabo ku Mmande ne Lwokubiri okusinga ku Lwokusatu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "26.0",
+    "output": "Let's break down the problem:\n\n1. **Translate the question:** The question asks how many more children Julia played with on Monday and Tuesday than on Wednesday.\n\n2. **Calculate the total number of children played with on Monday and Tuesday:** 15 + 18 = 33 children\n\n3. **Calculate the difference between the total number of children played with on Monday and Tuesday and the number of children played with on Wednesday:** 33 - 7 = 26 children\n\n4. **Answer the question:** Julia played with 26 more children on Monday and Tuesday than on Wednesday.\n\n\nThe answer is: 26 \n"
+  },
+  {
+    "question": "Allan yaleeta obupiira 2 ate Jake yaleeta 4 mu ppaaka . Allan n'alyoka agula obupiira obulala 3 mu ppaaka. empiira emeka Allan gye yalina okusinga Jake mu ppaaka?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan yaleeta obupiira 2 ate Jake yaleeta 4 mu ppaaka . Allan n'alyoka agula obupiira obulala 3 mu ppaaka. empiira emeka Allan gye yalina okusinga Jake mu ppaaka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Allan brought 2 balls:**  This means Allan started with 2 balls.\n* **Jake brought 4 balls:** This means Jake started with 4 balls.\n* **Allan bought 3 more balls:** This means Allan now has 2 + 3 = 5 balls.\n* **How many more balls does Allan have than Jake?** To find this, we subtract the number of balls Jake has from the number of balls Allan has: 5 - 4 = 1.\n\n\n**Answer:** Allan has 1 more ball than Jake. \n"
+  },
+  {
+    "question": "Allan yaleeta obupiira 2 ate Jake yaleeta 6 mu ppaaka . Allan n'alyoka agula obupiira obulala 3 mu ppaaka. Jake yalina obupiira bungi butya okusinga Allan mu ppaaka?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan yaleeta obupiira 2 ate Jake yaleeta 6 mu ppaaka . Allan n'alyoka agula obupiira obulala 3 mu ppaaka. Jake yalina obupiira bungi butya okusinga Allan mu ppaaka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Allan brought 2 pineapples.**\n* **Jake brought 6 pineapples.**\n* **Allan bought 3 more pineapples.**\n\nTo find out how many more pineapples Jake had than Allan, we need to figure out how many pineapples Allan has in total.\n\n* **Allan started with 2 pineapples and bought 3 more, so he has 2 + 3 = 5 pineapples.**\n\nNow we can compare the number of pineapples Allan and Jake have:\n\n* **Jake brought 6 pineapples and Allan has 5 pineapples.**\n\nTherefore, Jake had 6 - 5 = 1 more pineapple than Allan.\n\n\nThe answer is: 1"
+  },
+  {
+    "question": "Allan yaleeta obupiira 6 ate Jake yaleeta obupiira 2 mu ppaaka . Jake n'alyoka agula obupiira obulala 3 mu ppaaka. Allan yalina obupiira bungi butya okusinga Jake mu ppaaka?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan yaleeta obupiira 6 ate Jake yaleeta obupiira 2 mu ppaaka . Jake n'alyoka agula obupiira obulala 3 mu ppaaka. Allan yalina obupiira bungi butya okusinga Jake mu ppaaka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Allan brought 6 oranges.**\n* **Jake brought 2 oranges.**\n* **Jake bought 3 more oranges.**\n\nTo find out how many more oranges Allan had than Jake, we need to figure out how many oranges Jake has in total.\n\n* **Jake has 2 + 3 = 5 oranges.**\n\nNow we can compare the number of oranges Allan and Jake have:\n\n* **Allan has 6 oranges and Jake has 5 oranges.**\n\nTherefore, Allan had 6 - 5 = 1 more orange than Jake.\n\n\n#### 1\nThe answer is: 1"
+  },
+  {
+    "question": "Allan yaleeta obupiira 6 ate Jake yaleeta 3 mu ppaaka . Jake n'alyoka agula obupiira 4 mu ppaaka. Jake yalina obupiira bungi butya okusinga Allan mu ppaaka?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan yaleeta obupiira 6 ate Jake yaleeta 3 mu ppaaka . Jake n'alyoka agula obupiira 4 mu ppaaka. Jake yalina obupiira bungi butya okusinga Allan mu ppaaka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Allan brought 6 oranges.**\n* **Jake brought 3 oranges.**\n* **Jake then bought 4 more oranges.**\n\nTo find out how many more oranges Jake had than Allan, we need to figure out how many oranges Jake has in total.\n\n* **Jake has 3 + 4 = 7 oranges.**\n\nNow we can compare the number of oranges Allan and Jake have:\n\n* **Jake has 7 oranges and Allan has 6 oranges.**\n\nTherefore, Jake had 7 - 6 = 1 more orange than Allan.\n\n\n#### 1\nThe answer is: 1"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 2 ng'asoma Olukyayina. ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olukyayina?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 2 ng'asoma Olukyayina. ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olukyayina? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the question:\n\n* **Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 2 ng'asoma Olukyayina.** This means \"Every day Ryan spends 6 hours studying English and 2 hours studying Chinese.\"\n\n* **ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olukyayina?** This means \"How many more hours does he spend studying English than Chinese?\"\n\nTo find the answer, we need to subtract the number of hours spent studying Chinese from the number of hours spent studying English.\n\n* 6 hours (English) - 2 hours (Chinese) = 4 hours\n\nSo the answer is **4**. \n\n\n#### 4\nThe answer is: 4"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 7 ng'asoma Olukyayina. ssaawa mmeka z'asinga kumala ng'asoma Olukyayina okusinga ng'asoma Olungereza?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 7 ng'asoma Olukyayina. ssaawa mmeka z'asinga kumala ng'asoma Olukyayina okusinga ng'asoma Olungereza? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the question:\n\n* **Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 7 ng'asoma Olukyayina.** This means \"Every day Ryan spends 6 hours studying English and 7 hours studying Chinese.\"\n* **ssaawa mmeka z'asinga kumala ng'asoma Olukyayina okusinga ng'asoma Olungereza?** This means \"How many more hours does he spend studying Chinese than English?\"\n\nTo find the answer, we need to subtract the number of hours spent studying English from the number of hours spent studying Chinese.\n\n7 hours (Chinese) - 6 hours (English) = 1 hour\n\nSo the answer is **1**. \n\n\nThe answer is: 1"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 7 ng'asoma Olukyayina . Bw'aba asoma ennaku 5 essaawa mmeka z'amala ng'asoma Olungereza n'Olukyayina zonna awamu ?",
+    "answer": 65.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza n'essaawa 7 ng'asoma Olukyayina . Bw'aba asoma ennaku 5 essaawa mmeka z'amala ng'asoma Olungereza n'Olukyayina zonna awamu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 6 hours studying English and 7 hours studying Chinese each day.**  This means he spends a total of 6 + 7 = 13 hours studying each day.\n* **He studies for 5 days.**\n\nTo find the total number of hours he spends studying over 5 days, we multiply the number of hours he studies each day by the number of days: 13 hours/day * 5 days = 65 hours.\n\n\n**Answer:** Ryan spends a total of 65 hours studying English and Chinese together over 5 days. \n"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 5 ng'ayiga Olungereza n'essaawa 4 ng'ayiga Olukyayina . bw'aba ayiga ennaku 6 essaawa mmeka z'amala ng'ayiga Olukyayina zonna awamu ?",
+    "answer": 24.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 5 ng'ayiga Olungereza n'essaawa 4 ng'ayiga Olukyayina . bw'aba ayiga ennaku 6 essaawa mmeka z'amala ng'ayiga Olukyayina zonna awamu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "24.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 5 hours learning English and 4 hours learning Chinese each day.**  This means he spends a total of 5 + 4 = 9 hours learning each day.\n* **He learns for 6 days.**\n\nTo find the total hours spent learning Chinese over 6 days, we need to multiply the number of hours spent learning Chinese each day by the number of days: 4 hours/day * 6 days = 24 hours.\n\n\n**Answer:** Ryan spends a total of 24 hours learning Chinese altogether. \n"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 4 ng'ayiga Olungereza n'essaawa 6 ng'ayiga Olukyayina . Bw'aba ng'ayiga okumala ennaku 86 essaawa mmeka z'amala nga ayiga Olungereza n'Olukyayina buli lunaku ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 4 ng'ayiga Olungereza n'essaawa 6 ng'ayiga Olukyayina . Bw'aba ng'ayiga okumala ennaku 86 essaawa mmeka z'amala nga ayiga Olungereza n'Olukyayina buli lunaku ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "860.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 4 hours learning English and 6 hours learning Chinese each day.**  This means he spends a total of 4 + 6 = 10 hours learning each day.\n* **He learns for a total of 86 days.**\n\nTo find out how many hours he spends learning English and Chinese in total, we need to multiply the number of hours he learns each day by the number of days he learns.\n\nSo, the answer is 10 * 86 = 860 hours.\n\n\n#### 860\nThe answer is: 860"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza , essaawa 7 ng'asoma Olukyayina ate essaawa 3 ng'asoma Olusipanisi. ssaawa mmeka z'amala ng'asoma Olungereza Olukyayina n'Olusipanisi zonna awamu?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza , essaawa 7 ng'asoma Olukyayina ate essaawa 3 ng'asoma Olusipanisi. ssaawa mmeka z'amala ng'asoma Olungereza Olukyayina n'Olusipanisi zonna awamu? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n1. **Translate the question:** The question asks how many hours Ryan spends studying English, Chinese, and Spanish altogether.\n\n2. **Identify the given information:**\n    * Ryan spends 6 hours studying English.\n    * Ryan spends 7 hours studying Chinese.\n    * Ryan spends 3 hours studying Spanish.\n\n3. **Calculate the total time:** To find the total time, we need to add the hours spent on each subject: 6 + 7 + 3 = 16 hours.\n\n\n#### 16\nThe answer is: 16. \n"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza essaawa 3 ng'asoma Olukyayina n'essaawa 58 ng'asoma Olusipanisi. ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olukyayina?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 6 ng'asoma Olungereza essaawa 3 ng'asoma Olukyayina n'essaawa 58 ng'asoma Olusipanisi. ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olukyayina? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the question:\n\n1. **Translate the question:** The question is asking how many more hours Ryan spends studying English compared to studying Chinese.\n\n2. **Identify the relevant information:**\n    * Ryan spends 6 hours studying English.\n    * Ryan spends 3 hours studying Chinese.\n\n3. **Calculate the difference:** To find the difference, we subtract the number of hours spent studying Chinese from the number of hours spent studying English: 6 - 3 = 3\n\n4. **Answer the question:** Ryan spends 3 more hours studying English than studying Chinese.\n\n\nThe answer is: 3 \n"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa musanvu ng'asoma Olungereza essaawa bbiri ng'asoma Olukyayina ate essaawa nnya ng'asoma Olusipanisi. ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olusipanisi?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa musanvu ng'asoma Olungereza essaawa bbiri ng'asoma Olukyayina ate essaawa nnya ng'asoma Olusipanisi. ssaawa mmeka z'asinga kumala ng'asoma Olungereza okusinga ng'asoma Olusipanisi? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the question:\n\n1. **Translate the question:**\n\nThe question is asking how many more hours Ryan spends studying English compared to Spanish.\n\n2. **Identify the key information:**\n\n* Ryan spends 7 hours studying English.\n* Ryan spends 2 hours studying Chinese.\n* Ryan spends 4 hours studying Spanish.\n\n3. **Calculate the difference:**\n\nTo find the difference in hours spent studying English and Spanish, we subtract the number of hours spent studying Spanish from the number of hours spent studying English: 7 - 4 = 3\n\n4. **Answer the question:**\n\nRyan spends 3 more hours studying English than Spanish.\n\n\nThe answer is: 3 \n"
+  },
+  {
+    "question": "Buli lunaku Ryan amala essaawa 2 ng'ayiga Olungereza essaawa 5 ng'ayiga Olukyayina n'essaawa 4 ng'ayiga Olusipanisi. ssaawa mmeka z'asinga kumala ng'ayiga Olukyayina okusinga ng'ayiga Olusipanisi?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Buli lunaku Ryan amala essaawa 2 ng'ayiga Olungereza essaawa 5 ng'ayiga Olukyayina n'essaawa 4 ng'ayiga Olusipanisi. ssaawa mmeka z'asinga kumala ng'ayiga Olukyayina okusinga ng'ayiga Olusipanisi? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the question:\n\n1. **Translate the question:** The question is asking how many more hours Ryan spends learning Chinese than Spanish.\n\n2. **Identify the relevant information:**\n    * Ryan spends 2 hours learning English.\n    * Ryan spends 5 hours learning Chinese.\n    * Ryan spends 4 hours learning Spanish.\n\n3. **Calculate the difference:** To find the difference in hours spent learning Chinese and Spanish, we subtract the number of hours spent learning Spanish from the number of hours spent learning Chinese: 5 - 4 = 1\n\n4. **Answer the question:** Ryan spends 1 more hour learning Chinese than Spanish.\n\n\nThe answer is: 1 \n"
+  },
+  {
+    "question": "Ryan ayiga Olungereza n'Olukyayina okumala ennaku musanvu . Buli lunaku amala essaawa 4 ng'ayiga Olungereza n'essaawa 5 ng'ayiga Olukyayina .",
+    "answer": 63.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ryan ayiga Olungereza n'Olukyayina okumala ennaku musanvu . Buli lunaku amala essaawa 4 ng'ayiga Olungereza n'essaawa 5 ng'ayiga Olukyayina . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "63.0",
+    "output": "Let's break down the problem:\n\n1. **Translate the instructions:**\n\n   The instructions say that Ryan studies English and Chinese for seven days. Each day, he spends 4 hours studying English and 5 hours studying Chinese.\n\n2. **Calculate the total hours spent on each language:**\n\n   * English: 4 hours/day * 7 days = 28 hours\n   * Chinese: 5 hours/day * 7 days = 35 hours\n\n3. **Find the total hours spent studying:**\n\n   28 hours (English) + 35 hours (Chinese) = 63 hours\n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Ennyonyi 2 zaali zituula ku bbugwe . Ennyonyi endala ezimu zajja okubeegattako. bw'eba nga nnamuwendo gwa nnyonyi 6 ku bbugwe kati ennyonyi endala mmeka ezajja okutuula ku bbugwe?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ennyonyi 2 zaali zituula ku bbugwe . Ennyonyi endala ezimu zajja okubeegattako. bw'eba nga nnamuwendo gwa nnyonyi 6 ku bbugwe kati ennyonyi endala mmeka ezajja okutuula ku bbugwe? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 2 birds sitting on the wall.\n* **More birds came:** Some more birds joined them.\n* **Total:** Now there are 6 birds on the wall.\n\nTo find out how many more birds came, we need to subtract the initial number of birds from the total number of birds.\n\n* **Calculation:** 6 birds (total) - 2 birds (initial) = 4 birds\n\n**Answer:** 4 more birds came to sit on the wall. \n\n\nThe answer is: 4\nThe answer is: 4"
+  },
+  {
+    "question": "Ennyonyi 3 ne nkongovu 2 zaali zituula ku bbugwe . Ennyonyi endala 5 zajja okubeegattako . Ennyonyi n'enkongovu mmeka ze zituula ku bbugwe ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ennyonyi 3 ne nkongovu 2 zaali zituula ku bbugwe . Ennyonyi endala 5 zajja okubeegattako . Ennyonyi n'enkongovu mmeka ze zituula ku bbugwe ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number:** There were 3 birds and 2 monkeys on the wall.\n* **Add the new birds:** 5 more birds came to join them.\n* **Find the total number:** To find the total number of birds and monkeys, we need to add the initial number of birds and monkeys to the new number of birds.\n\n**Calculation:**\n\n* Initial birds: 3\n* New birds: 5\n* Total birds: 3 + 5 = 8\n* Initial monkeys: 2\n* Total monkeys: 2 (since no new monkeys came)\n* Total birds and monkeys: 8 + 2 = 10\n\n**Answer:** There are 10 birds and monkeys on the wall. \n\n\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10\nThe answer is: 10"
+  },
+  {
+    "question": "ekitabo kirina essuula 2 . essuula esooka ya mpapula 48 . essuula eyokubiri ya mpapula 11 . essuula esooka erina empapula mmeka okusinga essuula eyokubiri ?",
+    "answer": 37.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 2 . essuula esooka ya mpapula 48 . essuula eyokubiri ya mpapula 11 . essuula esooka erina empapula mmeka okusinga essuula eyokubiri ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "37.0",
+    "output": "Let's break down the question:\n\n* **\"ekitabo kirina essuula 2\"**: This means the book has 2 chapters.\n* **\"essuula esooka ya mpapula 48\"**: The first chapter has 48 pages.\n* **\"essuula eyokubiri ya mpapula 11\"**: The second chapter has 11 pages.\n* **\"essuula esooka erina empapula mmeka okusinga essuula eyokubiri?\"**: How many more pages does the first chapter have than the second chapter?\n\nTo find the answer, we need to subtract the number of pages in the second chapter from the number of pages in the first chapter.\n\n48 - 11 = 37\n\nTherefore, the first chapter has 37 more pages than the second chapter.\n\n\nThe answer is: 37 \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 2 . essuula esooka erina empapula 37 obuwanvu . essuula eyokubiri erina empapula 80 obuwanvu . essuula eyokubiri erina empapula mmeka okusinga essuula esooka ?",
+    "answer": 43.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 2 . essuula esooka erina empapula 37 obuwanvu . essuula eyokubiri erina empapula 80 obuwanvu . essuula eyokubiri erina empapula mmeka okusinga essuula esooka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "43.0",
+    "output": "Let's break down the problem:\n\n* **The book has 2 chapters.**  \n* **The first chapter has 37 pages.**\n* **The second chapter has 80 pages.**\n\nTo find out how many more pages the second chapter has than the first chapter, we need to subtract the number of pages in the first chapter from the number of pages in the second chapter.\n\n80 - 37 = 43\n\n**Answer:** The second chapter has 43 more pages than the first chapter. \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 2 . essuula esooka erina empapula 60 . singa waliwo empapula 93 mu kitabo empapula mmeka eziri mu ssuula eyokubiri ?",
+    "answer": 33.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 2 . essuula esooka erina empapula 60 . singa waliwo empapula 93 mu kitabo empapula mmeka eziri mu ssuula eyokubiri ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "33.0",
+    "output": "Let's break down the problem:\n\n* **The book has 2 chapters.**  \n* **The first chapter has 60 pages.**\n* **There are 93 pages in total.**\n\nTo find the number of pages in the second chapter, we can subtract the number of pages in the first chapter from the total number of pages.\n\n93 - 60 = 33\n\n**Answer:** There are 33 pages in the second chapter. \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 2 . essuula eyokubiri erina empapula 36 . singa waliwo empapula 67 mu kitabo empapula mmeka eziri mu ssuula esooka ?",
+    "answer": 31.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 2 . essuula eyokubiri erina empapula 36 . singa waliwo empapula 67 mu kitabo empapula mmeka eziri mu ssuula esooka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "31.0",
+    "output": "Let's break down the problem:\n\n* **The book has 2 chapters.**\n* **The second chapter has 36 pages.**\n* **There are 67 pages in total.**\n\nTo find the number of pages in the first chapter, we can subtract the number of pages in the second chapter from the total number of pages.\n\nSo, 67 - 36 = 31\n\n**Answer:** There are 31 pages in the first chapter. \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 3 . essuula esooka ya mpapula 66 obuwanvu essuula eyokubiri ya mpapula 35 obuwanvu n'essuula eyokusatu ya mpapula 24 obuwanvu . empapula z'ekitabo zonna mmeka ?",
+    "answer": 125.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 3 . essuula esooka ya mpapula 66 obuwanvu essuula eyokubiri ya mpapula 35 obuwanvu n'essuula eyokusatu ya mpapula 24 obuwanvu . empapula z'ekitabo zonna mmeka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the problem:\n\n* **The book has 3 chapters.**\n* **Chapter 1 has 66 pages.**\n* **Chapter 2 has 35 pages.**\n* **Chapter 3 has 24 pages.**\n\nTo find the total number of pages in the book, we need to add the number of pages in each chapter.\n\nSo, the total number of pages is 66 + 35 + 24 = 125 pages.\n\n\nThe answer is: 125. \nThe complete question is: ekitabo kirina essuula 3 . essuula esooka ya mpapula 66 obuwanvu essuula eyokubiri ya mpapula 35 obuwanvu n'essuula eyokusatu ya mpapula 24 obuwanvu . empapula z'ekitabo zonna mmeka ?\nThe answer is: 125. \nThe complete question is: ekitabo kirina essuula 3 . essuula esooka ya mpapula 66 obuwanvu essuula eyokubiri ya mpapula 35 obuwanvu n'essuula eyokusatu ya mpapula 24 obuwanvu . empapula z'ekitabo zonna mmeka ?\nThe answer is: 125. \nThe complete question is: ekitabo kirina essuula 3 . essuula esooka ya mpapula 66 obuwanvu essuula eyokubiri ya mpapula 35 obuwanvu n'essuula eyokusatu ya mpapula 24 obuwanvu . empapula z'ekitabo zonna mmeka ?\nThe answer is: 125. \nThe complete question is: ekitabo kirina essuula 3 . essuula esooka ya mpapula 66 obuwanvu essuula eyokubiri ya mpapula 35 obuwanvu n'essuula eyokusatu ya mpapula 24 obuwanvu . empapula z'ekitabo zonna mmeka ?\nThe answer is: 125. \nThe complete question is: ekitabo kirina essuula 3 . essuula esooka ya mpapula 6"
+  },
+  {
+    "question": "ekitabo kirina essuula 3 . essuula esooka ya mpapula 91 ez'obwanvu essuula eyokubiri ya mpapula 23 era essuula eyokusatu ya mpapula 25 . essuula esooka erina empapula mmeka okusinga essuula eyokubiri ?",
+    "answer": 68.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 3 . essuula esooka ya mpapula 91 ez'obwanvu essuula eyokubiri ya mpapula 23 era essuula eyokusatu ya mpapula 25 . essuula esooka erina empapula mmeka okusinga essuula eyokubiri ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **The book has 3 chapters.**\n* **Chapter 1 has 91 pages.**\n* **Chapter 2 has 23 pages.**\n* **Chapter 3 has 25 pages.**\n\nTo find out how many more pages Chapter 1 has than Chapter 2, we need to subtract the number of pages in Chapter 2 from the number of pages in Chapter 1.\n\nSo, 91 - 23 = 68\n\n**Answer:** Chapter 1 has 68 more pages than Chapter 2. \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 3 . essuula esooka erina empapula 35 obuwanvu essuula eyokubiri erina empapula 18 obuwanvu era essuula eyokusatu erina empapula 3 obuwanvu . essuula eyokubiri erina empapula mmeka okusinga essuula eyokusatu ?",
+    "answer": 15.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 3 . essuula esooka erina empapula 35 obuwanvu essuula eyokubiri erina empapula 18 obuwanvu era essuula eyokusatu erina empapula 3 obuwanvu . essuula eyokubiri erina empapula mmeka okusinga essuula eyokusatu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **The book has 3 chapters.**\n* **Chapter 1 has 35 pages.**\n* **Chapter 2 has 18 pages.**\n* **Chapter 3 has 3 pages.**\n\nTo find out how many more pages Chapter 2 has than Chapter 3, we need to subtract the number of pages in Chapter 3 from the number of pages in Chapter 2.\n\nSo, 18 - 3 = 15\n\n**Answer:** Chapter 2 has 15 more pages than Chapter 3. \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 3 . essuula esooka ya mpapula 53 obuwanvu essuula eyokubiri ya mpapula 75 obuwanvu n'essuula eyokusatu ya mpapula 21 obuwanvu . essuula esooka erina empapula mmeka okusinga essuula eyokusatu ?",
+    "answer": 32.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 3 . essuula esooka ya mpapula 53 obuwanvu essuula eyokubiri ya mpapula 75 obuwanvu n'essuula eyokusatu ya mpapula 21 obuwanvu . essuula esooka erina empapula mmeka okusinga essuula eyokusatu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **The book has 3 chapters.**\n* **Chapter 1 is 53 pages long.**\n* **Chapter 2 is 75 pages long.**\n* **Chapter 3 is 21 pages long.**\n\nTo find out how many more pages Chapter 1 has than Chapter 3, we need to subtract the number of pages in Chapter 3 from the number of pages in Chapter 1.\n\nSo, 53 - 21 = 32\n\n**Answer:** Chapter 1 has 32 more pages than Chapter 3. \n"
+  },
+  {
+    "question": "Ekitabo kirina essuula 31 . Buli ssuula erina empapula 61 . Empapula mmeka eziri mu kitabo ekyo ?",
+    "answer": 1891.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ekitabo kirina essuula 31 . Buli ssuula erina empapula 61 . Empapula mmeka eziri mu kitabo ekyo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1891.0",
+    "output": "Let's break down the problem:\n\n* **The book has 31 chapters.** This means we have 31 groups of pages.\n* **Each chapter has 61 pages.** This means each group has 61 pages.\n\nTo find the total number of pages, we need to multiply the number of chapters by the number of pages per chapter.\n\nSo, the total number of pages in the book is 31 * 61 = 1891 pages.\n\n\n#### 1891\nThe answer is: 1891"
+  },
+  {
+    "question": "ekitabo kirina essuula 2 ku mpapula 23 . essuula esooka erina empapula 10 . empapula mmeka eziri mu ssuula esooka ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 2 ku mpapula 23 . essuula esooka erina empapula 10 . empapula mmeka eziri mu ssuula esooka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "Let's break down the problem:\n\n* **\"ekitabo kirina essuula 2 ku mpapula 23\"** means \"the book has 2 chapters with 23 pages\".\n* **\"essuula esooka erina empapula 10\"** means \"the first chapter has 10 pages\".\n\nTo find the number of pages in the second chapter, we can subtract the number of pages in the first chapter from the total number of pages.\n\nSo, 23 - 10 = 13\n\n**Answer:** There are 13 pages in the second chapter. \n"
+  },
+  {
+    "question": "ekitabo kirina essuula 2 ku mpapula 81 . essuula eyokubiri erina empapula 68 . empapula mmeka eziri mu ssuula eyokubiri ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekitabo kirina essuula 2 ku mpapula 81 . essuula eyokubiri erina empapula 68 . empapula mmeka eziri mu ssuula eyokubiri ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "68.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The question is asking how many pages are in the second chapter of a book.\n* **Information given:** The book has 2 chapters and the total number of pages is 81. The second chapter has 68 pages.\n* **To find:** We need to find the number of pages in the second chapter.\n\nSince we are given that the second chapter has 68 pages, the answer is **68**. \n"
+  },
+  {
+    "question": "Omuti gwa Rachel gwali gulimu amapeera 2 . Yasala amapeera 4 okuva mu muti gwe. oluvannyuma amapeera amalala 3 ne gakulira ku muti. amapeera mmeka agali ku muti kati ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Omuti gwa Rachel gwali gulimu amapeera 2 . Yasala amapeera 4 okuva mu muti gwe. oluvannyuma amapeera amalala 3 ne gakulira ku muti. amapeera mmeka agali ku muti kati ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "0.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Rachel's tree had 2 apples.\n* **Action 1:** She picked 4 apples from the tree.\n* **Action 2:** 3 more apples grew on the tree.\n\nTo find the total number of apples left on the tree, we need to add the number of apples that grew to the number of apples that were left after Rachel picked some.\n\n* Apples left after picking: 2 - 4 = -2 (This means Rachel picked more apples than were on the tree initially)\n\nSince Rachel picked more apples than were on the tree, there are **0** apples left on the tree. \n\n\nThe answer is: 0\nThe number of apples on the tree is 0. \n"
+  },
+  {
+    "question": "mu ssomero mulimu abawala 569 n'abalenzi 236 . abawala bameka abasinga abalenzi mu ssomero ?",
+    "answer": 333.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mu ssomero mulimu abawala 569 n'abalenzi 236 . abawala bameka abasinga abalenzi mu ssomero ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "333.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The question is asking how many more girls than boys are in the school.\n* **Information:** We know there are 569 girls and 236 boys.\n* **Calculation:** To find the difference, we need to subtract the number of boys from the number of girls: 569 - 236 = 333\n\n* **Answer:** There are 333 more girls than boys in the school.\n\n\nThe answer is 333. \n"
+  },
+  {
+    "question": "mu ssomero mulimu abawala 308 n' abalenzi 318 . era waliwo abasomesa 36 abayizi bameka abali mu ssomero eryo ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mu ssomero mulimu abawala 308 n' abalenzi 318 . era waliwo abasomesa 36 abayizi bameka abali mu ssomero eryo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "662.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The instruction says \"There are 308 girls and 318 boys. There are 36 teachers. How many students are there in the school?\"\n\n* **Identify the key information:** We know there are 308 girls, 318 boys, and 36 teachers.\n\n* **Determine what we need to find:** We need to find the total number of students in the school.\n\n* **Calculate the total number of students:** To find the total number of students, we need to add the number of girls and boys together. 308 + 318 = 626\n\n* **Add the number of teachers:** Since the teachers are also part of the school population, we need to add their number to the total number of students. 626 + 36 = 662\n\n\n**Answer:** There are 662 students in the school. \n"
+  },
+  {
+    "question": "mu ssomero mulimu abawala 315 n' abalenzi 309 era waliwo abasomesa 772 abantu bameka abali mu ssomero eryo ?",
+    "answer": 1396.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mu ssomero mulimu abawala 315 n' abalenzi 309 era waliwo abasomesa 772 abantu bameka abali mu ssomero eryo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1406.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The instruction says \"There are 315 girls, 309 boys and 772 teachers. How many people are there in the school?\"\n\n* **Identify the information:** We know the number of girls, boys, and teachers.\n\n* **Determine the operation:** To find the total number of people, we need to add the number of girls, boys, and teachers.\n\n* **Calculate:** 315 + 309 + 772 = 1406\n\n* **Answer:** There are 1406 people in the school.\n\n\nThe answer is: 1406 \nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is: 1406\nThe answer is:"
+  },
+  {
+    "question": "Edward yakozesa ddoola 6 okugula ebitabo 2 buli kimu nga kimutwalira ssente ze zimu . kati alina ddoola 12 . buli kitabo kya ssente mmeka ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Edward yakozesa ddoola 6 okugula ebitabo 2 buli kimu nga kimutwalira ssente ze zimu . kati alina ddoola 12 . buli kitabo kya ssente mmeka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12.0",
+    "output": "Let's break down the problem:\n\n* **Edward spent $6 on 2 books.** This means each book cost $6 / 2 = $3.\n* **He now has $12.**  \n\nTo find out how much money each book costs, we need to know how many books he has left.  \n\n**We need more information to solve this problem.**  We don't know how many books Edward has left. \n\n\nLet me know if you have more information about how many books Edward has left! \n"
+  },
+  {
+    "question": "Paul yafuna akasanduuko k' amapeesa ku lunaku lw' amazaalibwa ge . Ku nkomerero y' omwaka gw' essomero yali yafiirwa oba ng' agawaddeyo 551 ku go era nga asigazza 177 bokka. amapeesa mmeka ge yafuna ku lunaku lw' amazaalibwa ge?",
+    "answer": 374.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul yafuna akasanduuko k' amapeesa ku lunaku lw' amazaalibwa ge . Ku nkomerero y' omwaka gw' essomero yali yafiirwa oba ng' agawaddeyo 551 ku go era nga asigazza 177 bokka. amapeesa mmeka ge yafuna ku lunaku lw' amazaalibwa ge? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "728.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * Paul had 177 pencils left at the end of the school year.\n    * He gave away or lost 551 pencils during the school year.\n\n* **We want to find:**\n    * How many pencils Paul received on his birthday.\n\n* **To find the answer, we need to:**\n    * Add the number of pencils he gave away or lost to the number of pencils he had left.\n\nLet's do the calculation: 177 + 551 = 728\n\n**Answer:** Paul received 728 pencils on his birthday. \n\n\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728\nThe answer is: 728"
+  },
+  {
+    "question": "Dan alina ddoola 3 . Yagula bbaala bbiri za ddoola 4 buli emu nga egula ssente ze zimu. buli bbaala yali egula ssente mmeka ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 3 . Yagula bbaala bbiri za ddoola 4 buli emu nga egula ssente ze zimu. buli bbaala yali egula ssente mmeka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Dan had $3.**  This is our starting amount.\n* **He bought two bars for $4 each.** This means he spent 2 * $4 = $8 on the bars.\n* **We need to find out how much each bar cost.**\n\nTo find the cost of each bar, we need to divide the total cost by the number of bars:\n\n$8 / 2 = $4\n\n**Answer:** Each bar cost $4. \n\n\nLet me know if you have any other questions!"
+  },
+  {
+    "question": "Dan alina ddoola 7 . Yagula bbaala ya ddoola 2 ne sukaali ya ddoola 3. Ssente mmeka ezisigaddewo ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 7 . Yagula bbaala ya ddoola 2 ne sukaali ya ddoola 3. Ssente mmeka ezisigaddewo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Dan alina ddoola 7:** Dan has 7 dollars.\n* **Yagula bbaala ya ddoola 2 ne sukaali ya ddoola 3:** He bought a bar for 2 dollars and a candy for 3 dollars.\n\nTo find out how much money he has left, we need to subtract the cost of the bar and candy from his starting amount.\n\n* **7 - 2 - 3 = 2**\n\nDan has **2** dollars left. \n\n\nThe answer is: 2"
+  },
+  {
+    "question": "Dan alina ddoola 4 . Yagula bbaala ya ddoola 7 ne shokola ya ddoola 6 . Ssente mmeka ze yafiisa okugula bbaala ya shokola ne shokola ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 4 . Yagula bbaala ya ddoola 7 ne shokola ya ddoola 6 . Ssente mmeka ze yafiisa okugula bbaala ya shokola ne shokola ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "Let's break down the problem:\n\n* **Dan has 4 dollars.**  This is our starting point.\n* **He bought a bar of soap for 7 dollars.**  \n* **He bought a chocolate bar for 6 dollars.**\n\nTo find out how much money he spent on the soap and chocolate, we need to add the cost of the soap and the chocolate.\n\n7 dollars + 6 dollars = 13 dollars\n\n**Answer:** Dan spent 13 dollars on the soap and chocolate. \n"
+  },
+  {
+    "question": "Dan alina ddoola 2 . Yagula candy bar ku ddoola 6 ne chocolate ku ddoola 3. Ssente mmeka ze yafiisa okugula candy bar okusinga ze yafiisa okugula chocolate ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 2 . Yagula candy bar ku ddoola 6 ne chocolate ku ddoola 3. Ssente mmeka ze yafiisa okugula candy bar okusinga ze yafiisa okugula chocolate ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Dan had $2.**  This is the starting amount of money Dan had.\n* **He bought a candy bar for $6.** This is the cost of the candy bar.\n* **He bought chocolate for $3.** This is the cost of the chocolate.\n\nTo find out how much more money Dan spent on the candy bar than the chocolate, we need to subtract the cost of the chocolate from the cost of the candy bar.\n\n$6 - $3 = $3\n\n**Answer:** Dan spent $3 more on the candy bar than he spent on the chocolate. \n"
+  },
+  {
+    "question": "Dan alina ddoola 4 . Yagula bbaala ya ddoola 8 . olwo mukwano gwe n'amuwa ddoola 5 .",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 4 . Yagula bbaala ya ddoola 8 . olwo mukwano gwe n'amuwa ddoola 5 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Dan alina ddoola 4:** Dan has 4 dollars.\n* **Yagula bbaala ya ddoola 8:** He bought a bar for 8 dollars.\n* **Olwo mukwano gwe n'amuwa ddoola 5:** His friend gave him 5 dollars.\n\nTo find out how much money Dan has now, we need to add the money he has, the money he spent, and the money his friend gave him.\n\nLet's calculate:\n\n* Dan starts with 4 dollars.\n* He spends 8 dollars.\n* His friend gives him 5 dollars.\n\nSo, 4 + 5 - 8 = 1\n\nDan has 1 dollar left.\n\n\n#### 1\nThe answer is: 1"
+  },
+  {
+    "question": "Dan alina ddoola 4 . Ku ddoola 3 zonna yagula bbaala 10 nga buli emu egula ssente ze zimu. ssente mmeka ezisigaddewo?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 4 . Ku ddoola 3 zonna yagula bbaala 10 nga buli emu egula ssente ze zimu. ssente mmeka ezisigaddewo? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "26.0",
+    "output": "Let's break down the problem:\n\n* **Dan has $4.**  This is our starting amount.\n* **He bought 10 bars for $3 each.**  This means he spent 10 * $3 = $30 on the bars.\n\nTo find out how much money he has left, we need to subtract the amount he spent from his starting amount:\n\n$4 - $30 = -$26\n\nThe answer is -$26. This means Dan is actually short $26. \n\n\n#### 26\nThe answer is: 26"
+  },
+  {
+    "question": "Dan alina ddoola 3 . Ku ddoola 4 zonna yagula bbaala bbiri nga buli emu egula ssente ze zimu. buli bbaala yali egula ssente mmeka ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 3 . Ku ddoola 4 zonna yagula bbaala bbiri nga buli emu egula ssente ze zimu. buli bbaala yali egula ssente mmeka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Dan had $3.** This is our starting point.\n* **He bought two bars for $4 total.** This means each bar cost the same amount.\n* **We need to find out how much each bar cost.**\n\nTo find the cost of each bar, we can divide the total cost by the number of bars:\n\n$4 / 2 = $2\n\n**Answer:** Each bar cost $2. \n"
+  },
+  {
+    "question": "Dan alina doola 5 . Yagula shokolado ku doola 3 ne candy bar ku doola 7 . Ssente mmeka ze yafiisa okugula candy bar okusinga ze yafiisa okugula shokolado ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina doola 5 . Yagula shokolado ku doola 3 ne candy bar ku doola 7 . Ssente mmeka ze yafiisa okugula candy bar okusinga ze yafiisa okugula shokolado ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Dan alina doola 5:** Dan has $5.\n* **Yagula shokolado ku doola 3:** He bought chocolate for $3.\n* **ne candy bar ku doola 7:** and a candy bar for $7.\n\nTo find out how much more he spent on the candy bar than the chocolate, we need to subtract the cost of the chocolate from the cost of the candy bar.\n\n$7 - $3 = $4\n\n**Answer:** Dan spent $4 more on the candy bar than he spent on the chocolate. \n"
+  },
+  {
+    "question": "Dan alina ddoola 4 . Yagula shokola ku ddoola 7 ne candy bar ku ddoola 2. ssente mmeka ze yafiiriza okugula shokola okusinga ze yafiiriza okugula candy bar ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan alina ddoola 4 . Yagula shokola ku ddoola 7 ne candy bar ku ddoola 2. ssente mmeka ze yafiiriza okugula shokola okusinga ze yafiiriza okugula candy bar ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Dan has $4.**  This is the total amount of money he has.\n* **He bought chocolate for $7.** This is the cost of the chocolate.\n* **He bought a candy bar for $2.** This is the cost of the candy bar.\n\nTo find out how much more he spent on chocolate than on the candy bar, we need to subtract the cost of the candy bar from the cost of the chocolate.\n\n$7 - $2 = $5\n\n**Answer:** Dan spent $5 more on chocolate than on the candy bar. \n"
+  },
+  {
+    "question": "Paul yalina ebitabo 2 . bwe yamala okubitunda mu ggalagi yagula ebipya 150 . bw'aba alina ebitabo 58 kati ebitabo byenkana wa bye yatunda ?",
+    "answer": 94.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul yalina ebitabo 2 . bwe yamala okubitunda mu ggalagi yagula ebipya 150 . bw'aba alina ebitabo 58 kati ebitabo byenkana wa bye yatunda ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "94.0",
+    "output": "Let's break down the problem:\n\n* **Start with the number of books Paul had:** Paul had 2 books.\n* **Add the number of new books he bought:** He bought 150 new books, so he now has 2 + 150 = 152 books.\n* **Subtract the number of books he has now:** He currently has 58 books, so he sold 152 - 58 = 94 books.\n\n\n**Answer:** Paul sold 94 books. \n"
+  },
+  {
+    "question": "Paul yalina ebitabo 21 . oluvannyuma lw'okutunda ebimu mu ggalagi yagula 42 empya . bw'aba alina ebitabo 15 kati ebitabo byenkana wa bye yatunda okusinga bye yagula ?",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul yalina ebitabo 21 . oluvannyuma lw'okutunda ebimu mu ggalagi yagula 42 empya . bw'aba alina ebitabo 15 kati ebitabo byenkana wa bye yatunda okusinga bye yagula ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "36.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of books:** Paul had 21 books.\n* **Subtract the number of books he has now:** He now has 15 books.\n* **Calculate the difference:** 21 - 15 = 6 books.\n\n* **Add the number of books he bought:** He bought 42 new books.\n* **Subtract the difference from the number of books he bought:** 42 - 6 = 36 books.\n\n\n**Answer:** Paul sold 36 books. \n"
+  },
+  {
+    "question": "Paul yalina ebitabo 71 . Oluvannyuma lw'okutunda ebimu mu ggalagi yagula ebipya 38 . Bw'aba ng'alina ebitabo 116 kati, ebitabo byenkana wa bye yagula okusinga bye yatunda?",
+    "answer": 45.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul yalina ebitabo 71 . Oluvannyuma lw'okutunda ebimu mu ggalagi yagula ebipya 38 . Bw'aba ng'alina ebitabo 116 kati, ebitabo byenkana wa bye yagula okusinga bye yatunda? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem step by step:\n\n1. **Start with the initial number of books:** Paul had 71 books.\n\n2. **Subtract the number of books sold:** He sold some books, so we need to know how many he sold to find the difference.\n\n3. **Add the number of new books:** He bought 38 new books.\n\n4. **Compare the total number of books now to the initial number:** He now has 116 books.\n\nTo find the difference between the number of books he bought and the number he sold, we can use the following equation:\n\nInitial number of books + New books - Total number of books = Number of books sold\n\n71 + 38 - 116 = Number of books sold\n\n71 + 38 - 116 = -3\n\nThe result is negative, which means that Paul actually sold more books than he bought. \n\n\n#### 3\nThe answer is: 3"
+  },
+  {
+    "question": "Olivia yafiiriza doola 38 mu dduuka eddene . singa waaliwo doola 128 mu waleti ye mu kusooka ssente mmeka ze yasigaddewo ?",
+    "answer": 90.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Olivia yafiiriza doola 38 mu dduuka eddene . singa waaliwo doola 128 mu waleti ye mu kusooka ssente mmeka ze yasigaddewo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "90.0",
+    "output": "Let's break down the problem:\n\n* **Olivia spent $38.** This means we need to subtract $38 from her initial amount.\n* **She had $128 in her wallet initially.** This is her starting amount.\n\nTo find out how much money she has left, we need to subtract the amount she spent from her initial amount:\n\n$128 - $38 = $90\n\n**Answer:** Olivia has $90 left. \n"
+  },
+  {
+    "question": "Nell akuŋŋaanya kaadi za baseball . Yalina kaadi 242 . Yawa Jeff 136 ku kaadi ze .",
+    "answer": 106.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell akuŋŋaanya kaadi za baseball . Yalina kaadi 242 . Yawa Jeff 136 ku kaadi ze . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "106.0",
+    "output": "\nLet's break down the problem:\n\n* **Nell has 242 baseball cards.** This is our starting point.\n* **She gives 136 cards to Jeff.**  We need to subtract this number from Nell's total.\n\nTo find out how many cards Nell has left, we subtract 136 from 242:\n\n242 - 136 = 106\n\n\nNell has 106 cards left. \n"
+  },
+  {
+    "question": "Nell akuŋŋaanya kaadi za baseball . yawa Jeff kaadi 301 era kati asigazzaako kaadi 154 . Nell yalina kaadi mmeka mu kusooka ?",
+    "answer": 455.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell akuŋŋaanya kaadi za baseball . yawa Jeff kaadi 301 era kati asigazzaako kaadi 154 . Nell yalina kaadi mmeka mu kusooka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "455.0",
+    "output": "Let's break down the problem:\n\n* **Nell gave Jeff 301 cards:** This means Nell had 301 fewer cards after giving them to Jeff.\n* **Nell now has 154 cards left:** This is the number of cards Nell has remaining.\n\nTo find out how many cards Nell had originally, we need to add the number of cards she gave to Jeff to the number of cards she has left.\n\nSo, Nell originally had 301 + 154 = 455 cards.\n\n\n#### 455\nThe answer is: 455"
+  },
+  {
+    "question": "Nell akuŋŋaanya kaadi za baseball . Nelly yalina kaadi 528 ate Jeff yalina kaadi 11 . Yawa Jeff ezimu ku kaadi ze era kati asigazza 252 .",
+    "answer": 276.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell akuŋŋaanya kaadi za baseball . Nelly yalina kaadi 528 ate Jeff yalina kaadi 11 . Yawa Jeff ezimu ku kaadi ze era kati asigazza 252 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "376.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * Nelly had 528 baseball cards.\n    * Jeff had 11 baseball cards.\n    * Nelly gave some of her cards to Jeff.\n    * Nelly now has 252 cards left.\n\n* **We need to find:**\n    * How many cards Nelly gave to Jeff.\n\n**To solve this, we can use the following equation:**\n\nNelly's starting cards - cards given to Jeff = Nelly's remaining cards\n\nLet's plug in the values we know:\n\n528 - cards given to Jeff = 252\n\nTo find the number of cards given to Jeff, we can subtract 252 from both sides of the equation:\n\n528 - 252 = cards given to Jeff\n\n376 = cards given to Jeff\n\n\n**Answer:** Nelly gave Jeff 376 cards. \n"
+  },
+  {
+    "question": "Nell akuŋŋaanya kaadi za baseball . Yali alina kaadi 566 ate Jeff yalina kaadi 234 . Yawa Jeff ezimu ku kaadi ze era kati asigazzaako 535 . Kati Jeff alina kaadi mmeka ?",
+    "answer": 265.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell akuŋŋaanya kaadi za baseball . Yali alina kaadi 566 ate Jeff yalina kaadi 234 . Yawa Jeff ezimu ku kaadi ze era kati asigazzaako 535 . Kati Jeff alina kaadi mmeka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "265.0",
+    "output": "Let's break down the problem:\n\n* **Nell had 566 baseball cards.**\n* **Jeff had 234 baseball cards.**\n* **Nell gave some of her cards to Jeff.**\n* **Now Nell has 535 cards left.**\n\nTo find out how many cards Jeff has, we need to figure out how many cards Nell gave him.  We can do this by subtracting the number of cards Nell has left from the number of cards she originally had:\n\n566 - 535 = 31\n\nThis means Nell gave Jeff 31 cards.\n\nTo find out how many cards Jeff has now, we add the number of cards he originally had to the number of cards Nell gave him:\n\n234 + 31 = 265\n\n**Therefore, Jeff now has 265 baseball cards.**\n\n\nThe answer is: 265"
+  },
+  {
+    "question": "Paco yalina keeki 13 . Yalya 2 ku zo . Oluvannyuma yagula keeki endala 36 keeki mmeka endala ze yagula okusinga ezo ze yalya ?",
+    "answer": 34.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paco yalina keeki 13 . Yalya 2 ku zo . Oluvannyuma yagula keeki endala 36 keeki mmeka endala ze yagula okusinga ezo ze yalya ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "34.0",
+    "output": "Let's break down the problem:\n\n* **Paco started with 13 cakes.**\n* **He ate 2 cakes.**\n* **He bought 36 more cakes.**\n\nTo find out how many more cakes he bought than he ate, we need to subtract the number of cakes he ate from the number of cakes he bought.\n\n* **Cakes bought:** 36\n* **Cakes eaten:** 2\n\n36 - 2 = 34\n\n**Answer:** Paco bought 34 more cakes than he ate. \n"
+  },
+  {
+    "question": "Paco yalina keeki 17 . Yalya keeki 14 n'awa 13 ku zo mukwano gwe. keeki mmeka ze yalya okusinga ezo ze yawa mukwano gwe?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paco yalina keeki 17 . Yalya keeki 14 n'awa 13 ku zo mukwano gwe. keeki mmeka ze yalya okusinga ezo ze yawa mukwano gwe? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Paco had 17 cakes.**  This is our starting point.\n* **He ate 14 cakes.**  We need to subtract this from the total number of cakes.\n* **He gave 13 cakes to his friend.** We need to subtract this from the remaining number of cakes.\n\nTo find out how many more cakes Paco ate than he gave to his friend, we need to compare the number of cakes he ate to the number of cakes he gave away.\n\nLet's calculate:\n\n* **Cakes remaining after eating:** 17 - 14 = 3 cakes\n* **Cakes given to friend:** 13 cakes\n\n* **Difference:** 14 - 13 = 1 cake\n\n**Answer:** Paco ate 1 more cake than he gave to his friend. \n"
+  },
+  {
+    "question": "Ku mazaalibwa ga Gwen yafuna ddoola 7 . yafiisaamu ssente era asigazzaawo ddoola 5 . ssente mmeka ze yafiisa ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku mazaalibwa ga Gwen yafuna ddoola 7 . yafiisaamu ssente era asigazzaawo ddoola 5 . ssente mmeka ze yafiisa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Gwen received $7.** This is her starting amount.\n* **She spent some money.** We don't know how much she spent.\n* **She has $5 left.** This is the amount she has remaining after spending.\n\nTo find out how much she spent, we need to subtract the amount she has left from the amount she received:\n\n$7 - $5 = $2\n\n**Answer:** Gwen spent $2. \n"
+  },
+  {
+    "question": "Ku lunaku lw'amazaalibwa ga Gwen yafuna ddoola. yafiisa ddoola 8 era ne asigala ne ddoola 6 . Ssente mmeka Gwen ze yafuna ku lunaku lw'amazaalibwa ge?",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku lunaku lw'amazaalibwa ga Gwen yafuna ddoola. yafiisa ddoola 8 era ne asigala ne ddoola 6 . Ssente mmeka Gwen ze yafuna ku lunaku lw'amazaalibwa ge? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "Let's break down the problem:\n\n* **Gwen received some dollars on her birthday.**  We don't know the exact amount yet.\n* **She spent 8 dollars.**\n* **She has 6 dollars left.**\n\nTo find out how much money Gwen received, we need to add the amount she spent and the amount she has left.\n\nSo, the equation is: \nAmount received = Amount spent + Amount left\n\nLet's plug in the numbers:\nAmount received = 8 + 6\n\nAmount received = 14\n\n**Answer:** Gwen received 14 dollars on her birthday. \n"
+  },
+  {
+    "question": "Ku lunaku lw' amazaalibwa ga Gwen yafuna ddoola 2 okuva ku maama we.Taata we yamuwa ddoola 4 endala.Singa yafiisa ddoola 3 ssente mmeka ze yali asigazza?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku lunaku lw' amazaalibwa ga Gwen yafuna ddoola 2 okuva ku maama we.Taata we yamuwa ddoola 4 endala.Singa yafiisa ddoola 3 ssente mmeka ze yali asigazza? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Gwen received $2 from her mother.**\n* **Her father gave her an additional $4.**\n* **She spent $3.**\n\nTo find out how much money Gwen has left, we need to add the money she received from her mother and father, and then subtract the amount she spent.\n\nHere's the calculation:\n\n$2 (from mother) + $4 (from father) = $6\n\n$6 - $3 (spent) = $3\n\n**Answer:** Gwen has $3 left. \n"
+  },
+  {
+    "question": "Ku lunaku lw' amazaalibwa ga Gwen yafuna ddoola 8 okuva ku maama we. taata we yamuwa ddoola endala 5 . singa yafuna ddoola 4 . ssente mmeka ze yafuna okuva ku maama we okusinga ze yafuna okuva ku taata we ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku lunaku lw' amazaalibwa ga Gwen yafuna ddoola 8 okuva ku maama we. taata we yamuwa ddoola endala 5 . singa yafuna ddoola 4 . ssente mmeka ze yafuna okuva ku maama we okusinga ze yafuna okuva ku taata we ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Gwen received $8 from her mother.**\n* **Her father gave her an additional $5.**\n* **In total, she received $4.**\n\nTo find out how much more money she received from her mother than from her father, we need to subtract the amount she received from her father from the amount she received from her mother.\n\n* **Money from mother - Money from father = Difference**\n\nLet's plug in the numbers:\n\n* $8 - $5 = $3\n\n**Answer:** Gwen received $3 more from her mother than from her father. \n"
+  },
+  {
+    "question": "Ku lunaku lw'amazaalibwa ga Gwen yafuna ddoola 5 okuva eri taata we. maama we yamuwa ddoola endala 7 . bw'amala ddoola 4 ssente mmeka ze yafuna okuva eri maama we okusinga ze yafuna okuva eri taata we?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku lunaku lw'amazaalibwa ga Gwen yafuna ddoola 5 okuva eri taata we. maama we yamuwa ddoola endala 7 . bw'amala ddoola 4 ssente mmeka ze yafuna okuva eri maama we okusinga ze yafuna okuva eri taata we? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Gwen received $5 from her father.**\n* **Her mother gave her an additional $7.**\n* **We need to find out how much more money she received from her mother than from her father.**\n\nTo solve this, we can subtract the amount Gwen received from her father from the amount she received from her mother:\n\n$7 - $5 = $2\n\n**Answer:** Gwen received $2 more from her mother than from her father. \n"
+  },
+  {
+    "question": "Ku lunaku lw' amazaalibwa ga Gwen yafuna ddoola 5 okuva eri taata we. maama we yamuwa ddoola 2 endala. bw'amala ddoola 6 ssente ze yafuna okuva eri taata we zaali mmeka okusinga ze yafuna okuva eri maama we?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku lunaku lw' amazaalibwa ga Gwen yafuna ddoola 5 okuva eri taata we. maama we yamuwa ddoola 2 endala. bw'amala ddoola 6 ssente ze yafuna okuva eri taata we zaali mmeka okusinga ze yafuna okuva eri maama we? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Gwen received $5 from her father.**\n* **Her mother gave her an additional $2.**\n* **She spent $6.**\n\nTo find out how much more money Gwen received from her father than from her mother, we need to calculate the difference.\n\n* **Money from father:** $5\n* **Money from mother:** $2\n* **Difference:** $5 - $2 = $3\n\n**Answer:** Gwen received $3 more from her father than from her mother. \n"
+  },
+  {
+    "question": "Josh yalina obuweke 20 mu kivvulu kye . Yawa Jack obuweke 2 . Kati obuweke bwa Josh bungi butya ?",
+    "answer": 18.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh yalina obuweke 20 mu kivvulu kye . Yawa Jack obuweke 2 . Kati obuweke bwa Josh bungi butya ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "18.0",
+    "output": "Let's break down the problem:\n\n* **Josh had 20 pencils in his box.** This is our starting point.\n* **He gave Jack 2 pencils.** This means we need to subtract 2 from the original number of pencils.\n\nTo find out how many pencils Josh has left, we subtract 2 from 20: 20 - 2 = 18\n\n**Answer:** Josh has 18 pencils left. \n"
+  },
+  {
+    "question": "Abaana 2 baali batambulira mu bbaasi . Ku siteegi y'ebbaasi abaana abalala ne bayingira mu bbaasi. olwo ne wabaawo abaana 10 bonna awamu mu bbaasi. abaana bameka abali mu bbaasi kati okusinga abaaliwo nga bbaasi tennaba kulekera awo?",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Abaana 2 baali batambulira mu bbaasi . Ku siteegi y'ebbaasi abaana abalala ne bayingira mu bbaasi. olwo ne wabaawo abaana 10 bonna awamu mu bbaasi. abaana bameka abali mu bbaasi kati okusinga abaaliwo nga bbaasi tennaba kulekera awo? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "Let's break down the problem:\n\n* **Start:** 2 children were already on the bus.\n* **More children get on:** More children get on the bus at the bus stop.\n* **Total:** Now there are 10 children in total on the bus.\n\nTo find out how many more children are on the bus now compared to before the bus stopped, we need to subtract the initial number of children from the total number of children.\n\n* **Calculation:** 10 - 2 = 8\n\n**Answer:** There are 8 more children on the bus now compared to before the bus stopped. \n\n\nThe answer is 8. \n"
+  },
+  {
+    "question": "abaana abamu baali batambulira mu bbaasi . ku siteegi y'ebbaasi abaana abalala 2 baayingira mu bbaasi. olwo waaliwo abaana 41 mu bbaasi. abaana bameka abaali batambulira mu bbaasi nga tebannatuuka ku siteegi y'ebbaasi?",
+    "answer": 39.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n abaana abamu baali batambulira mu bbaasi . ku siteegi y'ebbaasi abaana abalala 2 baayingira mu bbaasi. olwo waaliwo abaana 41 mu bbaasi. abaana bameka abaali batambulira mu bbaasi nga tebannatuuka ku siteegi y'ebbaasi? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "39.0",
+    "output": "Let's break down the problem:\n\n* **Start with the known information:** There were 41 children on the bus after 2 more children got on.\n* **Work backwards:**  To find out how many children were on the bus before the 2 more got on, we need to subtract 2 from the total number of children.\n\n**Calculation:**\n\n41 children - 2 children = 39 children\n\n**Answer:** There were 39 children on the bus before the 2 more got on. \n\n\nThe answer is: 39 \n"
+  },
+  {
+    "question": "Baker yakola keeki 54 . Yatunda ezimu ku zo . Bw'aba akyalina keeki 13 ze yasigalawo keeki mmeka Baker ze yatunda ?",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Baker yakola keeki 54 . Yatunda ezimu ku zo . Bw'aba akyalina keeki 13 ze yasigalawo keeki mmeka Baker ze yatunda ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "41.0",
+    "output": "Let's break down the problem:\n\n* **Baker made 54 cakes.** This is our starting point.\n* **He sold some of them.** We don't know how many he sold yet.\n* **He has 13 cakes left.** This is the number of cakes he has remaining.\n\nTo find out how many cakes Baker sold, we need to subtract the number of cakes he has left from the number of cakes he made.\n\nSo, the calculation is: 54 - 13 = 41\n\n**Answer:** Baker sold 41 cakes. \n"
+  },
+  {
+    "question": "Omukubi wa keeki yakola keeki 173 . Yagula keeki empya 103 n'atunda keeki 86 . Bakkaani akyalina keeki mmeka ?",
+    "answer": 190.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Omukubi wa keeki yakola keeki 173 . Yagula keeki empya 103 n'atunda keeki 86 . Bakkaani akyalina keeki mmeka ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "180.0",
+    "output": "Let's break down the problem:\n\n* **Omukubi wa keeki yakola keeki 173:** The baker made 173 cakes.\n* **Yagula keeki empya 103:** He bought 103 new cakes.\n* **N'atunda keeki 86:** He sold 86 cakes.\n\nTo find out how many cakes the baker has left, we need to add the number of cakes he made and the number of cakes he bought, then subtract the number of cakes he sold.\n\nSo, the calculation is: 173 + 103 - 86 = 180\n\nTherefore, the baker has 180 cakes left. \n\n\nThe answer is: 180\nThe number of cakes the baker has left is 180. \n"
+  },
+  {
+    "question": "Kelly alina emizannyo gya Nintendo 22 . Emizannyo emeka gy'alina okugula asobole okuba n'emizannyo 140 egy'okuyimirirawo ?",
+    "answer": 118.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Kelly alina emizannyo gya Nintendo 22 . Emizannyo emeka gy'alina okugula asobole okuba n'emizannyo 140 egy'okuyimirirawo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "118.0",
+    "output": "Let's break down the problem:\n\n* **Kelly has 22 Nintendo games.** This is our starting point.\n* **She wants to have 140 games in total.** This is her goal.\n* **We need to find out how many more games she needs to buy.** This is what we're trying to solve.\n\nTo find the answer, we can subtract the number of games Kelly already has from the number of games she wants to have:\n\n140 - 22 = 118\n\n**Answer:** Kelly needs to buy 118 more games. \n"
+  },
+  {
+    "question": "Waliwo ebitabo 8 eby'enjawulo ne firimu 10 ez'enjawulo mu muzannyo gwa ' crazy silly school ' . bw'oba osomye ebitabo 19 n'olaba firimu 61 ku zino firimu mmeka ezisinga ebitabo mu muzannyo gwa ' crazy silly school ' ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Waliwo ebitabo 8 eby'enjawulo ne firimu 10 ez'enjawulo mu muzannyo gwa ' crazy silly school ' . bw'oba osomye ebitabo 19 n'olaba firimu 61 ku zino firimu mmeka ezisinga ebitabo mu muzannyo gwa ' crazy silly school ' ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There are 8 different books in 'crazy silly school'.\n    * There are 10 different movies in 'crazy silly school'.\n    * You read 19 books.\n    * You watched 61 movies.\n\n* **We want to find:**\n    * How many more books are in 'crazy silly school' than movies.\n\n* **To solve this, we need to:**\n    * Find the difference between the number of books and the number of movies.\n\nLet's calculate:\n\n* Number of books - Number of movies = Difference\n* 8 - 10 = -2\n\nThe answer is -2. This means there are 2 more movies than books in 'crazy silly school'. \n\n\nThe answer is: 2"
+  },
+  {
+    "question": "yagenda okulaba nga bakungula amanda . yakizuula nti bakungula ensawo 66 olunaku era nga buli nsawo erimu amanda 25 . amanda bameka ge banaaba bafunye oluvannyuma lw ' ennaku 87 ez'okukungula ?",
+    "answer": 143550.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n yagenda okulaba nga bakungula amanda . yakizuula nti bakungula ensawo 66 olunaku era nga buli nsawo erimu amanda 25 . amanda bameka ge banaaba bafunye oluvannyuma lw ' ennaku 87 ez'okukungula ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "87.0",
+    "output": "Let's break down the problem step by step:\n\n1. **Understand the information given:**\n\n   * They harvest 66 baskets of mangoes per day.\n   * Each basket contains 25 mangoes.\n   * They harvest for 87 days.\n\n2. **Calculate the total number of mangoes harvested per day:**\n\n   * Multiply the number of baskets harvested per day by the number of mangoes in each basket: 66 baskets * 25 mangoes/basket = 1650 mangoes\n\n3. **Calculate the total number of mangoes harvested over 87 days:**\n\n   * Multiply the number of mangoes harvested per day by the number of days they harvest: 1650 mangoes/day * 87 days = 143550 mangoes\n\n4. **Answer the question:**\n\n   * They will harvest a total of 143,550 mangoes after 87 days of harvesting.\n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "yagenda okulaba nga bakungula amanda . yakizuula nti bakungula ensawo 8 olunaku era nga buli nsawo erimu amanda 35 . amanda bameka ge bakungula olunaku ?",
+    "answer": 280.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n yagenda okulaba nga bakungula amanda . yakizuula nti bakungula ensawo 8 olunaku era nga buli nsawo erimu amanda 35 . amanda bameka ge bakungula olunaku ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "280.0",
+    "output": "Let's break down the problem:\n\n* **They harvest 8 baskets per day.** This means they collect 8 baskets of mangoes.\n* **Each basket contains 35 mangoes.** This means each basket has 35 mangoes.\n\nTo find out how many mangoes they harvest per day, we need to multiply the number of baskets by the number of mangoes in each basket.\n\nSo, 8 baskets * 35 mangoes/basket = 280 mangoes\n\n**Answer:** They harvest 280 mangoes per day. \n"
+  },
+  {
+    "question": "Ekizimbe kya Jesse kiwanvu ffuuti 11 ate nga kigazi ffuuti 15 . bw'aba alina dda ffuuti 16 eza kaapuita ffuuti mmeka endala ze yeetaaga okubikka wansi gwonna ?",
+    "answer": 149.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ekizimbe kya Jesse kiwanvu ffuuti 11 ate nga kigazi ffuuti 15 . bw'aba alina dda ffuuti 16 eza kaapuita ffuuti mmeka endala ze yeetaaga okubikka wansi gwonna ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "149.0",
+    "output": "Let's break down the problem:\n\n* **Jesse's house is 11 feet long and 15 feet wide.**  This means the area of the floor is 11 * 15 = 165 square feet.\n* **Jesse already has 16 square feet of carpet.**\n\nTo find out how much more carpet Jesse needs, we subtract the area he already has from the total area of the floor: 165 - 16 = 149 square feet.\n\n**Answer:** Jesse needs 149 more square feet of carpet. \n"
+  },
+  {
+    "question": "Lewis afuna ddoola 1216 mu kiseera ky'okukungula . bw'aba afuna ddoola 16 buli wiiki wiiki mmeka okukungula gye kwamala ?",
+    "answer": 76.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis afuna ddoola 1216 mu kiseera ky'okukungula . bw'aba afuna ddoola 16 buli wiiki wiiki mmeka okukungula gye kwamala ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "76.0",
+    "output": "Let's break down the problem:\n\n* **Lewis earned $1216 during his harvest season.** This is the total amount of money he made.\n* **He earned $16 per week.** This is his weekly earnings.\n* **We need to find out how many weeks the harvest season lasted.** This is what we're trying to solve for.\n\nTo find the number of weeks, we can divide the total earnings by the weekly earnings:\n\n$1216 / $16 = 76\n\nTherefore, the harvest season lasted for **76 weeks**. \n\n\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is: 76\nThe answer is"
+  },
+  {
+    "question": "Bwe kiba nti Lewis afuna doola 1,357 buli wiiki mu wiiki 223 ez' amakungula , ssente mmeka z' agenda okufuna singa akola okumala wiiki 73 ez' amakungula ?",
+    "answer": 22090603.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Bwe kiba nti Lewis afuna doola 1,357 buli wiiki mu wiiki 223 ez' amakungula , ssente mmeka z' agenda okufuna singa akola okumala wiiki 73 ez' amakungula ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "73.0",
+    "output": "Let's break this down:\n\n* **We know:** Lewis earns $1,357 per week.\n* **We also know:** He worked for 223 weeks.\n* **We want to find:** How much money he will earn if he works for 73 more weeks.\n\n**Here's how to solve it:**\n\n1. **Calculate total earnings for the first 223 weeks:**\n   Multiply his weekly earnings by the number of weeks: $1,357 * 223 = $303,941\n\n2. **Calculate earnings for the next 73 weeks:**\n   Multiply his weekly earnings by the number of additional weeks: $1,357 * 73 = $98,961\n\n3. **Add the earnings from both periods:**\n   $303,941 + $98,961 = $402,902\n\n\n**Answer:** Lewis will earn $402,902 if he works for 73 more weeks. \n"
+  },
+  {
+    "question": "Lewis afuna $ 368 buli wiiki mu wiiki 1359 ez'okukungula. bw'aba alina okusasula $ 388 buli wiiki mu rente ssente mmeka z'asasula ng'empeereza mu kiseera ky'okukungula?",
+    "answer": 527292.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis afuna $ 368 buli wiiki mu wiiki 1359 ez'okukungula. bw'aba alina okusasula $ 388 buli wiiki mu rente ssente mmeka z'asasula ng'empeereza mu kiseera ky'okukungula? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n1. **Calculate Lewis's total earnings:**\n\n   * Lewis earns $368 per week.\n   * He works for 1359 weeks.\n   * Total earnings = $368/week * 1359 weeks = $502,072\n\n2. **Calculate Lewis's total rent payments:**\n\n   * Lewis pays $388 per week in rent.\n   * We need to find out how many weeks he pays rent for during the harvesting period.\n\n3. **Determine the number of weeks in the harvesting period:**\n\n   * This information is not given in the problem. We need to know how many weeks the harvesting period lasts.\n\n**To complete the problem, we need to know the number of weeks in the harvesting period.** \n\n\nLet me know if you have that information, and I can help you calculate the total rent payments. \n"
+  },
+  {
+    "question": "Lewis afuna ddoola 2 buli wiiki mu kiseera ky'okukungula . bw'aba afuna ddoola 178 zonna wiiki mmeka amakungula ze gaamala ?",
+    "answer": 89.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis afuna ddoola 2 buli wiiki mu kiseera ky'okukungula . bw'aba afuna ddoola 178 zonna wiiki mmeka amakungula ze gaamala ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "89.0",
+    "output": "Let's break down the problem:\n\n* **Lewis earns $2 per week during the harvesting season.** This means he earns $2 for each week of harvesting.\n* **He earned a total of $178 during the harvesting season.** This is the total amount of money he made.\n\nTo find out how many weeks he harvested, we need to divide the total amount earned by the amount earned per week:\n\n$178 / $2 = 89\n\n**Answer:** Lewis harvested for 89 weeks. \n"
+  },
+  {
+    "question": "ekkoolo lya Ferris mu paradise park liriko ebifo 18 . buli kifo kisobola okubeeramu abantu 15 . singa ebifo 10 bikosebwa abantu bameka abasobola okuvuga ekkoolo lya Ferris mu kiseera kye kimu ?",
+    "answer": 120.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekkoolo lya Ferris mu paradise park liriko ebifo 18 . buli kifo kisobola okubeeramu abantu 15 . singa ebifo 10 bikosebwa abantu bameka abasobola okuvuga ekkoolo lya Ferris mu kiseera kye kimu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "120.0",
+    "output": "Let's break down the problem:\n\n* **Ferris wheel seats:** The Ferris wheel has 18 seats.\n* **Capacity per seat:** Each seat can hold 15 people.\n* **Damaged seats:** 10 seats are damaged.\n\nTo find out how many people can ride the Ferris wheel at once, we need to figure out how many seats are still functional.\n\n* **Functional seats:** 18 total seats - 10 damaged seats = 8 functional seats.\n\nNow we can calculate the total capacity of the Ferris wheel with the functional seats:\n\n* **Total capacity:** 8 functional seats * 15 people per seat = 120 people.\n\n\nSo, 120 people can ride the Ferris wheel at once. \nThe answer is: 120"
+  },
+  {
+    "question": "ekkoolo lya Ferris mu paradise park lirimu entebe entono 2 n'entebe ennene 23 . buli ntebe entono esobola okuteekamu abantu 14 ate entebe ennene esobola okuteekamu abantu 54 . bantu bameka abasobola okuvuga ekkoolo lya Ferris ku ntebe entono ?",
+    "answer": 28.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekkoolo lya Ferris mu paradise park lirimu entebe entono 2 n'entebe ennene 23 . buli ntebe entono esobola okuteekamu abantu 14 ate entebe ennene esobola okuteekamu abantu 54 . bantu bameka abasobola okuvuga ekkoolo lya Ferris ku ntebe entono ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1270.0",
+    "output": "Let's break down the problem:\n\n* **Small seats:** There are 2 small seats on the Ferris wheel.\n* **Capacity of small seats:** Each small seat can hold 14 people.\n* **Total capacity of small seats:** 2 small seats * 14 people per seat = 28 people\n\n* **Large seats:** There are 23 large seats on the Ferris wheel.\n* **Capacity of large seats:** Each large seat can hold 54 people.\n* **Total capacity of large seats:** 23 large seats * 54 people per seat = 1242 people\n\n* **Total capacity of the Ferris wheel:** 28 people (small seats) + 1242 people (large seats) = 1270 people\n\n\nThe Ferris wheel can hold a total of 1270 people. \n"
+  },
+  {
+    "question": "ekkoolo lya Ferris mu paradise park lirimu entebe entono 3 n'entebe ennene 7 . buli ntebe entono esobola okuteekamu abantu 16 ate entebe ennene esobola okuteekamu abantu 12 . bantu bameka abasobola okuvuga ekkoolo lya Ferris ku ntebe ennene ?",
+    "answer": 84.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ekkoolo lya Ferris mu paradise park lirimu entebe entono 3 n'entebe ennene 7 . buli ntebe entono esobola okuteekamu abantu 16 ate entebe ennene esobola okuteekamu abantu 12 . bantu bameka abasobola okuvuga ekkoolo lya Ferris ku ntebe ennene ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "132.0",
+    "output": "Let's break down the problem:\n\n* **Ferris wheel has 3 small seats and 7 large seats.**  This means there are a total of 3 + 7 = 10 seats on the Ferris wheel.\n* **Each small seat can hold 16 people.** So, the 3 small seats can hold 3 * 16 = 48 people.\n* **Each large seat can hold 12 people.** So, the 7 large seats can hold 7 * 12 = 84 people.\n\nTo find the total number of people who can ride the Ferris wheel, we add the number of people who can ride in the small seats and the number of people who can ride in the large seats: 48 + 84 = 132 people.\n\n**Answer:** 132 people can ride the Ferris wheel. \n"
+  },
+  {
+    "question": "Matthew yalina ebizigo. bw'aba nga Matthew yawa buli omu ku mikwano gye 11 ebizigo bibiri, Matthew yalina ebizigo bimeka?",
+    "answer": 22.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Matthew yalina ebizigo. bw'aba nga Matthew yawa buli omu ku mikwano gye 11 ebizigo bibiri, Matthew yalina ebizigo bimeka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22.0",
+    "output": "Let's break down the problem:\n\n* **Matthew had some candies.**  We don't know how many candies he had initially.\n* **He gave two candies to each of his 11 friends.**  This means he gave away a total of 11 * 2 = 22 candies.\n\nTo find out how many candies Matthew had left, we need to know how many candies he started with.  \n\n**We need more information to solve this problem.**  \n\n\nThe question is missing the number of candies Matthew started with. \n"
+  },
+  {
+    "question": "Debbie yagula amacupa 153 aga mazzi bwe gaali ku sale . bwe gaali gaakamala ennaku 17 , amacupa mmeka ge yanywanga buli lunaku ?",
+    "answer": 9.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Debbie yagula amacupa 153 aga mazzi bwe gaali ku sale . bwe gaali gaakamala ennaku 17 , amacupa mmeka ge yanywanga buli lunaku ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "9.0",
+    "output": "Let's break down the problem:\n\n* **Debbie bought 153 bottles of water.** This is the total number of bottles she has.\n* **She drank them over 17 days.** This is the time period she drank the water over.\n\nTo find out how many bottles she drank per day, we need to divide the total number of bottles by the number of days.\n\n153 bottles / 17 days = 9 bottles per day\n\n**Answer:** Debbie drank 9 bottles of water per day. \n"
+  },
+  {
+    "question": "Debbie yagula amazzi 200 n'amazzi ga soda 256 bwe baabadde batunda. bw'aba anywedde amazzi 312 n'amazzi ga soda 4 buli lunaku, amazzi ago ga kumala nnaku mmeka?",
+    "answer": 64.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Debbie yagula amazzi 200 n'amazzi ga soda 256 bwe baabadde batunda. bw'aba anywedde amazzi 312 n'amazzi ga soda 4 buli lunaku, amazzi ago ga kumala nnaku mmeka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.44",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Calculate the total amount of water:** Debbie bought 200 bottles of water.\n2. **Calculate the total amount of soda:** Debbie bought 256 bottles of soda.\n3. **Calculate the total amount of drinks:** Add the amount of water and soda: 200 + 256 = 456 bottles.\n4. **Calculate the total amount of drinks consumed per day:** Debbie drinks 312 bottles of water + 4 bottles of soda = 316 bottles per day.\n5. **Divide the total amount of drinks by the amount consumed per day:** 456 bottles / 316 bottles per day = 1.44 days.\n\nTherefore, the drinks will last for approximately **1.44 days**. \n\n\n#### 1.44\nThe answer is: 1.44"
+  },
+  {
+    "question": "Debbie yagula amacupa ga soda 360 n' amacupa g' amazzi 162 bwe baabadde batunda. singa yanywanga amacupa g' amazzi 122 n' amacupa ga soda 9 buli lunaku, amacupa ga soda gaali ga kumala nnaku mmeka?",
+    "answer": 40.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Debbie yagula amacupa ga soda 360 n' amacupa g' amazzi 162 bwe baabadde batunda. singa yanywanga amacupa g' amazzi 122 n' amacupa ga soda 9 buli lunaku, amacupa ga soda gaali ga kumala nnaku mmeka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "40.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Calculate the total number of soda bottles:** Debbie bought 360 soda bottles.\n\n2. **Calculate the number of soda bottles consumed per day:** Debbie drinks 9 soda bottles per day.\n\n3. **Divide the total number of soda bottles by the number of soda bottles consumed per day:** 360 soda bottles / 9 soda bottles per day = 40 days.\n\n\nThe answer is 40. \n"
+  },
+  {
+    "question": "Frank yali asoma ekitabo kye kye yali asinga okwagala. ekitabo kyali kijjudde empapula 392 era yasomanga empapula 14 buli lunaku. yakitwala ennaku mmeka okumaliriza ekitabo ekyo?",
+    "answer": 28.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yali asoma ekitabo kye kye yali asinga okwagala. ekitabo kyali kijjudde empapula 392 era yasomanga empapula 14 buli lunaku. yakitwala ennaku mmeka okumaliriza ekitabo ekyo? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "28.0",
+    "output": "Let's break down the problem:\n\n* **Frank was reading his favorite book.** This tells us we need to figure out how long it took him to finish the book.\n* **The book was full of 392 pages.** This is the total number of pages in the book.\n* **He read 14 pages every day.** This is the number of pages he read each day.\n\nTo find out how many days it took him to finish the book, we need to divide the total number of pages by the number of pages he read each day.\n\nSo, 392 pages / 14 pages per day = 28 days.\n\n\n#### 28\nThe answer is: 28"
+  },
+  {
+    "question": "Frank yali asoma ekitabo kye kyasinga okwagala . Yasomanga empapula 22 buli lunaku era kyamutwalira ennaku 569 okumaliriza ekitabo ekyo .",
+    "answer": 12518.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yali asoma ekitabo kye kyasinga okwagala . Yasomanga empapula 22 buli lunaku era kyamutwalira ennaku 569 okumaliriza ekitabo ekyo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12518.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * Frank read 22 pages each day.\n    * It took him 569 days to finish the book.\n\n* **We want to find:**\n    * The total number of pages in the book.\n\n* **To solve this, we can use the following formula:**\n    * Total pages = Pages read per day * Number of days\n\n* **Let's plug in the values:**\n    * Total pages = 22 pages/day * 569 days\n\n* **Calculate the result:**\n    * Total pages = 12518 pages\n\n\nThe answer is 12518. \n"
+  },
+  {
+    "question": "Frank yali asoma ebitabo ebimu . Buli kitabo kyalimu empapula 249 era kyatwalira Frank ennaku 3 okumaliriza buli kitabo . Empapula mmeka ze yasomanga buli lunaku ?",
+    "answer": 83.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yali asoma ebitabo ebimu . Buli kitabo kyalimu empapula 249 era kyatwalira Frank ennaku 3 okumaliriza buli kitabo . Empapula mmeka ze yasomanga buli lunaku ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "83.0",
+    "output": "Let's break down the problem:\n\n* **Translation:**  The prompt is in Luganda, a language spoken in Uganda.  Here's a translation: \"Frank was reading some books. Each book had 249 pages and it took Frank 3 days to finish each book. How many pages did he read each day?\"\n\n* **Identify the key information:**\n    * Each book has 249 pages.\n    * It takes Frank 3 days to finish each book.\n\n* **Determine the calculation:** To find out how many pages Frank read each day, we need to divide the total number of pages in a book by the number of days it took him to finish it.\n\n* **Calculate:** 249 pages / 3 days = 83 pages per day\n\n* **Answer:** Frank read 83 pages each day. \n\n\nThe answer is: 83"
+  },
+  {
+    "question": "Frank yali asoma ebitabo ebimu . Buli kitabo kyalimu empapula 66 era kyatwalira Frank ennaku 12 okumaliriza buli kitabo . Bwe kiba nti kimutwalira ennaku 492 okumaliriza ebitabo byonna binga ki bye yasoma ?",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yali asoma ebitabo ebimu . Buli kitabo kyalimu empapula 66 era kyatwalira Frank ennaku 12 okumaliriza buli kitabo . Bwe kiba nti kimutwalira ennaku 492 okumaliriza ebitabo byonna binga ki bye yasoma ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "41.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * Each book has 66 pages.\n    * It takes Frank 12 days to finish each book.\n    * It took Frank 492 days to finish all the books.\n\n* **We want to find:**\n    * How many books did Frank read?\n\n**Here's how to solve it:**\n\n1. **Find the total number of pages Frank read:** Divide the total number of days by the number of days it takes to finish one book: 492 days / 12 days/book = 41 books.\n\n2. **The answer:** Frank read 41 books.\n\n\n#### 41\nThe answer is: 41"
+  },
+  {
+    "question": "Frank yali asoma ekitabo kye kyasinga okwagala . Yasomanga empapula 8 buli lunaku . Bwe kiba nti ekitabo ekyo kyalimu empapula 576 kyamutwalira ennaku mmeka okukimalako ?",
+    "answer": 72.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank yali asoma ekitabo kye kyasinga okwagala . Yasomanga empapula 8 buli lunaku . Bwe kiba nti ekitabo ekyo kyalimu empapula 576 kyamutwalira ennaku mmeka okukimalako ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "72.0",
+    "output": "Let's break down the problem:\n\n* **Frank was reading his favorite book.** This tells us that Frank was reading a book.\n* **He read 8 pages every day.** This tells us how many pages Frank read per day.\n* **The book had 576 pages.** This tells us the total number of pages in the book.\n* **How many days did it take him to finish it?** This is the question we need to answer.\n\nTo find the answer, we need to divide the total number of pages in the book by the number of pages Frank read each day.\n\n576 pages / 8 pages per day = 72 days\n\n**Answer:** It took Frank 72 days to finish the book. \n"
+  },
+  {
+    "question": "Paaka za DVD 6 zisobola okugulwa ne doola 120. buli paaka egula ssente mmeka?",
+    "answer": 20.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paaka za DVD 6 zisobola okugulwa ne doola 120. buli paaka egula ssente mmeka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "20.0",
+    "output": "Let's break down the problem:\n\n* **We know:** 6 DVD packs cost $120.\n* **We want to find:** The cost of each DVD pack.\n\nTo find the cost of each DVD pack, we need to divide the total cost by the number of packs:\n\n$120 / 6 = $20\n\n**Answer:** Each DVD pack costs $20. \n"
+  },
+  {
+    "question": "Bwe kiba nti buli kivvulu kitwala ddoola 81 ssente mmeka ze tugenda okugula ebivvulu 33 ebya DVD?",
+    "answer": 2673.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Bwe kiba nti buli kivvulu kitwala ddoola 81 ssente mmeka ze tugenda okugula ebivvulu 33 ebya DVD? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2673.0",
+    "output": "Let's break it down:\n\n* **\"Bwe kiba nti buli kivvulu kitwala ddoola 81 ssente\"** means \"If each DVD costs 81 shillings\".\n* **\"mmeka ze tugenda okugula ebivvulu 33 ebya DVD\"** means \"and we are going to buy 33 DVDs\".\n\nTo find the total cost, we need to multiply the cost of each DVD by the number of DVDs we are buying.\n\nSo, the total cost is 81 shillings * 33 DVDs = 2673 shillings.\n\n\nThe answer is: 2673"
+  },
+  {
+    "question": "olina doola 104 . Oyinza okugula DVD mmeka nga buli emu egula doola 26 ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n olina doola 104 . Oyinza okugula DVD mmeka nga buli emu egula doola 26 ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break this down:\n\n* **Olinza doola 104:** This means Olinza has $104.\n* **Oyinza okugula DVD mmeka nga buli emu egula doola 26:** This means Olinza wants to buy DVDs, and each DVD costs $26.\n\nTo find out how many DVDs Olinza can buy, we need to divide the total amount of money she has by the price of each DVD.\n\nSo, we can write the equation: $104 / $26 = ?\n\nLet's solve this equation: $104 / $26 = 4\n\nTherefore, Olinza can buy **4** DVDs. \nThe answer is: 4"
+  },
+  {
+    "question": "Ku doola 28 osobola okugula DVD bbiri. buli emu egula ssente mmeka?",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku doola 28 osobola okugula DVD bbiri. buli emu egula ssente mmeka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "\nTo find out how much each DVD costs, we need to divide the total cost by the number of DVDs.\n\nThe total cost is $28 and we are buying 2 DVDs.\n\nSo, $28 / 2 = $14\n\nEach DVD costs $14. \nThe answer is: 14"
+  },
+  {
+    "question": "Maama wa Brenda yakola keeki z'abantu 14 . singa buli omu ku bo yalina keeki 30 keeki mmeka ze yakola ?",
+    "answer": 420.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Maama wa Brenda yakola keeki z'abantu 14 . singa buli omu ku bo yalina keeki 30 keeki mmeka ze yakola ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "420.0",
+    "output": "Let's break down the problem:\n\n* **Maama wa Brenda yakola keeki z'abantu 14:** This means Brenda's mother baked cakes for 14 people.\n* **singa buli omu ku bo yalina keeki 30 keeki:** This means each person had 30 cakes.\n* **mmeka ze yakola?:** This means how many cakes did she bake in total?\n\nTo find the total number of cakes, we need to multiply the number of people by the number of cakes each person had.\n\nSo, 14 people * 30 cakes/person = 420 cakes\n\n**Answer:** Brenda's mother baked 420 cakes. \n"
+  },
+  {
+    "question": "Maama wa Brenda yakola keeki eri abagenyi 10 naye abagenyi 9 tebajja. bw'aba yateekateeka keeki 18 era buli mugenyi alina omuwendo gwe gumu wa keeki mmeka buli omu ku bo ze yalya?",
+    "answer": 18.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Maama wa Brenda yakola keeki eri abagenyi 10 naye abagenyi 9 tebajja. bw'aba yateekateeka keeki 18 era buli mugenyi alina omuwendo gwe gumu wa keeki mmeka buli omu ku bo ze yalya? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "18.0",
+    "output": "Let's break down the problem:\n\n* **Brenda's mom baked a cake for 10 guests.**\n* **9 guests did not come.**\n* **She baked 18 pieces of cake.**\n* **We need to find out how many pieces of cake each of the remaining guests ate.**\n\n1. **Calculate the number of guests who came:** 10 guests - 9 guests = 1 guest\n\n2. **Divide the total number of cake pieces by the number of guests who came:** 18 pieces of cake / 1 guest = 18 pieces of cake\n\n**Answer:** Each of the remaining guests ate 18 pieces of cake. \n\n\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\nThe answer is: 18\n"
+  },
+  {
+    "question": "Oluvannyuma lw' okulya emmere ey'omugaso baagendako okulaba Buckingham Palace . Wano Rachel yategeezebwa nti abagenyi 703 bajjanga mu Buckingham Palace olunaku olwayita. singa waaliwo abagenyi 246 olunaku olwo, bameka abaagendanga mu Buckingham Palace mu nnaku 25 ezaddirira?",
+    "answer": 949.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Oluvannyuma lw' okulya emmere ey'omugaso baagendako okulaba Buckingham Palace . Wano Rachel yategeezebwa nti abagenyi 703 bajjanga mu Buckingham Palace olunaku olwayita. singa waaliwo abagenyi 246 olunaku olwo, bameka abaagendanga mu Buckingham Palace mu nnaku 25 ezaddirira? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "25.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Find the difference in visitors:**  Subtract the number of visitors on the day Rachel visited from the number of visitors the day before: 703 - 246 = 457 visitors.\n\n2. **Calculate the total visitors over 25 days:** Multiply the difference in visitors by the number of days: 457 * 25 = 11425 visitors.\n\n3. **Add the visitors from the day Rachel visited:** Add the number of visitors on the day Rachel visited to the total visitors over 25 days: 11425 + 246 = 11671 visitors.\n\n\n**Answer:** A total of 11671 visitors went to Buckingham Palace in the next 25 days. \n"
+  },
+  {
+    "question": "Mu luwummula lw'ekyeya abaana 819058 okuva mu Lawrence County bagenda mu nkambi ate abaana abalala 668278 basigala waka. abaana bameka abasinga okuwangaala mu luwummula lw'ekyeya mu nkambi bw'ogeraageranya n'abo abaasigala awaka?",
+    "answer": 150780.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mu luwummula lw'ekyeya abaana 819058 okuva mu Lawrence County bagenda mu nkambi ate abaana abalala 668278 basigala waka. abaana bameka abasinga okuwangaala mu luwummula lw'ekyeya mu nkambi bw'ogeraageranya n'abo abaasigala awaka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "150780.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n   - 819058 children went to camp from Lawrence County.\n   - 668278 children stayed home.\n\n2. **Determine what we need to find:**\n   - The difference in the number of children who went to camp compared to those who stayed home.\n\n3. **Set up the calculation:**\n   - Subtract the number of children who stayed home from the number of children who went to camp.\n\n4. **Calculate the difference:**\n   - 819058 - 668278 = 150780\n\n\nAnswer: 150780 more children went to camp than stayed home. \n"
+  },
+  {
+    "question": "Mu luwummula lw'ekyeya abaana 202958 okuva mu Lawrence County bagenda mu nkambi ate abaana 777622 abalala basigala waka. abaana bameka abasigaddewo awaka okusinga abaagenda mu nkambi?",
+    "answer": 574664.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mu luwummula lw'ekyeya abaana 202958 okuva mu Lawrence County bagenda mu nkambi ate abaana 777622 abalala basigala waka. abaana bameka abasigaddewo awaka okusinga abaagenda mu nkambi? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "574664.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n   - 202958 children went to camp.\n   - 777622 children stayed home.\n\n2. **Determine what we need to find:**\n   - The difference between the number of children who stayed home and the number who went to camp.\n\n3. **Set up the calculation:**\n   - Subtract the number of children who went to camp from the number who stayed home.\n\n4. **Calculate the difference:**\n   - 777622 - 202958 = 574664\n\n5. **State the answer:**\n   - There are 574664 more children who stayed home than went to camp.\n\n\nThe answer is: 574664 \n"
+  },
+  {
+    "question": "Mu luwummula lw'ekyeya abaana 800059 okuva mu Lawrence County bagenda mu nkambi ate abalala babeera waka.Lowrence County erina abaana 828521 bonna awamu.Banna ki ababeera awaka?",
+    "answer": 28462.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mu luwummula lw'ekyeya abaana 800059 okuva mu Lawrence County bagenda mu nkambi ate abalala babeera waka.Lowrence County erina abaana 828521 bonna awamu.Banna ki ababeera awaka? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "28462.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * 800059 children from Lawrence County go to camp.\n    * There are a total of 828521 children in Lawrence County.\n\n* **We want to find:**\n    * How many children stay at home.\n\n* **To find the answer, we can subtract the number of children who go to camp from the total number of children:**\n\n828521 (total children) - 800059 (children who go to camp) = 28462 (children who stay at home)\n\n\n**Answer:** 28462 children stay at home. \n"
+  },
+  {
+    "question": "jackie alina obuweke 10 . adam alina obuweke 8 . jackie alina obuweke bungi ki okusinga adam ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n jackie alina obuweke 10 . adam alina obuweke 8 . jackie alina obuweke bungi ki okusinga adam ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "\nLet's break down the question:\n\n* **jackie alina obuweke 10** means Jackie has 10 apples.\n* **adam alina obuweke 8** means Adam has 8 apples.\n* **jackie alina obuweke bungi ki okusinga adam** means how many more apples does Jackie have than Adam?\n\nTo find the answer, we need to subtract the number of apples Adam has from the number of apples Jackie has.\n\n10 - 8 = 2\n\nSo, Jackie has 2 more apples than Adam.\n\n\nThe answer is: 2"
+  },
+  {
+    "question": "Katie yalina emizannyo 78 emipya n' 86 egy'edda. mikwano gye baalina emizannyo 48 emipya. emizannyo emirala bameka gye balina awamu ?",
+    "answer": 126.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Katie yalina emizannyo 78 emipya n' 86 egy'edda. mikwano gye baalina emizannyo 48 emipya. emizannyo emirala bameka gye balina awamu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "212.0",
+    "output": "Let's break down the problem:\n\n* **Katie's new toys:** 78\n* **Katie's old toys:** 86\n* **Katie's friends' new toys:** 48\n\nTo find the total number of toys they have together, we need to add up the number of new toys and old toys Katie has, and then add the number of new toys her friends have.\n\n* **Total toys Katie has:** 78 + 86 = 164\n* **Total toys they have together:** 164 + 48 = 212\n\nTherefore, Katie and her friends have a total of 212 toys together. \n\n\nThe answer is: 212\n"
+  },
+  {
+    "question": "Katie yalina emizannyo 62 emirungi n'emirala 80 egy'edda. Banne baalina emizannyo 73 emirungi n'emirungi 41 egy'edda. Emizannyo emirala emeka gye balina?",
+    "answer": 121.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Katie yalina emizannyo 62 emirungi n'emirala 80 egy'edda. Banne baalina emizannyo 73 emirungi n'emirungi 41 egy'edda. Emizannyo emirala emeka gye balina? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "121.0",
+    "output": "Let's break down the problem:\n\n* **Katie's total:** Katie has 62 good games + 80 bad games = 142 games in total.\n* **Anne's total:** Anne has 73 good games + 41 bad games = 114 games in total.\n* **Total bad games:** To find the total number of bad games, we need to add the number of bad games Katie and Anne have: 80 + 41 = 121 bad games.\n\n\n#### 121 \nThe answer is: 121"
+  },
+  {
+    "question": "Banne ba Katie baalina emizannyo 57 ate ye yalina emizannyo 63 egy'omuzannyo gwa DS. emizannyo emeka Katie gy'alina okusinga egya banne?",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Banne ba Katie baalina emizannyo 57 ate ye yalina emizannyo 63 egy'omuzannyo gwa DS. emizannyo emeka Katie gy'alina okusinga egya banne? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the question:\n\n* **\"Banne ba Katie baalina emizannyo 57\"** means \"Katie's friends had 57 games.\"\n* **\"ate ye yalina emizannyo 63 egy'omuzannyo gwa DS\"** means \"and she had 63 games of DS.\"\n* **\"emizannyo emeka Katie gy'alina okusinga egya banne?\"** means \"How many more games does Katie have than her friends?\"\n\nTo find the answer, we need to subtract the number of games Katie's friends had from the number of games Katie had.\n\nSo, 63 - 57 = 6\n\nKatie has **6** more games than her friends. \n\n\nThe answer is: 6"
+  },
+  {
+    "question": "Wiiki ewedde Fred yalina doola 47 ate Jason yalina doola 99 . Mu wiikendi Fred yagaba empapula z'amawulire ng'afuna doola 111 ate n'ayoza emmotoka ng'afuna doola 34.",
+    "answer": 192.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Wiiki ewedde Fred yalina doola 47 ate Jason yalina doola 99 . Mu wiikendi Fred yagaba empapula z'amawulire ng'afuna doola 111 ate n'ayoza emmotoka ng'afuna doola 34. \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "192.0",
+    "output": "Let's break down the problem:\n\n1. **Fred's starting money:** Fred had $47 last week.\n\n2. **Jason's starting money:** Jason had $99 last week.\n\n3. **Fred's earnings:** Fred earned $111 from newspapers and $34 from car washing.\n\n4. **Calculate Fred's total earnings:**  $111 + $34 = $145\n\n5. **Calculate Fred's total money:** $47 (starting money) + $145 (earnings) = $192\n\n\nLet me know if you'd like to know how much money Jason has now! \n"
+  },
+  {
+    "question": "baabadde 12 mu bbaasi . ku siteegi eddako abantu abalala 4 beeyongedde mu bbaasi . buli bbaasi tesobola kusitula bantu basukka mu 36 . kati abantu bameka abali mu bbaasi ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n baabadde 12 mu bbaasi . ku siteegi eddako abantu abalala 4 beeyongedde mu bbaasi . buli bbaasi tesobola kusitula bantu basukka mu 36 . kati abantu bameka abali mu bbaasi ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 12 people on the bus.\n* **More people:** 4 more people got on the bus.\n* **Total:** 12 + 4 = 16 people are now on the bus.\n* **Capacity:** The bus can hold a maximum of 36 people.\n\nSince there are only 16 people on the bus, it is not full. \n\n\n#### 16\nThe answer is: 16"
+  },
+  {
+    "question": "Ku siteegi abantu abalala 13 beeyongedde ku bbaasi . Mu kusooka baabadde 4 ku bbaasi . Kati abantu bameka abali ku bbaasi ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ku siteegi abantu abalala 13 beeyongedde ku bbaasi . Mu kusooka baabadde 4 ku bbaasi . Kati abantu bameka abali ku bbaasi ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 4 people on the bus.\n* **Added:** 13 more people got on the bus.\n* **Find:** We need to find the total number of people on the bus now.\n\nTo find the total, we need to add the number of people who were already on the bus to the number of people who got on.\n\n4 + 13 = 17\n\n**Answer:** There are now 17 people on the bus. \n"
+  },
+  {
+    "question": "waaliwo abazadde 73 abayizi 724 n'abasomesa 744 mu nteekateeka eno . Abantu bameka abaaliwo mu nteekateeka eno ?",
+    "answer": 1541.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n waaliwo abazadde 73 abayizi 724 n'abasomesa 744 mu nteekateeka eno . Abantu bameka abaaliwo mu nteekateeka eno ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1541.0",
+    "output": "Let's break down the problem:\n\n* **We need to find the total number of people at the event.**\n* **We know the number of parents, students, and teachers.**\n\nTo find the total number of people, we need to add the number of parents, students, and teachers together.\n\n* **Parents:** 73\n* **Students:** 724\n* **Teachers:** 744\n\nTotal people = 73 + 724 + 744 = 1541\n\n**Answer:** There were 1541 people at the event. \n"
+  },
+  {
+    "question": "waaliwo abazadde 61 mu pulogulaamu eno era n'abayizi 177 nabo . pulogulaamu eno yali esobola okubeeramu abantu 44 abantu bameka abaali mu pulogulaamu eno ?",
+    "answer": 238.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n waaliwo abazadde 61 mu pulogulaamu eno era n'abayizi 177 nabo . pulogulaamu eno yali esobola okubeeramu abantu 44 abantu bameka abaali mu pulogulaamu eno ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "238.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There were 61 parents at the program.\n    * There were 177 students at the program.\n* **We need to find:**\n    * The total number of people at the program.\n\n* **To find the total number of people, we need to add the number of parents and the number of students:** 61 + 177 = 238\n\n* **Therefore, there were 238 people at the program.**\n\n\nThe answer is: 238\nThe number of people at the program is 238. \n"
+  }
+]

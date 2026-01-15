@@ -1,0 +1,485 @@
+[
+  {
+    "question": "mikolo nyonso Ryan alekisaka ngonga 7 na koyekola lingala mpe ngonga mosusu na koyekola kin. soki alekisaka ngonga 2 na koyekola lingala koleka na koyekola kin bangonga boni alekisaka na koyekola kin ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mikolo nyonso Ryan alekisaka ngonga 7 na koyekola lingala mpe ngonga mosusu na koyekola kin. soki alekisaka ngonga 2 na koyekola lingala koleka na koyekola kin bangonga boni alekisaka na koyekola kin ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 7 hours learning Lingala and 1 hour learning Kin.**\n* **We need to find out how many hours Ryan spends learning Kin if he spends 2 more hours learning Lingala.**\n\nTo solve this, we can follow these steps:\n\n1. **Increase the Lingala time:** Add 2 hours to the original Lingala time: 7 hours + 2 hours = 9 hours.\n2. **The difference:** Since Ryan spends 2 more hours learning Lingala, he will spend the same amount of time learning Kin as before: 1 hour.\n\n\n**Answer:** Ryan spends 1 hour learning Kin. \nThe wording of the question is a bit tricky, but the key is to understand that the amount of time spent learning Kin doesn't change even if the amount of time spent learning Lingala increases. \n"
+  },
+  {
+    "question": "Mikolo nyonso Ryan alekisaka ngonga 6 na koyekola Lingelesi mpe ngonga 7 na koyekola Chinois . Soki ayekolaka mikolo 5 ngonga boni alekisaka na koyekola Lingelesi mpe Chinois na mobimba ?",
+    "answer": 65.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mikolo nyonso Ryan alekisaka ngonga 6 na koyekola Lingelesi mpe ngonga 7 na koyekola Chinois . Soki ayekolaka mikolo 5 ngonga boni alekisaka na koyekola Lingelesi mpe Chinois na mobimba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 6 hours studying English and 7 hours studying Chinese each day.**  \n* **He studies for 5 days.**\n\nTo find the total time spent studying English and Chinese, we need to calculate the total time spent on each subject and then add them together.\n\n**English:**\n\n* He studies English for 6 hours per day.\n* Over 5 days, he studies English for 6 hours/day * 5 days = 30 hours.\n\n**Chinese:**\n\n* He studies Chinese for 7 hours per day.\n* Over 5 days, he studies Chinese for 7 hours/day * 5 days = 35 hours.\n\n**Total Time:**\n\n* The total time spent studying English and Chinese is 30 hours + 35 hours = 65 hours.\n\n\n**Answer:** Ryan spends a total of 65 hours studying English and Chinese over 5 days. \n"
+  },
+  {
+    "question": "Mikolo nyonso Ryan alekisaka ngonga 5 na koyekola Lingelesi mpe ngonga 4 na koyekola Chinois . Soki ayekolaka mikolo 6 ngonga boni alekisaka na koyekola Chinois ?",
+    "answer": 24.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mikolo nyonso Ryan alekisaka ngonga 5 na koyekola Lingelesi mpe ngonga 4 na koyekola Chinois . Soki ayekolaka mikolo 6 ngonga boni alekisaka na koyekola Chinois ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "24.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 5 hours studying English and 4 hours studying Chinese each day.**\n* **We need to find out how many hours he spends studying Chinese over 6 days.**\n\nTo find the total time spent studying Chinese, we multiply the number of hours spent studying Chinese each day by the number of days:\n\n4 hours/day * 6 days = 24 hours\n\n**Answer:** Ryan spends 24 hours studying Chinese over 6 days. \nThe answer is: 24 \nThe answer is: 24"
+  },
+  {
+    "question": "Mikolo nyonso Ryan alekisaka ngonga 4 na koyekola Lingelesi mpe ngonga 6 na koyekola Chinois . Soki ayekolaka mikolo 86 bangonga boni alekisaka na koyekola Lingelesi mpe Chinois mokolo na mokolo ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mikolo nyonso Ryan alekisaka ngonga 4 na koyekola Lingelesi mpe ngonga 6 na koyekola Chinois . Soki ayekolaka mikolo 86 bangonga boni alekisaka na koyekola Lingelesi mpe Chinois mokolo na mokolo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "860.0",
+    "output": "Let's break down the problem:\n\n* **Ryan spends 4 hours studying English and 6 hours studying Chinese each day.**  This means he spends a total of 4 + 6 = 10 hours studying each day.\n* **He studies for 86 days.**\n\nTo find out how many hours he spends studying English and Chinese in total, we multiply the number of hours he studies each day by the number of days he studies: 10 hours/day * 86 days = 860 hours.\n\n\n**Answer:** Ryan spends a total of 860 hours studying English and Chinese. \n"
+  },
+  {
+    "question": "Mikolo nyonso Ryan alekisaka ngonga 6 mpo na koyekola Lingelesi ngonga 7 mpo na koyekola Chinois mpe ngonga 3 mpo na koyekola Espagnol ngonga boni alekisaka mpo na koyekola Anglais Chinois mpe Espagnol na nyonso ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mikolo nyonso Ryan alekisaka ngonga 6 mpo na koyekola Lingelesi ngonga 7 mpo na koyekola Chinois mpe ngonga 3 mpo na koyekola Espagnol ngonga boni alekisaka mpo na koyekola Anglais Chinois mpe Espagnol na nyonso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the question:\n\n* **Mikolo nyonso Ryan alekisaka ngonga 6 mpo na koyekola Lingelesi:** Ryan spends 6 hours a day studying English.\n* **ngonga 7 mpo na koyekola Chinois:** He spends 7 hours a day studying Chinese.\n* **mpe ngonga 3 mpo na koyekola Espagnol:** And 3 hours a day studying Spanish.\n* **ngonga boni alekisaka mpo na koyekola Anglais Chinois mpe Espagnol na nyonso?**  What is the total number of hours he spends studying English, Chinese, and Spanish altogether?\n\nTo find the total, we need to add the hours spent on each subject: 6 + 7 + 3 = 16\n\n**Answer:** Ryan spends a total of 16 hours a day studying English, Chinese, and Spanish. \n\n\n"
+  },
+  {
+    "question": "Bandɛkɛ mibale bazalaki kofanda na lopango . Bandɛkɛ mosusu eyaki kosangana na bango . soki ezali na bandɛkɛ 6 na lopango sikoyo bandɛkɛ boni mosusu eyaki kofanda na lopango ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Bandɛkɛ mibale bazalaki kofanda na lopango . Bandɛkɛ mosusu eyaki kosangana na bango . soki ezali na bandɛkɛ 6 na lopango sikoyo bandɛkɛ boni mosusu eyaki kofanda na lopango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **\"Bandɛkɛ mibale bazalaki kofanda na lopango\"**: This means \"Two birds were already living in the yard\".\n* **\"Bandɛkɛ mosusu eyaki kosangana na bango\"**: This means \"More birds joined them\".\n* **\"Sokì ezali na bandɛkɛ 6 na lopango sikoyo bandɛkɛ boni mosusu eyaki kofanda na lopango?\"**: This means \"If there are now 6 birds in the yard, how many more birds joined them?\"\n\nTo solve this, we need to subtract the initial number of birds from the current number of birds:\n\n6 birds (current) - 2 birds (initial) = 4 birds\n\n**Answer:** 4 more birds joined them. \n\n\nLet me know if you have any other questions! \nThe answer is: 4"
+  },
+  {
+    "question": "Bandɛkɛ misato mpe ba nyampeke minei bazalaki kofanda na lopango . 6 nyampeke mosusu eyaki kosangana na bango . Bandɛkɛ boni mpe nyampeke boni ezali kofanda na lopango ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Bandɛkɛ misato mpe ba nyampeke minei bazalaki kofanda na lopango . 6 nyampeke mosusu eyaki kosangana na bango . Bandɛkɛ boni mpe nyampeke boni ezali kofanda na lopango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 3 birds and 4 monkeys in the yard.\n* **More monkeys arrive:** 6 more monkeys joined them.\n* **Question:** How many birds and monkeys are in the yard now?\n\n**Solution:**\n\n* **Monkeys:** 4 original monkeys + 6 new monkeys = 10 monkeys\n* **Birds:** The number of birds stays the same at 3.\n\n**Answer:** There are 3 birds and 10 monkeys in the yard now. \n\n\nLet me know if you'd like to try another problem! \nThe answer is: 3 birds and 10 monkeys \n"
+  },
+  {
+    "question": "Bandɛkɛ 6 bazalaki kofanda na lopango . Bandɛkɛ mosusu 4 mpe ndɛkɛ mosusu 8 eyaki kosangana na bango . Bandɛkɛ boni bazali kofanda na lopango ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Bandɛkɛ 6 bazalaki kofanda na lopango . Bandɛkɛ mosusu 4 mpe ndɛkɛ mosusu 8 eyaki kosangana na bango . Bandɛkɛ boni bazali kofanda na lopango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "18.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of birds:** There were 6 birds in the yard.\n* **Add the new birds:** 4 more birds joined them, so we add 4 to the initial number: 6 + 4 = 10\n* **Add even more birds:** 8 more birds joined them, so we add 8 to the previous total: 10 + 8 = 18\n\n**Answer:** There are now 18 birds in the yard. \n"
+  },
+  {
+    "question": "Mpo na mokano oyo Sofia azwaki , atunaki bayekoli 288 mpo na kopesa makanisi na lolenge ya bilei . Bayekoli 264 bapesaki likanisi ya kobakisa bacon mpe basusu bapesaki likanisi ya kobakisa purée ya mbotama na menu . Bayekoli boni bapesaki likanisi ya purée ya mbotama ?",
+    "answer": 24.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Mpo na mokano oyo Sofia azwaki , atunaki bayekoli 288 mpo na kopesa makanisi na lolenge ya bilei . Bayekoli 264 bapesaki likanisi ya kobakisa bacon mpe basusu bapesaki likanisi ya kobakisa purée ya mbotama na menu . Bayekoli boni bapesaki likanisi ya purée ya mbotama ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "24.0",
+    "output": "Let's break down the problem:\n\n* **Sofia asked 288 students to give their suggestions for the menu.**\n* **264 students suggested adding bacon to the menu.**\n* **We need to find out how many students suggested adding mashed potato purée to the menu.**\n\nTo find the number of students who suggested mashed potato purée, we can subtract the number of students who suggested bacon from the total number of students:\n\n288 (total students) - 264 (students who suggested bacon) = 24 (students who suggested mashed potato purée)\n\n\n**Answer:** 24 students suggested adding mashed potato purée. \n"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana basi 569 mpe bana mibali 236 .",
+    "answer": 333.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana basi 569 mpe bana mibali 236 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "805.0",
+    "output": "\nThe instruction says: \"There are 569 girls and 236 boys in a school.\"\n\nTo find the total number of students, we need to add the number of girls and the number of boys.\n\n569 girls + 236 boys = 805 students\n\n\n**Answer:** There are a total of 805 students in the school. \n"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana basi 706 mpe bana mibali 222 . 418 bana basi mosusu bakomaki na eteyelo yango . bana boni bazali na eteyelo yango sikawa ?",
+    "answer": 1346.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana basi 706 mpe bana mibali 222 . 418 bana basi mosusu bakomaki na eteyelo yango . bana boni bazali na eteyelo yango sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1346.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** 706\n* **Add the new girls:** + 418\n* **Total number of girls:** 706 + 418 = 1124\n* **Start with the initial number of boys:** 222\n* **Total number of boys:** 222 (no change mentioned)\n* **To find the total number of children, add the number of girls and boys:** 1124 + 222 = 1346\n\n\nThere are now **1346** children in the school. \nThe answer is: 1346"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana basi 632 mpe bana mibali 410 . 465 bana basi mosusu bakomaki na eteyelo yango . bana basi boni baleki bana mibali na eteyelo yango ?",
+    "answer": 687.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana basi 632 mpe bana mibali 410 . 465 bana basi mosusu bakomaki na eteyelo yango . bana basi boni baleki bana mibali na eteyelo yango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "687.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** There were 632 girls.\n* **Add the new girls:** 465 more girls joined the school.\n* **Find the total number of girls:** 632 + 465 = 1097 girls\n* **Find the difference between the number of girls and boys:** 1097 - 410 = 687\n\n**Answer:** There are 687 more girls than boys in the school. \nThe answer is: 687 \n"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana basi 135 mpe bana mibali 214 . bana basi 496 mpe bana mibali 910 bakomaki na eteyelo yango . bana mibali boni bazali na eteyelo yango sikawa ?",
+    "answer": 1124.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana basi 135 mpe bana mibali 214 . bana basi 496 mpe bana mibali 910 bakomaki na eteyelo yango . bana mibali boni bazali na eteyelo yango sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1124.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of boys:** There were 214 boys in the school.\n* **Add the number of boys who joined:** 910 boys joined the school.\n* **Find the total number of boys:** 214 + 910 = 1124 boys\n\n**Answer:** There are now 1124 boys in the school. \n"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana basi 308 mpe bana mibali 318 . ezali mpe na balakisi 36 bana boni bazali na eteyelo yango ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana basi 308 mpe bana mibali 318 . ezali mpe na balakisi 36 bana boni bazali na eteyelo yango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "626.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There are 308 girls in the school.\n    * There are 318 boys in the school.\n    * There are 36 teachers in the school.\n\n* **We want to find:**\n    * The total number of students in the school.\n\n* **Solution:**\n    * To find the total number of students, we need to add the number of girls and the number of boys.\n    * Total students = Number of girls + Number of boys\n    * Total students = 308 + 318 \n    * Total students = 626\n\n\n**Answer:** There are 626 students in the school. \n"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana basi 315 mpe bana mibali 309 . ezali mpe na balakisi 772 bato boni bazali na eteyelo yango ?",
+    "answer": 1396.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana basi 315 mpe bana mibali 309 . ezali mpe na balakisi 772 bato boni bazali na eteyelo yango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1396.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There are 315 girls.\n    * There are 309 boys.\n    * There are 772 teachers.\n\n* **We want to find:**\n    * The total number of people in the school.\n\n* **To solve this, we need to add up the number of girls, boys, and teachers:**\n\n315 + 309 + 772 = 1396\n\n\n**Answer:** There are 1396 people in the school. \n"
+  },
+  {
+    "question": "na eteyelo moko ezali na bana mibali 362 mpe bana basi 257 . 403 bana basi mosusu bakomaki na eteyelo yango . bana basi boni baleki bana mibali na eteyelo yango ?",
+    "answer": 298.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na eteyelo moko ezali na bana mibali 362 mpe bana basi 257 . 403 bana basi mosusu bakomaki na eteyelo yango . bana basi boni baleki bana mibali na eteyelo yango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "298.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** There were 257 girls.\n* **Add the new girls:** 403 more girls joined the school.\n* **Calculate the total number of girls:** 257 + 403 = 660 girls\n\nNow we know there are 660 girls in the school. \n\n\nTo find out how many more girls there are than boys, we subtract the number of boys from the number of girls:\n\n* **Subtract the number of boys:** 660 - 362 = 298\n\n**Answer:** There are 298 more girls than boys in the school. \nThe answer is: 298"
+  },
+  {
+    "question": "Edward azalaki na 18 $ . Asilisaki 16 $ . Sikawa Edward azali na mbongo boni ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Edward azalaki na 18 $ . Asilisaki 16 $ . Sikawa Edward azali na mbongo boni ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Edward started with 18 $ and spent 16 $. To find out how much money he has left, we need to subtract the amount he spent from the amount he started with. \n\n18 $ - 16 $ = 2 $\n\nEdward now has 2 $ . \nThe answer is: 2 $ \n####"
+  },
+  {
+    "question": "eleko ya molunge ekómi pene mpe banyama mingi ezali kozonga na mikili ya malili . ezali na mabota 87 ya ndɛkɛ oyo efandaka pene na ngomba moko . soki mabota ya ndɛkɛ 18 ya sika esangani na bango mabota ya ndɛkɛ boni ezali kofanda pene na ngomba sikawa ?",
+    "answer": 105.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n eleko ya molunge ekómi pene mpe banyama mingi ezali kozonga na mikili ya malili . ezali na mabota 87 ya ndɛkɛ oyo efandaka pene na ngomba moko . soki mabota ya ndɛkɛ 18 ya sika esangani na bango mabota ya ndɛkɛ boni ezali kofanda pene na ngomba sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "105.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of bird families:** There were 87 families of birds living on the mountain.\n* **Add the new families:** 18 new families of birds joined them.\n* **Find the total number of families:** To find the total number of families now, we add the initial number to the new number: 87 + 18 = 105\n\n**Answer:** There are now 105 families of birds living on the mountain. \nThe answer is 105. \n\n\nLet me know if you have any other problems you'd like to solve! \n####"
+  },
+  {
+    "question": "mosali moko azalaki na basombi 12 . wana basombi 15 bakendaki ye azwi basombi 14 ya sika . basombi boni azali na bango lisusu ?",
+    "answer": 11.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mosali moko azalaki na basombi 12 . wana basombi 15 bakendaki ye azwi basombi 14 ya sika . basombi boni azali na bango lisusu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "11.0",
+    "output": "Let's break down the problem:\n\n* **Start:** The worker had 12 customers.\n* **Lost:** 15 customers left.\n* **Gained:** He got 14 new customers.\n\nTo find the total number of customers he has left, we need to subtract the lost customers from the starting number and then add the new customers:\n\n12 (starting customers) - 15 (lost customers) + 14 (new customers) = 11 \n\n**Answer:** The worker has 11 customers left. \n"
+  },
+  {
+    "question": "Dan azali na 4 $ . Asombi chocolat na 7 $ mpe bonbon na 2 $ . Mosolo boni abimisaki mpo na kosomba chocolat koleka oyo abimisaki mpo na kosomba bonbon ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan azali na 4 $ . Asombi chocolat na 7 $ mpe bonbon na 2 $ . Mosolo boni abimisaki mpo na kosomba chocolat koleka oyo abimisaki mpo na kosomba bonbon ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Dan has 4 dollars.**  This is our starting amount.\n* **He buys chocolate for 7 dollars.** This means he spends 7 dollars on chocolate.\n* **He buys candy for 2 dollars.** This means he spends 2 dollars on candy.\n\nTo find out how much more he spent on chocolate than candy, we need to subtract the cost of candy from the cost of chocolate:\n\n7 dollars (chocolate) - 2 dollars (candy) = 5 dollars\n\n**Answer:** Dan spent 5 dollars more on chocolate than on candy. \n"
+  },
+  {
+    "question": "Dave azalaki na ba app na téléphone na ye . nsima ya kolongola 18 na kati na bango atikalaki na 5 . ba app boni azalaki na yango na téléphone na ye na ebandeli ?",
+    "answer": 23.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dave azalaki na ba app na téléphone na ye . nsima ya kolongola 18 na kati na bango atikalaki na 5 . ba app boni azalaki na yango na téléphone na ye na ebandeli ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "23.0",
+    "output": "Let's break down the problem:\n\n* **Dave had some apps on his phone.**  \n* **He deleted 18 apps.**\n* **He has 5 apps left.**\n\nTo find out how many apps he had originally, we need to add the number of apps he deleted to the number of apps he has left:\n\n18 (deleted apps) + 5 (remaining apps) = 23 (original number of apps)\n\n\n**Answer:** Dave originally had 23 apps on his phone. \n"
+  },
+  {
+    "question": "Nell asangisaka bakarte ya lisano ya baseball . apesaki bakarte na ye 301 na Jeff mpe sikoyo atikali na bakarte 154 . Nell azalaki na bakarte boni na ebandeli ?",
+    "answer": 455.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell asangisaka bakarte ya lisano ya baseball . apesaki bakarte na ye 301 na Jeff mpe sikoyo atikali na bakarte 154 . Nell azalaki na bakarte boni na ebandeli ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "455.0",
+    "output": "Let's break down the problem:\n\n* **Nell had a certain number of baseball cards.**  We don't know this number yet, so let's call it \"x\".\n* **She gave 301 cards to Jeff.** This means she had 301 fewer cards after giving some to Jeff.\n* **She now has 154 cards left.** This means x - 301 = 154\n\nTo find out how many cards Nell had originally, we need to solve for x. \n\n\nLet me know if you'd like me to solve for x! \nThe answer is 455 \n"
+  },
+  {
+    "question": "Nell asangisaka bakarte ya lisano ya baseball . Azalaki na bakarte 528 nzokande Jeff azalaki na bakarte 11 . Apesaki ndambo ya bakarte na ye na Jeff mpe sikoyo azali na bakarte 252 oyo etikali .",
+    "answer": 276.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell asangisaka bakarte ya lisano ya baseball . Azalaki na bakarte 528 nzokande Jeff azalaki na bakarte 11 . Apesaki ndambo ya bakarte na ye na Jeff mpe sikoyo azali na bakarte 252 oyo etikali . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "276.0",
+    "output": "Let's break down the problem:\n\n* **Nell started with 528 baseball cards.**\n* **Jeff started with 11 baseball cards.**\n* **Nell gave some of her cards to Jeff.**\n* **Now Nell has 252 cards left.**\n\nTo find out how many cards Nell gave to Jeff, we can use the following equation:\n\n**528 (Nell's starting cards) - 252 (Nell's remaining cards) = Number of cards Nell gave to Jeff**\n\nLet's solve for the number of cards Nell gave to Jeff:\n\n528 - 252 = 276\n\n**Answer:** Nell gave Jeff 276 cards. \n\n\n"
+  },
+  {
+    "question": "Nell asangisaka bakarte ya lisano ya baseball . Azalaki na bakarte 566 nzokande Jeff azalaki na bakarte 234 . Apesaki ndambo ya bakarte na ye na Jeff mpe sikoyo atikali na bakarte 535 .",
+    "answer": 265.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nell asangisaka bakarte ya lisano ya baseball . Azalaki na bakarte 566 nzokande Jeff azalaki na bakarte 234 . Apesaki ndambo ya bakarte na ye na Jeff mpe sikoyo atikali na bakarte 535 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "31.0",
+    "output": "Let's break down the problem:\n\n* **Nell starts with 566 cards.**\n* **Jeff starts with 234 cards.**\n* **Nell gives some cards to Jeff.**\n* **Nell now has 535 cards left.**\n\nTo find out how many cards Nell gave to Jeff, we can use the following equation:\n\n**Starting cards for Nell - Cards left for Nell = Cards given to Jeff**\n\n566 - 535 = 31\n\n**Answer:** Nell gave Jeff 31 cards. \n\n\n"
+  },
+  {
+    "question": "Josh azalaki na maboke libwa na collection na ye . abungisaki maboke mosusu . soki azali na maboke minei sikoyo , maboke boni abungisaki ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh azalaki na maboke libwa na collection na ye . abungisaki maboke mosusu . soki azali na maboke minei sikoyo , maboke boni abungisaki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Josh azalaki na maboke libwa na collection na ye:** This means Josh had nine packs in his collection.\n* **abungisaki maboke mosusu:** This means he lost some packs.\n* **soki azali na maboke minei sikoyo , maboke boni abungisaki ?** This means if he now has four packs, how many packs did he lose?\n\nTo find out how many packs Josh lost, we need to subtract the number of packs he has now from the number of packs he had originally.\n\n9 - 4 = 5\n\n**Answer:** Josh lost 5 packs. \n\n\nThe answer is: 5"
+  },
+  {
+    "question": "Josh azalaki na maboke 19 na collection na ye . Abungisaki maboke 11 mpe azwi maboke 5 ya sika . Maboke boni azali na yango sikawa ?",
+    "answer": 13.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh azalaki na maboke 19 na collection na ye . Abungisaki maboke 11 mpe azwi maboke 5 ya sika . Maboke boni azali na yango sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "Here's how to solve the problem:\n\n* **Start with the initial number of packs:** Josh had 19 packs.\n* **Subtract the lost packs:** He lost 11 packs, so 19 - 11 = 8 packs.\n* **Add the new packs:** He found 5 new packs, so 8 + 5 = 13 packs.\n\n\n**Answer:** Josh now has 13 packs. \n"
+  },
+  {
+    "question": "Josh azalaki na maboke 4 na collection na ye . Abungisaki maboke 16 mpe azwi mosusu 8 ya sika . Maboke boni abungisaki koleka oyo azwaki ?",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh azalaki na maboke 4 na collection na ye . Abungisaki maboke 16 mpe azwi mosusu 8 ya sika . Maboke boni abungisaki koleka oyo azwaki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Josh had 4 packs of cards.\n* **Lost:** He lost 16 cards.\n* **Found:** He found 8 new cards.\n\nTo find out how many more cards he lost than he found, we need to subtract the number of cards he found from the number of cards he lost:\n\n16 (lost) - 8 (found) = 8\n\n**Answer:** Josh lost 8 more cards than he found. \n"
+  },
+  {
+    "question": "Josh azalaki na maboke 21 na collection na ye . Amonaki maboke 7 . Maboke boni azali na yango sikawa ?",
+    "answer": 28.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh azalaki na maboke 21 na collection na ye . Amonaki maboke 7 . Maboke boni azali na yango sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "28.0",
+    "output": "Let's break down the problem:\n\n* **Josh had 21 stamps in his collection.**  This is our starting point.\n* **He saw 7 stamps.** This means he found 7 more stamps.\n* **We need to find out how many stamps he has now.** To do this, we add the number of stamps he had to the number of stamps he found.\n\n21 + 7 = 28\n\n**Answer:** Josh now has 28 stamps. \nThe French translation is: Josh a maintenant 28 timbres. \n\n\nLet me know if you'd like to try another problem! \nThe next step is to translate the answer into French. \n"
+  },
+  {
+    "question": "Josh azalaki na maboke 20 na collection na ye . Apesaki maboke 2 na Jack . Maboke boni Josh azali na yango sikawa ?",
+    "answer": 18.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh azalaki na maboke 20 na collection na ye . Apesaki maboke 2 na Jack . Maboke boni Josh azali na yango sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "18.0",
+    "output": "Let's break down the problem:\n\n* **Josh started with 20 stamps.**\n* **He gave away 2 stamps.**\n\nTo find out how many stamps Josh has left, we subtract the number he gave away from the number he started with:\n\n20 - 2 = 18\n\n**Answer:** Josh has 18 stamps left. \n"
+  },
+  {
+    "question": "Josh azalaki na maboke 15 na collection na ye . azui maboke 9 moko na tango abungisaki maboke 23 . maboke boni abungisaki koleka oyo azui ?",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh azalaki na maboke 15 na collection na ye . azui maboke 9 moko na tango abungisaki maboke 23 . maboke boni abungisaki koleka oyo azui ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22.0",
+    "output": "Let's break down the problem:\n\n* **Josh started with 15 stamps.**  This is our starting number.\n* **He won 9 stamps.** We need to add this to his starting number.\n* **He lost 23 stamps.** We need to subtract this from the total he had after winning.\n\n**Here's how to solve it:**\n\n1. **Total stamps after winning:** 15 + 9 = 24\n2. **Total stamps after losing:** 24 - 23 = 1\n\n**Answer:** Josh lost 23 - 1 = 22 more stamps than he won. \n\n\nThe answer is 22. \nThe above response provides a step-by-step solution to the problem, making it easy to understand. \n"
+  },
+  {
+    "question": "Haley alonaki banzete 20 na lopango na ye ya nsima . Na nsima ya mopɛpɛ makasi banzete 4 etikalaki . Nzete boni ekufaki na mopɛpɛ makasi ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Haley alonaki banzete 20 na lopango na ye ya nsima . Na nsima ya mopɛpɛ makasi banzete 4 etikalaki . Nzete boni ekufaki na mopɛpɛ makasi ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n* **Haley planted 20 trees.**  This is our starting number.\n* **After the storm, 4 trees remained.** This is how many trees are left.\n\nTo find out how many trees died, we need to subtract the number of remaining trees from the original number of trees:\n\n20 - 4 = 16\n\n**Answer:** 16 trees died in the storm. \n"
+  },
+  {
+    "question": "Haley alonaki mwa banzete na lopango na ye nsima ya mopɛpɛ makasi oyo ebomaki bato 5 . Soki banzete 12 etikalaki , banzete boni alonaki ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Haley alonaki mwa banzete na lopango na ye nsima ya mopɛpɛ makasi oyo ebomaki bato 5 . Soki banzete 12 etikalaki , banzete boni alonaki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Let's break down the problem:\n\n* **Haley planted some trees in her yard.**  This is the starting point.\n* **After a storm, 5 trees died.** This means we need to subtract 5 from the original number of trees.\n* **There are 12 trees left.** This is the number of trees that survived the storm.\n\nTo find out how many trees Haley originally planted, we need to add the number of trees that died back to the number of trees that are left.\n\n**So, the answer is 12 + 5 = 17**\n\n\nHaley originally planted 17 trees. \nThe answer is: 17"
+  },
+  {
+    "question": "na nsima akendaki kotala ndenge bazalaki kobuka ba pommes . amonaki ete bazalaki kobuka saki 8 na mokolo moko . ekosenga mikolo boni mpo na kobuka saki 24 ya ba pommes ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na nsima akendaki kotala ndenge bazalaki kobuka ba pommes . amonaki ete bazalaki kobuka saki 8 na mokolo moko . ekosenga mikolo boni mpo na kobuka saki 24 ya ba pommes ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break this down:\n\n* **Translation:** The question is asking how many days it will take to harvest 24 bags of apples if they harvest 8 bags per day.\n\n* **Calculation:** To find the number of days, we divide the total number of bags (24) by the number of bags harvested per day (8).\n\n* **Solution:** 24 bags / 8 bags per day = 3 days\n\n\n**Answer:** It will take 3 days to harvest 24 bags of apples. \nThe answer is 3. \n"
+  },
+  {
+    "question": "Na nsima akendaki kotala ndenge bazalaki kobuka mbuma ya malasi . Ayaki komona ete bazalaki kobuka saki 38 na mokolo mpe ete saki mokomoko ezalaki na malasi 42. basaki boni ya malasi bakozala na yango nsima ya mikolo 49 ya kobuka mbuma ?",
+    "answer": 1862.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Na nsima akendaki kotala ndenge bazalaki kobuka mbuma ya malasi . Ayaki komona ete bazalaki kobuka saki 38 na mokolo mpe ete saki mokomoko ezalaki na malasi 42. basaki boni ya malasi bakozala na yango nsima ya mikolo 49 ya kobuka mbuma ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "49.0",
+    "output": "Let's break down the problem:\n\n* **They harvest 38 bags of maize per day.** This means that in one day, they collect 38 bags of maize.\n* **Each bag contains 42 maize cobs.** This means that each bag has 42 maize cobs.\n* **We need to find out how many maize cobs they will have after 49 days of harvesting.**\n\nTo find the total number of maize cobs, we need to multiply the number of bags harvested per day by the number of days and then multiply that by the number of maize cobs per bag.\n\nHere's the calculation:\n\n* **Total bags harvested in 49 days:** 38 bags/day * 49 days = 1862 bags\n* **Total maize cobs:** 1862 bags * 42 maize cobs/bag = 78,164 maize cobs\n\n\n**Answer:** They will have 78,164 maize cobs after 49 days of harvesting. \n"
+  },
+  {
+    "question": "soki Lewis azwi mbongo 460 $ na boumeli ya pɔsɔ 5 ya kobuka mbuma mbongo boni azwaka na pɔsɔ moko ?",
+    "answer": 92.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n soki Lewis azwi mbongo 460 $ na boumeli ya pɔsɔ 5 ya kobuka mbuma mbongo boni azwaka na pɔsɔ moko ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "92.0",
+    "output": "\nTo find out how much money Lewis earns per week, we need to divide the total amount of money he earned by the number of weeks.\n\nHere's the calculation:\n\n* Total money earned: $460\n* Number of weeks: 5\n\nMoney earned per week = Total money earned / Number of weeks \nMoney earned per week = $460 / 5 = $92\n\n**Answer:** Lewis earns $92 per week. \nThe answer is: 92 \n#### \nLet me know if you have any other questions!"
+  },
+  {
+    "question": "Soki Lewis azwaka dolare 21 na pɔsɔ na boumeli ya pɔsɔ 216 ya kobuka mbuma , soki asengeli kofuta mpako ya dolare 702 , mbongo boni akozala na yango na nsuka ya eleko ya kobuka mbuma ?",
+    "answer": 3834.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Soki Lewis azwaka dolare 21 na pɔsɔ na boumeli ya pɔsɔ 216 ya kobuka mbuma , soki asengeli kofuta mpako ya dolare 702 , mbongo boni akozala na yango na nsuka ya eleko ya kobuka mbuma ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3834.0",
+    "output": "Let's break down the problem step by step:\n\n**1. Calculate total earnings:**\n\n* Soki earns $21 per week.\n* He works for 216 weeks.\n* Total earnings = $21/week * 216 weeks = $4536\n\n**2. Calculate remaining money:**\n\n* Total earnings = $4536\n* Taxes = $702\n* Remaining money = $4536 - $702 = $3834\n\n\n**Answer:** Soki will have $3834 left at the end of the harvest season. \nThe answer is: 3834 \n####"
+  },
+  {
+    "question": "soki Lewis azwaka $ 1357 mposo na mposo na boumeli ya pɔsɔ 223 ya eleko ya kobuka mbuma , mbongo boni akozwa soki asali na boumeli ya pɔsɔ 73 ya eleko ya kobuka mbuma ?",
+    "answer": 22090603.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n soki Lewis azwaka $ 1357 mposo na mposo na boumeli ya pɔsɔ 223 ya eleko ya kobuka mbuma , mbongo boni akozwa soki asali na boumeli ya pɔsɔ 73 ya eleko ya kobuka mbuma ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "98861.0",
+    "output": "Let's break down the problem:\n\n* **Lewis earns $1357 per week.** This means he makes $1357 every 7 days.\n* **He works for 223 weeks.** This is the total number of weeks he worked.\n* **We need to find out how much he earns in 73 weeks.** This is the new number of weeks we're interested in.\n\n**Here's how to solve it:**\n\n1. **Calculate Lewis's total earnings for 223 weeks:** \n   $1357/week * 223 weeks = $303,941\n\n2. **Calculate his weekly earnings:**\n   $1357/week\n\n3. **Calculate his earnings for 73 weeks:**\n   $1357/week * 73 weeks = $98,861\n\n\n**Answer:** Lewis will earn $98,861 if he works for 73 weeks. \nThe answer is: 98861"
+  },
+  {
+    "question": "Lewis azwaka $ 368 mposo na mposo na boumeli ya mposo 1359 ya kobuka mbuma soki asengeli kofuta $ 388 ya lifuti mposo na mposo mbongo boni akofuta lokola lifuti na eleko ya kobuka mbuma ?",
+    "answer": 527292.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis azwaka $ 368 mposo na mposo na boumeli ya mposo 1359 ya kobuka mbuma soki asengeli kofuta $ 388 ya lifuti mposo na mposo mbongo boni akofuta lokola lifuti na eleko ya kobuka mbuma ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "528912.0",
+    "output": "Let's break down the problem:\n\n* **Lewis earns $368 per week.** This is his income.\n* **He works for 1359 weeks.** This is the total number of weeks he works.\n* **He has to pay $388 per week.** This is his weekly expense.\n\nTo find out how much he pays in total as expenses during his working period, we need to multiply his weekly expense by the total number of weeks he works:\n\n$388/week * 1359 weeks = $528,912\n\n\n**Answer:** Lewis will pay a total of $528,912 as expenses during his working period. \n"
+  },
+  {
+    "question": "Lewis azwaka dolare 2 na pɔsɔ na boumeli ya eleko ya kobuka mbuma . Soki azwi dolare 178 na pɔsɔ , eleko ya kobuka mbuma eumelaki pɔsɔ boni ?",
+    "answer": 89.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis azwaka dolare 2 na pɔsɔ na boumeli ya eleko ya kobuka mbuma . Soki azwi dolare 178 na pɔsɔ , eleko ya kobuka mbuma eumelaki pɔsɔ boni ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "89.0",
+    "output": "Let's break down the problem:\n\n* **Lewis earns $2 per week during the harvest season.** This means he makes $2 every week.\n* **He earned $178 in total.**  We need to find out how many weeks this represents.\n\nTo find the number of weeks, we divide the total earnings by the weekly earnings:\n\n$178 / $2 = 89 weeks\n\n**Answer:** The harvest season lasted for 89 weeks. \nThe answer is: 89"
+  },
+  {
+    "question": "tosali commande ya 9 pizzas. pizza moko ezali na biteni 10 . soki tozali bato mibale boni biteni ya pizza moko na moko na biso akozwa soki bakaboli yango ndenge moko ?",
+    "answer": 45.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n tosali commande ya 9 pizzas. pizza moko ezali na biteni 10 . soki tozali bato mibale boni biteni ya pizza moko na moko na biso akozwa soki bakaboli yango ndenge moko ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "45.0",
+    "output": "Let's break down the problem:\n\n* **9 pizzas:** This means we have 9 pizzas in total.\n* **10 slices per pizza:** Each pizza has 10 slices.\n* **2 people:** There are 2 people sharing the pizzas.\n\nTo find out how many slices each person gets, we need to:\n\n1. **Calculate the total number of slices:** 9 pizzas * 10 slices/pizza = 90 slices\n2. **Divide the total slices by the number of people:** 90 slices / 2 people = 45 slices/person\n\n**Answer:** Each person will get 45 slices of pizza if they share them equally. \n\n\nThe answer is: 45 \nThe answer is: 45"
+  },
+  {
+    "question": "Paige azalaki kosalisa mama na ye kolona bafololo mpe bango mibale balonaki mwa mbuma. batyaki mbuma 10 na nzete moko ya fololo. soki ezali na mbuma 45 boni balonaki ?",
+    "answer": 450.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige azalaki kosalisa mama na ye kolona bafololo mpe bango mibale balonaki mwa mbuma. batyaki mbuma 10 na nzete moko ya fololo. soki ezali na mbuma 45 boni balonaki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mother planted flowers together.**\n* **They planted 10 flowers in one pot.**\n* **They planted a total of 45 flowers.**\n\nTo find out how many pots they planted, we can divide the total number of flowers by the number of flowers in each pot:\n\n45 flowers / 10 flowers per pot = 4.5 pots\n\nSince we can't have half a pot, this means they planted **4** pots of flowers. \n\n\nThe answer is: 4 \nThe local number of pots is 4. \n"
+  },
+  {
+    "question": "Paige azalaki kosalisa mama na ye kolona bafololo mpe bango mibale balonaki mbuma 45 na biteni 9 ya fololo . soki batyaki mbuma ndenge moko na biteni ya fololo mokomoko mbuma boni balonaki na biteni ya fololo mokomoko ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige azalaki kosalisa mama na ye kolona bafololo mpe bango mibale balonaki mbuma 45 na biteni 9 ya fololo . soki batyaki mbuma ndenge moko na biteni ya fololo mokomoko mbuma boni balonaki na biteni ya fololo mokomoko ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mom planted 45 flowers in 9 rows.**  This means we need to find out how many flowers were planted in each row.\n\n* **To find the number of flowers per row, we divide the total number of flowers by the number of rows.**\n\nSo, the calculation is: 45 flowers / 9 rows = 5 flowers per row.\n\n\n**Answer:** Paige and her mom planted 5 flowers in each row. \nThe answer is: 5 \n"
+  },
+  {
+    "question": "Paige azalaki kosalisa mama na ye kolona bafololo mpe bango mibale balonaki mbuma 55 . Batyaki mbuma 15 na nzete mokomoko mpe kaka mbuma 60 nde ebotaki bafololo na nzete mokomoko .",
+    "answer": 220.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige azalaki kosalisa mama na ye kolona bafololo mpe bango mibale balonaki mbuma 55 . Batyaki mbuma 15 na nzete mokomoko mpe kaka mbuma 60 nde ebotaki bafololo na nzete mokomoko . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mother planted 55 flowers.**  This is our starting point.\n* **They planted 15 flowers in each pot.** This tells us how many flowers were in each group.\n* **Only 60 flowers bloomed in each pot.** This means some flowers didn't bloom.\n\nTo figure out how many flowers didn't bloom, we need to:\n\n1. **Calculate the total number of flowers that should have bloomed:** 15 flowers per pot * the number of pots = total flowers expected to bloom.\n2. **Subtract the number of flowers that bloomed from the total number of flowers expected to bloom:** This will give us the number of flowers that didn't bloom. \n\n\nLet me know if you want to try solving for the number of pots or the number of flowers that didn't bloom! \n"
+  },
+  {
+    "question": "Paige azalaki kosalisa mama na ye kolona bafololo mpe batyaki mbuma 10 na nzete mokomoko ya bafololo . Soki balonaki mbuma 60 na mobimba , bazalaki na bafololo boni ?",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige azalaki kosalisa mama na ye kolona bafololo mpe batyaki mbuma 10 na nzete mokomoko ya bafololo . Soki balonaki mbuma 60 na mobimba , bazalaki na bafololo boni ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mom planted 10 seeds in each flower pot.**\n* **They planted a total of 60 seeds.**\n\nTo find out how many flower pots they planted, we can divide the total number of seeds by the number of seeds per pot:\n\n60 seeds / 10 seeds per pot = 6 flower pots\n\n**Answer:** They planted 6 flower pots. \nThe answer is: 6"
+  },
+  {
+    "question": "Paige azalaki kosalisa mama na ye kolona bafololo na biteni 8 ya fololo . Batelaki mbuma 32 na mobimba . Soki batyaki mbuma ndenge moko na biteni ya fololo mokomoko boni ya mbuma balonaki na biteni ya fololo mokomoko ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige azalaki kosalisa mama na ye kolona bafololo na biteni 8 ya fololo . Batelaki mbuma 32 na mobimba . Soki batyaki mbuma ndenge moko na biteni ya fololo mokomoko boni ya mbuma balonaki na biteni ya fololo mokomoko ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mom planted flowers in 8 rows.**  This means they divided the flowers into 8 equal groups.\n* **They harvested a total of 32 flowers.** This is the total number of flowers they got from all the rows.\n* **We want to find out how many flowers they planted in each row.**\n\nTo find this, we need to divide the total number of flowers harvested by the number of rows:\n\n32 flowers / 8 rows = 4 flowers per row\n\n\n**Answer:** They planted 4 flowers in each row. \nThe answer is 4. \n"
+  },
+  {
+    "question": "Frank azalaki kotanga buku na ye ya bolingo . Atángaki nkasa 22 na mokolo mpe ezwaki ye mikolo 569 mpo na kosilisa buku yango .",
+    "answer": 12518.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotanga buku na ye ya bolingo . Atángaki nkasa 22 na mokolo mpe ezwaki ye mikolo 569 mpo na kosilisa buku yango . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12518.0",
+    "output": "Let's break down the problem:\n\n* **Frank read 22 pages per day.** This means he reads 22 pages every day.\n* **It took him 569 days to finish the book.** This means he read for 569 days straight.\n\nTo find the total number of pages in the book, we need to multiply the number of pages he read per day by the number of days he read:\n\n22 pages/day * 569 days = 12518 pages\n\n**Therefore, the book has 12518 pages.** \n\n\nThe answer is: 12518"
+  },
+  {
+    "question": "Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na nkasa 612 oyo ekabolamaki na biteni 24 . Frank asalaki mikolo 6 mpo na kosilisa buku yango .",
+    "answer": 102.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na nkasa 612 oyo ekabolamaki na biteni 24 . Frank asalaki mikolo 6 mpo na kosilisa buku yango . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "102.0",
+    "output": "Let's break down the problem:\n\n* **Frank read a book he really liked.**  \n* **The book had 612 pages.**\n* **The book was divided into 24 chapters.**\n* **Frank took 6 days to finish the book.**\n\nWe need to figure out how many pages Frank read each day. \n\nHere's how to solve it:\n\n1. **Divide the total number of pages by the number of days:** 612 pages / 6 days = 102 pages per day\n\n**Answer:** Frank read 102 pages each day. \n\n\nThe answer is: 102"
+  },
+  {
+    "question": "Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na nkasa 193 oyo ekabolamaki na biteni 15 . Frank asalaki mikolo 660 mpo na kosilisa buku yango .",
+    "answer": 44.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na nkasa 193 oyo ekabolamaki na biteni 15 . Frank asalaki mikolo 660 mpo na kosilisa buku yango . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "660.0",
+    "output": "Let's break down the problem:\n\n* **Frank read a book he really liked.**  \n* **The book had 193 pages divided into 15 chapters.**\n* **Frank took 660 days to finish the book.**\n\nWe need to figure out something about Frank's reading.  To do that, we need to know what the question is asking. \n\nFor example, does the question want to know:\n\n* **How many pages did Frank read per day?**\n* **How many chapters did Frank read per day?**\n* **How long did it take Frank to read one chapter?**\n\n\nLet me know what the question is, and I can help you solve it! \n"
+  },
+  {
+    "question": "Frank azalaki kotanga babuku mosusu . Buku moko na moko ezalaki na nkasa 66 mpe ezwaki Frank mikolo 12 mpo na kosilisa buku moko na moko . Soki ezwaki ye mikolo 492 mpo na kosilisa babuku nyonso boni atángaki ?",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotanga babuku mosusu . Buku moko na moko ezalaki na nkasa 66 mpe ezwaki Frank mikolo 12 mpo na kosilisa buku moko na moko . Soki ezwaki ye mikolo 492 mpo na kosilisa babuku nyonso boni atángaki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "41.0",
+    "output": "Let's break down the problem:\n\n* **Each book has 66 pages.**\n* **It takes Frank 12 days to finish one book.**\n* **It takes him 492 days to finish all the books.**\n\nTo find out how many books Frank read, we can use the following formula:\n\n**Number of books = Total days / Days per book**\n\n**Number of books = 492 days / 12 days/book = 41 books**\n\n\n#### 41 \nThe answer is: 41"
+  },
+  {
+    "question": "Frank azalaki kotánga buku oyo azalaki kolinga mingi . Esɛngaki ye mikolo 16 mpo na kosilisa buku yango . Soki buku yango ezalaki na nkasa 112 , azalaki kotánga nkasa boni na mokolo moko ?",
+    "answer": 7.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotánga buku oyo azalaki kolinga mingi . Esɛngaki ye mikolo 16 mpo na kosilisa buku yango . Soki buku yango ezalaki na nkasa 112 , azalaki kotánga nkasa boni na mokolo moko ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "Let's break down the problem:\n\n* **Frank read a book for 16 days.**\n* **The book has 112 pages.**\n* **We need to find out how many pages Frank read per day.**\n\nTo find the number of pages read per day, we divide the total number of pages by the number of days:\n\n112 pages / 16 days = 7 pages per day\n\n**Answer:** Frank read 7 pages per day. \nThe answer is: 7"
+  },
+  {
+    "question": "Frank azalaki kotanga buku na ye ya bolingo . Atángaki nkasa 8 na mokolo moko . Soki buku yango ezalaki na nkasa 576 , esɛngaki ye mikolo boni mpo na kosilisa buku yango ?",
+    "answer": 72.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotanga buku na ye ya bolingo . Atángaki nkasa 8 na mokolo moko . Soki buku yango ezalaki na nkasa 576 , esɛngaki ye mikolo boni mpo na kosilisa buku yango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "72.0",
+    "output": "Let's break down the problem:\n\n* **Frank reads 8 pages a day.** This means he reads 8 pages every day.\n* **The book has 576 pages.** This is the total number of pages in the book.\n* **We need to find out how many days it will take him to finish the book.**\n\nTo find the answer, we can divide the total number of pages by the number of pages he reads each day:\n\n576 pages / 8 pages/day = 72 days\n\n**Answer:** It will take Frank 72 days to finish the book. \nThe answer is: 72 \nThe answer is: 72"
+  },
+  {
+    "question": "Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na mikapo 41 oyo mokomoko ezalaki na nkasa 450 . Frank asalaki mikolo 30 mpo na kosilisa buku yango .",
+    "answer": 15.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na mikapo 41 oyo mokomoko ezalaki na nkasa 450 . Frank asalaki mikolo 30 mpo na kosilisa buku yango . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "18450.0",
+    "output": "Let's break down the problem:\n\n* **Frank read a book he really liked.**  \n* **The book had 41 chapters.**\n* **Each chapter had 450 pages.**\n* **Frank took 30 days to finish the book.**\n\nTo find the total number of pages in the book, we multiply the number of chapters by the number of pages per chapter: 41 chapters * 450 pages/chapter = 18450 pages.\n\n**Answer:** The book had a total of 18450 pages. \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na mikapo misato oyo mokomoko ezalaki na nkasa 594 . Esɛngaki Frank mikolo 607 mpo na kosilisa buku yango .",
+    "answer": 198.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na mikapo misato oyo mokomoko ezalaki na nkasa 594 . Esɛngaki Frank mikolo 607 mpo na kosilisa buku yango . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1782.0",
+    "output": "Let's break down the problem:\n\n* **Frank read a book he really liked.** \n* **The book had three chapters.**\n* **Each chapter had 594 pages.**\n* **It took Frank 607 days to finish the book.**\n\nTo find the total number of pages in the book, we can multiply the number of chapters by the number of pages per chapter: 3 chapters * 594 pages/chapter = 1782 pages.\n\n**Answer:** The book had a total of 1782 pages. \n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na mikapo mibale oyo mokomoko ezalaki na nkasa 405 . Frank asalaki mikolo 664 mpo na kosilisa buku yango .",
+    "answer": 332.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank azalaki kotánga buku oyo azalaki kolinga mingi . Buku yango ezalaki na mikapo mibale oyo mokomoko ezalaki na nkasa 405 . Frank asalaki mikolo 664 mpo na kosilisa buku yango . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.22",
+    "output": "Let's break down the problem:\n\n* **Frank read a book he really liked.**  \n* **The book had two volumes.**\n* **Each volume had 405 pages.**\n* **Frank took 664 days to finish the book.**\n\nTo find out how many pages Frank read per day, we need to do the following:\n\n1. **Calculate the total number of pages:** 2 volumes * 405 pages/volume = 810 pages\n2. **Divide the total number of pages by the number of days:** 810 pages / 664 days = 1.22 pages/day (approximately)\n\n\nThe answer is: Frank read approximately 1.22 pages per day. \n"
+  },
+  {
+    "question": "ozali na 104 dollars. ba packs boni ya ba DVD okoki kosomba soki paque moko ezali na motuya ya 26 dollars ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ozali na 104 dollars. ba packs boni ya ba DVD okoki kosomba soki paque moko ezali na motuya ya 26 dollars ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's figure this out!\n\nTo find out how many packs of DVDs you can buy, we need to divide the total amount of money you have by the price of each pack.\n\n* **Total money:** 104 dollars\n* **Price per pack:** 26 dollars\n\n**Calculation:** 104 dollars / 26 dollars/pack = 4 packs\n\n**Answer:** You can buy 4 packs of DVDs. \nThe answer is: 4"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 317 bayaki kotala Buckingham Palace mokolo wana . Soki ezalaki na bato 295 mokolo ya liboso boni ya bato bayaki kotala Buckingham Palace mokolo wana koleka mokolo ya liboso ?",
+    "answer": 22.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 317 bayaki kotala Buckingham Palace mokolo wana . Soki ezalaki na bato 295 mokolo ya liboso boni ya bato bayaki kotala Buckingham Palace mokolo wana koleka mokolo ya liboso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The question is asking how many more people visited Buckingham Palace on the second day compared to the first day.\n\n* **Information:**\n    * On the second day, 317 people visited Buckingham Palace.\n    * On the first day, 295 people visited Buckingham Palace.\n\n* **Calculation:** To find the difference, we subtract the number of visitors on the first day from the number of visitors on the second day: 317 - 295 = 22\n\n* **Answer:** 22 more people visited Buckingham Palace on the second day compared to the first day. \n\n\nThe answer is 22. \nThe local language used in the question is Lingala. \n"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 703 bayaki kotala Buckingham Palace mokolo moko liboso . Soki bato 246 bayaki kotala yango mokolo wana , bato boni bayaki kotala Buckingham Palace na mikolo 25 oyo elandaki ?",
+    "answer": 949.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 703 bayaki kotala Buckingham Palace mokolo moko liboso . Soki bato 246 bayaki kotala yango mokolo wana , bato boni bayaki kotala Buckingham Palace na mikolo 25 oyo elandaki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "11425.0",
+    "output": "Let's break down the problem:\n\n* **Day 1:** 703 people visited Buckingham Palace.\n* **Day 2:** 246 people visited Buckingham Palace.\n* **We need to find:** The total number of people who visited Buckingham Palace in the next 25 days.\n\nTo solve this, we need to find the difference in the number of visitors between the two days and then multiply that difference by 25.\n\nHere's the calculation:\n\n* **Difference in visitors:** 703 - 246 = 457 people\n* **Total visitors in 25 days:** 457 * 25 = 11425 people\n\n\n**Answer:** 11425 people visited Buckingham Palace in the next 25 days. \nThe answer is: 11425 \nThe web page is translated from Lingala to English. \n"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 100 bayaki kotala Buckingham Palace mokolo moko liboso . Soki bato 666 bayaki kotala Buckingham Palace mokolo wana , bato boni bayaki kotala yango mokolo wana koleka mokolo oyo ezalaki liboso ?",
+    "answer": 566.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 100 bayaki kotala Buckingham Palace mokolo moko liboso . Soki bato 666 bayaki kotala Buckingham Palace mokolo wana , bato boni bayaki kotala yango mokolo wana koleka mokolo oyo ezalaki liboso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "566.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The question is asking how many more people visited Buckingham Palace today compared to yesterday. \n* **Yesterday's Visitors:** 100 people visited Buckingham Palace yesterday.\n* **Today's Visitors:** 666 people visited Buckingham Palace today.\n\nTo find the difference, we subtract yesterday's visitors from today's visitors:\n\n666 - 100 = 566\n\n**Answer:** 566 more people visited Buckingham Palace today compared to yesterday. \n\n\nLet me know if you have any other questions! \nThe answer is: 566"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 132 bayaki kotala Buckingham Palace mokolo wana . Soki bato 406 bayaki kotala Buckingham Palace na mikolo 327 oyo eleki , bato boni bayaki kotala Buckingham Palace na mokolo oyo ezalaki liboso ?",
+    "answer": 274.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 132 bayaki kotala Buckingham Palace mokolo wana . Soki bato 406 bayaki kotala Buckingham Palace na mikolo 327 oyo eleki , bato boni bayaki kotala Buckingham Palace na mokolo oyo ezalaki liboso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "132.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * 132 people visited Buckingham Palace on a particular day.\n    * 406 people visited Buckingham Palace in the previous 327 days.\n\n* **We want to find:**\n    * The number of people who visited Buckingham Palace on the day before the one with 132 visitors.\n\n**To solve this, we can use the following logic:**\n\n1. **Calculate the average number of visitors per day:** Divide the total number of visitors (406) by the number of days (327): 406 / 327 = approximately 1.24 visitors per day.\n\n2. **Estimate the number of visitors on the day before:** Since the average is about 1.24 visitors per day, we can estimate that the day before the one with 132 visitors had a similar number of visitors.\n\n**Therefore, we can estimate that approximately 1-2 people visited Buckingham Palace on the day before the one with 132 visitors.** \n\n\nIt's important to note that this is just an estimate because we are dealing with averages and not exact numbers. \nThe actual number of visitors on the previous day could be higher or lower. \n"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 45 bayaki kotala Buckingham Palace mokolo moko liboso . Soki bato 829 bayaki kotala Buckingham Palace na mikolo 85 oyo eleki , bato boni bayaki kotala Buckingham Palace mokolo wana ?",
+    "answer": 784.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 45 bayaki kotala Buckingham Palace mokolo moko liboso . Soki bato 829 bayaki kotala Buckingham Palace na mikolo 85 oyo eleki , bato boni bayaki kotala Buckingham Palace mokolo wana ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "45.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * 45 people visited Buckingham Palace on one day.\n    * 829 people visited Buckingham Palace in 85 days.\n\n* **We want to find:**\n    * How many people visited Buckingham Palace on that day.\n\nTo find the answer, we can use the following steps:\n\n1. **Calculate the average number of visitors per day:** Divide the total number of visitors (829) by the number of days (85): 829 / 85 = 9.76 (approximately).\n\n2. **Round the average to the nearest whole number:** Since we can't have a fraction of a person, round 9.76 to 10.\n\n3. **Therefore, on average, 10 people visited Buckingham Palace each day.**\n\n\nThe problem states that 45 people visited on one specific day.  This is more than the average, so the answer is 45. \nThe answer is: 45"
+  },
+  {
+    "question": "nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . ezalaki na bilili 71 na Buckingham Palace . kuna Rachel ayaki koyeba ete bato 557 bayaki kotala Buckingham Palace mokolo wana . soki ezalaki na bato 188 mokolo ya liboso boni bayaki kotala Buckingham Palace na mikolo 57 ?",
+    "answer": 745.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . ezalaki na bilili 71 na Buckingham Palace . kuna Rachel ayaki koyeba ete bato 557 bayaki kotala Buckingham Palace mokolo wana . soki ezalaki na bato 188 mokolo ya liboso boni bayaki kotala Buckingham Palace na mikolo 57 ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "557.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There were 71 paintings in Buckingham Palace.\n    * Rachel found out that 557 people visited Buckingham Palace that day.\n    * On the first day, 188 people visited Buckingham Palace.\n    * We need to find out how many people visited Buckingham Palace over 57 days.\n\n* **To solve this, we need to figure out the average number of visitors per day.**\n\n* **We can do this by dividing the total number of visitors by the number of days:** 557 visitors / 57 days = 9.77 visitors per day (approximately).\n\n* **Now we can multiply the average number of visitors per day by the number of days to find the total number of visitors over 57 days:** 9.77 visitors per day * 57 days = 557 visitors.\n\n\n**Therefore, approximately 557 people visited Buckingham Palace over 57 days.** \nThe answer is 557. \nThe"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 512 bayaki kotala Buckingham Palace mokolo wana . Soki ezalaki na bato 471 mokolo ya liboso mpe bato 808 mokolo ya liboso , bato boni bayaki kotala Buckingham Palace na mikolo 89 oyo eleki ?",
+    "answer": 1791.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 512 bayaki kotala Buckingham Palace mokolo wana . Soki ezalaki na bato 471 mokolo ya liboso mpe bato 808 mokolo ya liboso , bato boni bayaki kotala Buckingham Palace na mikolo 89 oyo eleki ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "89.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Understand the information given:**\n\n   * On a particular day, 512 people visited Buckingham Palace.\n   * On the first day, 471 people visited.\n   * On the second day, 808 people visited.\n\n2. **Identify what we need to find:**\n\n   * We need to find the total number of people who visited Buckingham Palace in the last 89 days.\n\n3. **Determine the relevant information:**\n\n   * We only have information about the number of visitors on two specific days (the first and second day). \n   * We don't have information about the number of visitors on the other 87 days.\n\n4. **Analyze the problem:**\n\n   * We cannot determine the total number of visitors in the last 89 days based on the information given. \n\n\n**Conclusion:**\n\nWe need more information about the number of visitors on the other 87 days to calculate the total number of visitors in the last 89 days. \nThe answer is: We cannot determine the total number of visitors. \nThe information given is insufficient. \n"
+  },
+  {
+    "question": "Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 705 bayaki kotala Buckingham Palace mokolo wana . Soki bato 191 bayaki mokolo wana mpe 457 bayaki mokolo wana , motángo ya bato oyo bayaki kotala Buckingham Palace mokolo wana ezalaki boni koleka oyo ya mikolo 245 oyo ezalaki liboso ?",
+    "answer": 57.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nsima ya kolya bilei ya malamu bakendaki kotala Buckingham Palace . Kuna Rachel ayaki koyeba ete bato 705 bayaki kotala Buckingham Palace mokolo wana . Soki bato 191 bayaki mokolo wana mpe 457 bayaki mokolo wana , motángo ya bato oyo bayaki kotala Buckingham Palace mokolo wana ezalaki boni koleka oyo ya mikolo 245 oyo ezalaki liboso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "57.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Understand the question:** The question asks us to find the difference in the number of visitors to Buckingham Palace on a particular day compared to a day 245 days earlier.\n\n2. **Identify the given information:**\n    * On the particular day, 705 people visited Buckingham Palace.\n    * On the day 245 days earlier, 191 people visited Buckingham Palace.\n    * On the day 245 days earlier, 457 people visited Buckingham Palace.\n\n3. **Calculate the total number of visitors on the day 245 days earlier:** 191 + 457 = 648\n\n4. **Find the difference:** 705 - 648 = 57\n\n5. **Answer:** The difference in the number of visitors to Buckingham Palace on the particular day compared to the day 245 days earlier is 57. \n\n\nThe answer is: 57 \nThe question is in Lingala, a language spoken in the Democratic Republic of Congo. \n"
+  },
+  {
+    "question": "Na eleko ya eleko ya molunge bana 202958 ya comté ya Lawrence bakendeke na camp mpe bana mosusu 777622 batikalaka na ndako. bana boni batikalaka na ndako na bokokanisi na baoyo bakendaka na camp ?",
+    "answer": 574664.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Na eleko ya eleko ya molunge bana 202958 ya comté ya Lawrence bakendeke na camp mpe bana mosusu 777622 batikalaka na ndako. bana boni batikalaka na ndako na bokokanisi na baoyo bakendaka na camp ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "574664.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * 202958 children went to camp.\n    * 777622 children stayed home.\n\n* **We want to find:**\n    * The difference between the number of children who stayed home and the number who went to camp.\n\n* **To find the difference, we subtract:**\n\n777622 (children who stayed home) - 202958 (children who went to camp) = 574664\n\n**Answer:** 574664 more children stayed home than went to camp. \n"
+  },
+  {
+    "question": "jessie azalaki na kilo 71 . nsima ya kobanda kotambola mikolo nyonso , abungisaki kilo 20 . kilo boni azali na yango sikawa ?",
+    "answer": 51.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n jessie azalaki na kilo 71 . nsima ya kobanda kotambola mikolo nyonso , abungisaki kilo 20 . kilo boni azali na yango sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "51.0",
+    "output": "Let's break down the problem:\n\n* **Jessie started at 71 kilograms.**\n* **She lost 20 kilograms.**\n\nTo find her current weight, we need to subtract the weight she lost from her starting weight:\n\n71 kilograms - 20 kilograms = 51 kilograms\n\n**Answer:** Jessie now weighs 51 kilograms. \nThe French translation is: Jessie pèse maintenant 51 kilogrammes. \n\n\nLet me know if you have any other problems you'd like to solve! \n"
+  },
+  {
+    "question": "bato bazalaki 12 na bus . na esika ya sima bato 4 mosusu bakotaki na bus . bus moko ekoki ko zala na bato koleka 36 te . bato boni bazali na bus sikawa ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n bato bazalaki 12 na bus . na esika ya sima bato 4 mosusu bakotaki na bus . bus moko ekoki ko zala na bato koleka 36 te . bato boni bazali na bus sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 12 people on the bus.\n* **More people:** 4 more people got on the bus.\n* **Total people:** 12 + 4 = 16 people are now on the bus.\n* **Maximum capacity:** The bus can hold a maximum of 36 people.\n\n**Answer:** There are now 16 people on the bus. \n"
+  },
+  {
+    "question": "na esika ya kokima bato 13 mosusu bakotaki na bisi. na ebandeli bato bazalaki 4 na bisi. bato boni bazali na bisi sikawa ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n na esika ya kokima bato 13 mosusu bakotaki na bisi. na ebandeli bato bazalaki 4 na bisi. bato boni bazali na bisi sikawa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 4 people on the bus.\n* **More people got on:** 13 more people got on the bus.\n* **Total:** To find the total number of people, we need to add the starting number to the number who got on.\n\n**Calculation:** 4 + 13 = 17\n\n**Answer:** There are now 17 people on the bus. \nThe answer is 17. \n"
+  },
+  {
+    "question": "Soki libulu yango ezali na bozindo ya mɛtrɛ 919 mpe basengeli kosala mobembo ya mɛtrɛ 1307 ntaka boni ezali kino na nsuka ya libulu yango ?",
+    "answer": 2226.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Soki libulu yango ezali na bozindo ya mɛtrɛ 919 mpe basengeli kosala mobembo ya mɛtrɛ 1307 ntaka boni ezali kino na nsuka ya libulu yango ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "388.0",
+    "output": "Let's break down the problem:\n\n* **Soki libulu yango ezali na bozindo ya mɛtrɛ 919:** This means the well has a depth of 919 meters.\n* **mpe basengeli kosala mobembo ya mɛtrɛ 1307 ntaka boni ezali kino na nsuka ya libulu yango?:** This means they need to travel a distance of 1307 meters to reach the end of the well.\n\nTo find the distance to the end of the well, we need to subtract the depth of the well from the total distance they need to travel.\n\nDistance to the end of the well = Total distance - Depth of the well\n\nDistance to the end of the well = 1307 meters - 919 meters\n\nDistance to the end of the well = 388 meters\n\n\n**Therefore, the distance to the end of the well is 388 meters.** \nThe answer is: 388"
+  },
+  {
+    "question": "eteyelo ezali na ba kelasi 304 mpe kelasi moko na moko ezali na bayekoli 75 bayekoli boni bazalaki wana ?",
+    "answer": 22800.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n eteyelo ezali na ba kelasi 304 mpe kelasi moko na moko ezali na bayekoli 75 bayekoli boni bazalaki wana ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22800.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Translate the question:** The question is asking \"If a school has 304 classes and each class has 75 students, how many students are there in total?\"\n\n* **Multiply to find the total:** To find the total number of students, we need to multiply the number of classes by the number of students in each class.\n\n* **Calculation:** 304 classes * 75 students/class = 22,800 students\n\n* **Answer:** There are a total of 22,800 students in the school. \n\n\n**Answer:** 22,800 \n"
+  }
+]

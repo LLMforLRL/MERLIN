@@ -1,0 +1,9 @@
+[
+  {
+    "question": "kwisikolo kukho amantombazana angama-308 namakhwenkwe angama-318 kukho nootitshala abangama-36 bangaphi abafundi abakhoyo kweso sikolo ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kwisikolo kukho amantombazana angama-308 namakhwenkwe angama-318 kukho nootitshala abangama-36 bangaphi abafundi abakhoyo kweso sikolo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "662.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Step 1: Find the total number of girls and boys.** \n   308 girls + 318 boys = 626 students\n\n* **Step 2: Add the number of teachers to the total number of students.**\n   626 students + 36 teachers = 662 students\n\n\n**Answer:** There are a total of 662 students in the school. \n"
+  }
+]

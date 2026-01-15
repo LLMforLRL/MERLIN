@@ -1,0 +1,471 @@
+[
+  {
+    "question": "Alaan baalota 3 fi kubbaa 20 kan fide yoo ta ' u , Jeek immoo baalota 5 fi kubbaa 59 paarkichaaf fideera .",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Alaan baalota 3 fi kubbaa 20 kan fide yoo ta ' u , Jeek immoo baalota 5 fi kubbaa 59 paarkichaaf fideera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "59.0",
+    "output": "Let's break down the problem:\n\n* **Alan:** He has 3 bales and 20 sacks of hay.\n* **Jake:** He has 5 bales and 59 sacks of hay.\n\nTo compare their hay, we need to figure out how much hay each person has in total.  \n\nWe can do this by:\n\n1. **Calculating the total hay for Alan:** 3 bales * (amount of hay per bale) + 20 sacks * (amount of hay per sack)\n2. **Calculating the total hay for Jake:** 5 bales * (amount of hay per bale) + 59 sacks * (amount of hay per sack)\n\n**We need to know how much hay is in each bale and each sack to complete the calculations.** \n\nCan you provide that information? \n"
+  },
+  {
+    "question": "Alan fi Jake waliigalaan baaloota 6 paarkii keessa kan fidan yoo ta'e , Jake baaloota meeqa paarkii keessa fidaa ture ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Alan fi Jake waliigalaan baaloota 6 paarkii keessa kan fidan yoo ta'e , Jake baaloota meeqa paarkii keessa fidaa ture ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the problem:\n\n* **Alan and Jake together scored 6 goals.** This means the total number of goals scored by both Alan and Jake is 6.\n* **We need to find out how many goals Jake scored.**\n\nTo find out how many goals Jake scored, we need more information.  We don't know how many goals Alan scored. \n\n**We need more information to solve this problem.** \n"
+  },
+  {
+    "question": "Raayaan guyyaa guyyaan sa'aatii 3 Afaan Ingilizii barachuuf dabarsa , sa'aatii dabalataa immoo Afaan Chaayinaa barachuuf . Yoo inni guyyaa guyyaan sa'aatii 4 Afaan Ingilizii fi Afaan Chaayinaa barachuuf dabarse , Afaan Chaayinaa barachuuf sa'aatii meeqa dabarsa ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Raayaan guyyaa guyyaan sa'aatii 3 Afaan Ingilizii barachuuf dabarsa , sa'aatii dabalataa immoo Afaan Chaayinaa barachuuf . Yoo inni guyyaa guyyaan sa'aatii 4 Afaan Ingilizii fi Afaan Chaayinaa barachuuf dabarse , Afaan Chaayinaa barachuuf sa'aatii meeqa dabarsa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Raayaan spends 3 hours learning English every day.**\n* **He spends an additional hour learning Chinese.**\n* **This means he spends a total of 3 + 1 = 4 hours learning both languages.**\n* **If he spends 4 hours learning both languages, how many hours does he spend learning Chinese?**\n\nSince he spends 1 hour more learning Chinese than English, he spends **1 hour** learning Chinese. \n\n\nThe answer is: **1**\n#### 1\n---\nLet me know if you have any other questions!"
+  },
+  {
+    "question": "Raayaan guyyaa guyyaatti saʼaatii lama Ingiliffa barachuuf saʼaatii shan Chaayinaa barachuuf saʼaatii afur immoo Ispaanishii barachuuf dabarsa .",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Raayaan guyyaa guyyaatti saʼaatii lama Ingiliffa barachuuf saʼaatii shan Chaayinaa barachuuf saʼaatii afur immoo Ispaanishii barachuuf dabarsa . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "0.0",
+    "output": "Please provide me with the task you want me to complete. \n\nThe text you provided seems to be in Amharic and describes how much time Raayaan spends learning different languages each day. \n\nWhat would you like me to do with this information? \n"
+  },
+  {
+    "question": "Raayaan guyyaa torbaaf Ingiliffaa fi Chaayinaa barachaa jira . Guyyaa guyyaatti sa 'aatii afur Ingiliffaa fi sa 'aatii shan Chaayinaa barachuuf dabarsa . Walumaagalatti sa 'aatii meeqa Ingiliffaa fi Chaayinaa barachuuf dabarsa ?",
+    "answer": 63.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Raayaan guyyaa torbaaf Ingiliffaa fi Chaayinaa barachaa jira . Guyyaa guyyaatti sa 'aatii afur Ingiliffaa fi sa 'aatii shan Chaayinaa barachuuf dabarsa . Walumaagalatti sa 'aatii meeqa Ingiliffaa fi Chaayinaa barachuuf dabarsa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "36.0",
+    "output": "Let's break down the problem:\n\n* **Raayaan guyyaa torbaaf Ingiliffaa fi Chaayinaa barachaa jira:** This means Raayaan studies English and Chinese for a total of 4 days.\n* **Guyyaa guyyaatti sa 'aatii afur Ingiliffaa fi sa 'aatii shan Chaayinaa barachuuf dabarsa:** This means he studies English for 4 hours and Chinese for 5 hours each day.\n\nTo find the total number of hours spent studying English and Chinese, we need to multiply the number of days by the number of hours studied each day for each subject.\n\n* **Total hours studying English:** 4 days * 4 hours/day = 16 hours\n* **Total hours studying Chinese:** 4 days * 5 hours/day = 20 hours\n\nFinally, to find the total number of hours spent studying both subjects, we add the hours spent studying each subject.\n\n* **Total hours studying English and Chinese:** 16 hours + 20 hours = 36 hours\n\n**Answer:** Raayaan spends a total of 36 hours studying English and Chinese. \n"
+  },
+  {
+    "question": "kitaabni boqonnaa lama qaba . Boqonnaan inni jalqabaa fuula 48 qaba . Boqonnaan inni lammaffaan fuula 11 qaba . Boqonnaan inni jalqabaa boqonnaa isa lammaffaa caalaa fuula meeqa qaba ?",
+    "answer": 37.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa lama qaba . Boqonnaan inni jalqabaa fuula 48 qaba . Boqonnaan inni lammaffaan fuula 11 qaba . Boqonnaan inni jalqabaa boqonnaa isa lammaffaa caalaa fuula meeqa qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "37.0",
+    "output": "Let's break down the problem:\n\n* **The book has two chapters.**\n* **The first chapter has 48 pages.**\n* **The second chapter has 11 pages.**\n\nTo find out how many more pages the first chapter has than the second chapter, we need to subtract the number of pages in the second chapter from the number of pages in the first chapter.\n\nSo, 48 - 11 = 37\n\n**Answer:** The first chapter has 37 more pages than the second chapter. \n\n\nThe answer is: 37\nThe whole sentence is:  Boqonnaan inni jalqabaa boqonnaa isa lammaffaa caalaa fuula 37 meeqa qaba. \nThe meaning is: The first chapter has 37 more pages than the second chapter. \n"
+  },
+  {
+    "question": "kitaabni boqonnaa lama qaba . Boqonnaan inni jalqabaa fuula 37 dheerata . Boqonnaan inni lammaffaan fuula 80 dheerata . Boqonnaan inni lammaffaan boqonnaa isa duraa caalaa fuula meeqa qaba ?",
+    "answer": 43.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa lama qaba . Boqonnaan inni jalqabaa fuula 37 dheerata . Boqonnaan inni lammaffaan fuula 80 dheerata . Boqonnaan inni lammaffaan boqonnaa isa duraa caalaa fuula meeqa qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "43.0",
+    "output": "Let's break down the problem:\n\n* **The book has two chapters.**\n* **The first chapter is 37 pages long.**\n* **The second chapter is 80 pages long.**\n* **We want to know how many more pages the second chapter has than the first chapter.**\n\nTo find the difference, we subtract the number of pages in the first chapter from the number of pages in the second chapter: 80 - 37 = 43\n\n**Answer:** The second chapter has 43 more pages than the first chapter. \n"
+  },
+  {
+    "question": "kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 66 dheerata . Boqonnaan inni lammaffaan fuula 35 dheerata . Boqonnaan inni sadaffaan fuula 24 dheerata .",
+    "answer": 125.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 66 dheerata . Boqonnaan inni lammaffaan fuula 35 dheerata . Boqonnaan inni sadaffaan fuula 24 dheerata . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "125.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n   - The book has three chapters.\n   - Chapter 1 has 66 pages.\n   - Chapter 2 has 35 pages.\n   - Chapter 3 has 24 pages.\n\n2. **Determine what we need to find:**\n   - We need to find the total number of pages in the book.\n\n3. **Calculate the total number of pages:**\n   - Add the number of pages in each chapter: 66 + 35 + 24 = 125 pages.\n\n\nThe book has a total of **125** pages. \n"
+  },
+  {
+    "question": "kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 91 dheerata . Boqonnaan inni lammaffaan fuula 23 dheerata . Boqonnaan inni sadaffaan immoo fuula 25 dheerata .",
+    "answer": 68.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 91 dheerata . Boqonnaan inni lammaffaan fuula 23 dheerata . Boqonnaan inni sadaffaan immoo fuula 25 dheerata . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "139.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n\n   * The book has three chapters.\n   * Chapter 1 has 91 pages.\n   * Chapter 2 has 23 pages.\n   * Chapter 3 has 25 pages.\n\n2. **Determine what we need to find:**\n\n   * We need to find the total number of pages in the book.\n\n3. **Calculate the total number of pages:**\n\n   * Add the number of pages in each chapter: 91 + 23 + 25 = 139 pages.\n\n\nTherefore, the book has a total of **139** pages. \n"
+  },
+  {
+    "question": "kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 35 dheerata . Boqonnaan inni lammaffaan fuula 18 dheerata . Boqonnaan inni sadaffaan immoo fuula 3 dheerata .",
+    "answer": 15.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 35 dheerata . Boqonnaan inni lammaffaan fuula 18 dheerata . Boqonnaan inni sadaffaan immoo fuula 3 dheerata . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "56.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n   - The book has three chapters.\n   - Chapter 1 has 35 pages.\n   - Chapter 2 has 18 pages.\n   - Chapter 3 has 3 pages.\n\n2. **Determine what we need to find:**\n   - We need to find the total number of pages in the book.\n\n3. **Calculate the total:**\n   - Add the number of pages in each chapter: 35 + 18 + 3 = 56\n\n4. **Answer:**\n   - The book has a total of 56 pages.\n\n\nThe answer is: 56\n"
+  },
+  {
+    "question": "kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 53 dheerata . Boqonnaan inni lammaffaan fuula 75 dheerata . Boqonnaan inni sadaffaan immoo fuula 21 dheerata .",
+    "answer": 32.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa sadii qaba . Boqonnaan inni jalqabaa fuula 53 dheerata . Boqonnaan inni lammaffaan fuula 75 dheerata . Boqonnaan inni sadaffaan immoo fuula 21 dheerata . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "0.0",
+    "output": "Please provide me with the task! \n\nIt looks like you've given me some information about a book with three chapters and their page counts.  \n\nWhat would you like me to do with this information? For example, do you want me to:\n\n* Calculate the total number of pages in the book?\n* Find the longest chapter?\n* Compare the page counts of the chapters?\n\n\nLet me know what you'd like me to do! \n"
+  },
+  {
+    "question": "kitaabni boqonnaa 31 qaba . boqonnaan tokko fuula 61 qaba . kitaabni kun guutummaan isaa fuula meeqa qaba ?",
+    "answer": 1891.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabni boqonnaa 31 qaba . boqonnaan tokko fuula 61 qaba . kitaabni kun guutummaan isaa fuula meeqa qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1891.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** The book has 31 chapters and each chapter has 61 pages. We need to find the total number of pages in the book.\n* **Use multiplication:** To find the total number of pages, we multiply the number of chapters by the number of pages per chapter.\n* **Calculate:** 31 chapters * 61 pages/chapter = 1891 pages\n\n**Answer:** The book has a total of 1891 pages. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti ijoollee durbaa 868 kan jiran yoo ta'u , warri hafan immoo ijoollee dhiiraa dha . yoo ijoollee durbaa 281 caalaa ijoollee dhiiraa ta'an , mana barumsaa sana keessatti barattoonni meeqa jiru ?",
+    "answer": 1455.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti ijoollee durbaa 868 kan jiran yoo ta'u , warri hafan immoo ijoollee dhiiraa dha . yoo ijoollee durbaa 281 caalaa ijoollee dhiiraa ta'an , mana barumsaa sana keessatti barattoonni meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1455.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Girls:** We know there are 868 girls in the school.\n\n2. **Boys:** Since the rest are boys, we need to find the number of boys.\n\n3. **Difference:** We are told that there are 281 more girls than boys.\n\n4. **Finding the number of boys:** To find the number of boys, we can subtract the difference from the number of girls: 868 - 281 = 587 boys.\n\n5. **Total Students:** To find the total number of students, we add the number of girls and boys: 868 + 587 = 1455 students.\n\n\n\n**Answer:** There are 1455 students in the school. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti shamarran 700 yoo ta'an , warri hafan immoo dhiirota. yoo dhiironni shamarran caalaa 142 ta'an, mana barumsaa sana keessatti barattoonni meeqa jiru?",
+    "answer": 1542.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti shamarran 700 yoo ta'an , warri hafan immoo dhiirota. yoo dhiironni shamarran caalaa 142 ta'an, mana barumsaa sana keessatti barattoonni meeqa jiru? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1542.0",
+    "output": "Let's break down the problem:\n\n* **We know:** There are 700 girls in the school.\n* **We also know:** There are 142 more boys than girls.\n\n**To find the total number of students, we need to:**\n\n1. **Find the number of boys:** Add 142 to the number of girls (700 + 142 = 842).\n2. **Add the number of boys and girls:**  Add the number of boys (842) and girls (700) to find the total number of students (842 + 700 = 1542).\n\n\n**Answer:** There are 1542 students in the school. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti ijoollee durbaa 706 fi dhiira 222 jiru . ijoollee durbaa 418 dabalataa mana barumsaa kana keessa galan . amma barattoonni mana barumsaa kana keessa jiran meeqa ?",
+    "answer": 1346.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti ijoollee durbaa 706 fi dhiira 222 jiru . ijoollee durbaa 418 dabalataa mana barumsaa kana keessa galan . amma barattoonni mana barumsaa kana keessa jiran meeqa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1346.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** 706\n* **Add the new girls:** + 418\n* **Total number of girls:** 706 + 418 = 1124\n* **Start with the initial number of boys:** 222\n* **Total number of students:** 1124 (girls) + 222 (boys) = 1346\n\n**Answer:** There are 1346 students in the school. \n\n\nThe answer is: **1346** \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti ijoollee durbaa 902 fi dhiira 811 jiru . ijoollee durbaa 44 dabalataa mana barumsaa kana keessa galan . amma ijoollee durbaa meeqa mana barumsaa kana keessa jiru ?",
+    "answer": 946.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti ijoollee durbaa 902 fi dhiira 811 jiru . ijoollee durbaa 44 dabalataa mana barumsaa kana keessa galan . amma ijoollee durbaa meeqa mana barumsaa kana keessa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "946.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** There were 902 girls.\n* **Add the new girls:** 44 more girls joined the school.\n* **Calculate the total number of girls:** 902 + 44 = 946 girls\n\n**Answer:** There are now 946 girls in the school. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti shamarran 732 fi dhiironni 761 jiru . shamarran 682 fi dhiironni 8 dabalataa mana barumsaa kana keessa seenaniiru . amma shamarran meeqa mana barumsaa kana keessa jiru ?",
+    "answer": 1414.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti shamarran 732 fi dhiironni 761 jiru . shamarran 682 fi dhiironni 8 dabalataa mana barumsaa kana keessa seenaniiru . amma shamarran meeqa mana barumsaa kana keessa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2183.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** 732\n* **Add the new number of girls:** 682\n* **Calculate the total number of girls:** 732 + 682 = 1414\n\n* **Start with the initial number of boys:** 761\n* **Add the new number of boys:** 8\n* **Calculate the total number of boys:** 761 + 8 = 769\n\n* **Add the total number of girls and boys to find the total number of students:** 1414 + 769 = 2183\n\n\n**Answer:** There are now 2183 students in the school. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti ijoollee durbaa 135 fi dhiira 214 jiru . ijoollee durbaa 496 fi dhiira 910 dabalataa mana barumsaa kana keessa seenan . amma ijoollee dhiiraa meeqa mana barumsaa kana keessa jiru ?",
+    "answer": 1124.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti ijoollee durbaa 135 fi dhiira 214 jiru . ijoollee durbaa 496 fi dhiira 910 dabalataa mana barumsaa kana keessa seenan . amma ijoollee dhiiraa meeqa mana barumsaa kana keessa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1124.0",
+    "output": "Let's break down the problem:\n\n* **Start with the initial number of girls:** There were 135 girls.\n* **Add the new girls:** 496 more girls joined the school.\n* **Calculate the total number of girls:** 135 + 496 = 631 girls\n\n* **Start with the initial number of boys:** There were 214 boys.\n* **Add the new boys:** 910 more boys joined the school.\n* **Calculate the total number of boys:** 214 + 910 = 1124 boys\n\n* **Find the total number of boys in the school:** 1124 boys\n\n\nThe answer is: **1124** boys are in the school. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti ijoollee durbaa 308 fi dhiira 318 yoo ta'an barsiisota 36tu jira. mana barumsaa sana keessatti barattoonni meeqa jiru ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti ijoollee durbaa 308 fi dhiira 318 yoo ta'an barsiisota 36tu jira. mana barumsaa sana keessatti barattoonni meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "626.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There are 308 girls in the school.\n    * There are 318 boys in the school.\n    * There are 36 teachers in the school.\n\n* **We want to find:**\n    * The total number of students in the school.\n\n* **How to solve:**\n    * To find the total number of students, we need to add the number of girls and the number of boys.\n\n* **Calculation:**\n    * Total students = Number of girls + Number of boys\n    * Total students = 308 + 318\n    * Total students = 626\n\n\n* **Answer:** There are 626 students in the school. \n \nThe answer is: **626** \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti ijoollee durbaa 315 fi ijoollee dhiiraa 309 yoo ta'an barsiisota 772 ni qabaata .",
+    "answer": 1396.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti ijoollee durbaa 315 fi ijoollee dhiiraa 309 yoo ta'an barsiisota 772 ni qabaata . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the given information:**\n   - There are 315 girls in the school.\n   - There are 309 boys in the school.\n   - There are 772 teachers in the school.\n\n2. **Determine what needs to be found:**\n   - The problem doesn't explicitly state what needs to be found. \n\n3. **Consider possible interpretations:**\n   -  We could calculate the total number of students (girls + boys).\n   -  We could calculate the ratio of students to teachers.\n   -  There might be other calculations depending on the context.\n\n4. **Clarify the question:**\n   - To provide a complete answer, we need to know what specific information is being asked for.\n\n\nPlease provide more context or specify the question you want to answer. \n"
+  },
+  {
+    "question": "Edwaard qarshii 18 qaba ture . 16 baase . Amma Edwaard qarshii meeqa qaba ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Edwaard qarshii 18 qaba ture . 16 baase . Amma Edwaard qarshii meeqa qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "\nLet's break down the problem:\n\n* **Edwaard qarshii 18 qaba ture:** This means Edwaard had 18 dollars.\n* **16 baase:** This means he spent 16 dollars.\n* **Amma Edwaard qarshii meeqa qaba?:** This means how much money does Edwaard have left?\n\nTo find out how much money Edwaard has left, we need to subtract the amount he spent from the amount he had.\n\n18 - 16 = 2\n\n**Answer:** Edwaard has 2 dollars left. \n\n\nThe answer is: 2\nThe answer is: 2"
+  },
+  {
+    "question": "Edwaard kitaabota 2 bitachuuf doolaara 6 baase . Kitaabota lamaan kana hundaaf qarshii wal fakkaataa baase . Amma doolaara 12 qaba .",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Edwaard kitaabota 2 bitachuuf doolaara 6 baase . Kitaabota lamaan kana hundaaf qarshii wal fakkaataa baase . Amma doolaara 12 qaba . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Edwaard wants to buy 2 books and it costs $6.** This means each book costs $6 / 2 = $3.\n* **He has $12.**\n\nTo figure out how many books he can buy, we divide the total money he has by the price of each book: $12 / $3 = 4.\n\n**Answer:** Edwaard can buy 4 books. \n"
+  },
+  {
+    "question": "Edwaard qarshii 17 baase . Achiis hiriyaa isaa irraa qarshii 10 fudhate . Amma qarshii 7 qaba .",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Edwaard qarshii 17 baase . Achiis hiriyaa isaa irraa qarshii 10 fudhate . Amma qarshii 7 qaba . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "Let's break down the problem:\n\n* **Edwaard qarshii 17 baase:** Edwaard had 17 dollars.\n* **Achiis hiriyaa isaa irraa qarshii 10 fudhate:** Achiis took 10 dollars from Edwaard.\n* **Amma qarshii 7 qaba:**  But Achiis has 7 dollars.\n\nNow we need to figure out how much money Edwaard has left. \n\nHere's how to solve it:\n\n1. **Start with Edwaard's initial amount:** Edwaard had 17 dollars.\n2. **Subtract the amount Achiis took:** Achiis took 10 dollars, so subtract 10 from 17: 17 - 10 = 7\n3. **Edwaard's remaining amount:** Edwaard now has 7 dollars. \n\n\nLet me know if you have any other math problems you'd like to solve! \n"
+  },
+  {
+    "question": "Jaak ganama ergaa iimeelii 6 , waaree booda ergaa iimeelii 3 fi galgala ergaa iimeelii 5 fudhateera .",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jaak ganama ergaa iimeelii 6 , waaree booda ergaa iimeelii 3 fi galgala ergaa iimeelii 5 fudhateera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "Let's break down the problem:\n\n* **\"Jaak ganama ergaa iimeelii 6\"**: This means Jack sent 6 emails in the morning.\n* **\"waaree booda ergaa iimeelii 3\"**: This means he sent 3 more emails in the afternoon.\n* **\"fi galgala ergaa iimeelii 5 fudhateera\"**: This means he received 5 emails in the evening.\n\nTo find the total number of emails, we need to add the number of emails sent and received:\n\n6 (morning) + 3 (afternoon) + 5 (evening) = 14\n\n**Therefore, Jack sent and received a total of 14 emails.** \n\n\nLet me know if you have any other problems you'd like to solve!\n"
+  },
+  {
+    "question": "Hojjetaan mana nyaataa tokko maamiltoota 14 qaba ture . Amma maamiltoonni 5 hafan jiru . Ammas maamiltoota meeqa qaba ?",
+    "answer": 9.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Hojjetaan mana nyaataa tokko maamiltoota 14 qaba ture . Amma maamiltoonni 5 hafan jiru . Ammas maamiltoota meeqa qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "9.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of cookies:** The instruction says there were 14 cookies.\n* **Subtract the number of eaten cookies:** 5 cookies were eaten.\n* **Calculate the difference:** 14 - 5 = 9\n\n**Answer:** There are 9 cookies left. \n"
+  },
+  {
+    "question": "Namni nyaataa dhiheessu tokko maamiltoota 13 qaba ture . Erga muraasni achii baʼanii booda maamiltoota haaraa 4 qaba ture . Yoo ammallee maamiltoota 9 qabaate maamiltoonni meeqa hafan ?",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Namni nyaataa dhiheessu tokko maamiltoota 13 qaba ture . Erga muraasni achii baʼanii booda maamiltoota haaraa 4 qaba ture . Yoo ammallee maamiltoota 9 qabaate maamiltoonni meeqa hafan ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "Let's break down the problem:\n\n* **Start:** The restaurant had 13 customers.\n* **New Customers:** 4 more customers came in.\n* **Total:** 13 + 4 = 17 customers are now in the restaurant.\n* **Goal:** We want to know how many customers are still missing to reach 9 customers.\n\n* **Missing Customers:** 9 - 17 = -8\n\nSince the result is negative, it means there are more customers than needed.  \n\n\n#### The restaurant has 8 more customers than needed. \nThe answer is: 8 \n#### \nThe answer is: 8"
+  },
+  {
+    "question": "Pool kitaabota 115 qaba ture . kitaabota 78 gurgurtee garaajitti gurgure . kitaabota meeqa isaa wajjin hafeera ?",
+    "answer": 37.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Pool kitaabota 115 qaba ture . kitaabota 78 gurgurtee garaajitti gurgure . kitaabota meeqa isaa wajjin hafeera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "37.0",
+    "output": "Let's break down the problem:\n\n* **Paul had 115 books.** This is our starting point.\n* **78 books were taken to the garage.**  We need to subtract this number from the original amount.\n\nTo find out how many books Paul has left, we subtract: 115 - 78 = 37\n\n**Answer:** Paul has 37 books left. \n"
+  },
+  {
+    "question": "Daav appiiwwan 19 bilbila isaarratti qaba ture . Appiiwwan 5 ni balleesse . Appiiwwan meeqa bilbila isaarratti hafan ?",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appiiwwan 19 bilbila isaarratti qaba ture . Appiiwwan 5 ni balleesse . Appiiwwan meeqa bilbila isaarratti hafan ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Start with the initial number of apps:** Daav had 19 apps.\n* **Subtract the number of deleted apps:** He deleted 5 apps.\n* **Calculate the difference:** 19 - 5 = 14\n\n**Answer:** Daav has 14 apps left. \n\n\nThe answer is: 14\n"
+  },
+  {
+    "question": "Daav appiiwwan 10 bilbila isaarratti qaba ture . Appiiwwan haaraa 11 dabalee ture . Appiiwwan tokko tokko erga balleessee booda 4 hafeera .",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appiiwwan 10 bilbila isaarratti qaba ture . Appiiwwan haaraa 11 dabalee ture . Appiiwwan tokko tokko erga balleessee booda 4 hafeera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dave had 10 apps on his phone.\n* **Add:** He downloaded 11 new apps.\n* **Delete:** He deleted 4 apps.\n\nTo find the total number of apps Dave has now, we need to add the new apps and subtract the deleted apps from the starting number.\n\nHere's the calculation:\n\n10 (starting apps) + 11 (new apps) - 4 (deleted apps) = 17 apps\n\n\nDave now has **17** apps on his phone. \n"
+  },
+  {
+    "question": "Daav appiiwwan 16 fi faayiloota 77 bilbila isaa irra qaba ture . appiiwwan fi faayiloota tokko tokko erga balleessee booda appiiwwan 5 fi faayiloota 23 hafeera . appiiwwan meeqa balleesse ?",
+    "answer": 11.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appiiwwan 16 fi faayiloota 77 bilbila isaa irra qaba ture . appiiwwan fi faayiloota tokko tokko erga balleessee booda appiiwwan 5 fi faayiloota 23 hafeera . appiiwwan meeqa balleesse ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "11.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dave had 16 apps and 77 files.\n* **Delete:** He deleted some apps and files.\n* **Remaining:** He now has 5 apps and 23 files.\n\nTo find out how many apps he deleted, we need to subtract the number of apps he has now from the number of apps he started with:\n\n16 (starting apps) - 5 (remaining apps) = 11 (deleted apps)\n\n\n**Answer:** Dave deleted 11 apps. \n"
+  },
+  {
+    "question": "Daav appilee 17 fi faayiloota 21 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda appilee 3 fi faayiloota 7 hafeera .",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appilee 17 fi faayiloota 21 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda appilee 3 fi faayiloota 7 hafeera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dav has 17 apples and 21 pears.\n* **Action:** He eats some apples and some pears.\n* **Result:** He has 3 apples and 7 pears left.\n\nTo find out how many apples and pears he ate, we need to subtract the remaining amount from the original amount:\n\n* **Apples:** 17 - 3 = 14 apples eaten\n* **Pears:** 21 - 7 = 14 pears eaten\n\n\nLet me know if you'd like to explore any other calculations or scenarios!"
+  },
+  {
+    "question": "Daav appilee 15 fi faayiloota 24 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda appilee 21 fi faayiloota 4 hafeera . appilee fi faayiloota meeqa bilbila isaa irra hafeera ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appilee 15 fi faayiloota 24 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda appilee 21 fi faayiloota 4 hafeera . appilee fi faayiloota meeqa bilbila isaa irra hafeera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "20.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dave had 15 apples and 24 pears.\n* **Action:** He ate some apples and pears.\n* **Result:** He has 21 apples and 4 pears left.\n\nTo find the total number of apples and pears he ate, we need to subtract the number he has left from the number he started with.\n\n* **Apples:** 15 - 21 = -6. This means he ate more apples than he started with, which isn't possible. \n* **Pears:** 24 - 4 = 20. He ate 20 pears.\n\n\nLet's re-examine the problem. It seems there's an error in the information given. It's impossible to have fewer apples than you started with after eating some. \n"
+  },
+  {
+    "question": "Daav appilee 19 fi faayiloota 18 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda appilee 6 fi faayiloota 15 hafeera . appilee irra faayiloota meeqa irra caala bilbila isaa irra hafeera ?",
+    "answer": 9.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appilee 19 fi faayiloota 18 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda appilee 6 fi faayiloota 15 hafeera . appilee irra faayiloota meeqa irra caala bilbila isaa irra hafeera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10.0",
+    "output": "Let's break down the problem:\n\n* **Start with the total:** Dave had 19 apples and 18 pears.\n* **Subtract the eaten:** He ate 6 apples and 15 pears.\n* **Calculate the remaining:** To find out how many more pears he has than apples, we need to subtract the number of apples he ate from the number of pears he ate.\n\n**Here's the calculation:**\n\n* Pears eaten: 15\n* Apples eaten: 6\n* Pears remaining: 18 - 15 = 3\n* Apples remaining: 19 - 6 = 13\n\n* **Find the difference:**  To find out how many more pears he has than apples, we subtract the number of apples remaining from the number of pears remaining.\n\n3 - 13 = -10\n\n**Answer:** Dave has 10 fewer pears than apples. \n\n\nThe answer is: 10\nThe number of pears is 10 less than the number of apples."
+  },
+  {
+    "question": "Daav bilbila isaarratti appiiwwan 17 qaba ture . Erga appiiwwan tokko tokko itti dabaleen booda 18 hafeera . Appiiwwan hammamii dabaleera ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav bilbila isaarratti appiiwwan 17 qaba ture . Erga appiiwwan tokko tokko itti dabaleen booda 18 hafeera . Appiiwwan hammamii dabaleera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Daav had 17 apples.\n* **Action:** He added some more apples.\n* **Result:** He now has 18 apples.\n\nTo find out how many apples he added, we need to subtract the original number of apples from the current number of apples.\n\n* **Calculation:** 18 - 17 = 1\n\n**Answer:** Daav added 1 apple. \n"
+  },
+  {
+    "question": "Daav bilbila isaarratti faayiloota 59 fi appiiwwan 15 qaba ture . Appiiwwan fi faayiloota tokko tokko erga balleessee booda appiiwwan 12 fi faayiloota 30 qaba ture .",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav bilbila isaarratti faayiloota 59 fi appiiwwan 15 qaba ture . Appiiwwan fi faayiloota tokko tokko erga balleessee booda appiiwwan 12 fi faayiloota 30 qaba ture . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Start:** David had 59 files and 15 apps.\n* **Delete:** He deleted some files and apps.\n* **End:** He now has 12 apps and 30 files.\n\nWe need to figure out how many files and apps he deleted. \n\nHere's how we can do it:\n\n* **Files:**  David started with 59 files and now has 30 files. So he deleted 59 - 30 = 29 files.\n* **Apps:** David started with 15 apps and now has 12 apps. So he deleted 15 - 12 = 3 apps.\n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Daav appilee 24 fi faayiloota 9 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda faayiloota 5 fi appilee 12 hafeera . appilee meeqa caalaa bilbila isaa irra qaba ?",
+    "answer": 7.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appilee 24 fi faayiloota 9 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda faayiloota 5 fi appilee 12 hafeera . appilee meeqa caalaa bilbila isaa irra qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "\nHere's how to solve the problem step-by-step:\n\n1. **Start with the initial number of apples:** Daav had 24 apples.\n\n2. **Subtract the number of apples eaten:** He ate 12 apples, so 24 - 12 = 12 apples left.\n\n3. **Start with the initial number of pears:** Daav had 9 pears.\n\n4. **Subtract the number of pears eaten:** He ate 5 pears, so 9 - 5 = 4 pears left.\n\n5. **Add the number of apples and pears remaining:** Daav has 12 apples + 4 pears = 16 fruits left.\n\n\n**Answer:** Daav has 16 fruits left. \n"
+  },
+  {
+    "question": "Daav appilee 11 fi faayiloota 3 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda , faayiloota 24 fi appilee 2 hafeera . appilee caalaa faayiloota meeqa bilbila isaa irra hafeera ?",
+    "answer": 22.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Daav appilee 11 fi faayiloota 3 bilbila isaa irra qaba ture . appilee fi faayiloota tokko tokko erga balleessee booda , faayiloota 24 fi appilee 2 hafeera . appilee caalaa faayiloota meeqa bilbila isaa irra hafeera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "21.0",
+    "output": "Let's break down the problem:\n\n* **Start:** Dave had 11 apples and 3 pears.\n* **Action:** He ate some apples and pears.\n* **Result:** He has 24 pears and 2 apples left.\n\nTo find out how many apples and pears he ate, we need to subtract the remaining amount from the original amount:\n\n* **Apples:** 11 - 2 = 9 apples\n* **Pears:** 3 - 24 = -21 pears\n\nThis result doesn't make sense because we can't have negative pears.  \n\n**It seems like there's an error in the problem statement.** It's impossible to have fewer pears than you started with after eating some. \n\n\nLet me know if you want to try a different problem! \n"
+  },
+  {
+    "question": "Guyyaan dhalootaa Gween , haadhashee irraa doolaara 8 argatte . Abbaan ishee doolaara 5 dabalataan isheedhaa kenne . Yoo doolaara 4 baaste , qarshii abbaa isheerraa argatte caalaa haadhashee irraa meeqa argatte ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Guyyaan dhalootaa Gween , haadhashee irraa doolaara 8 argatte . Abbaan ishee doolaara 5 dabalataan isheedhaa kenne . Yoo doolaara 4 baaste , qarshii abbaa isheerraa argatte caalaa haadhashee irraa meeqa argatte ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Guyyaan dhalootaa Gween, haadhashee irraa doolaara 8 argatte:** This means that Guyyaan received $8 from her grandmother.\n* **Abbaan ishee doolaara 5 dabalataan isheedhaa kenne:** This means that her father gave her an additional $5.\n* **Yoo doolaara 4 baaste:** This means that she spent $4.\n\nTo find out how much more money her father gave her than her grandmother, we need to calculate the difference.\n\n**Here's the calculation:**\n\n* **Total money from grandmother:** $8\n* **Total money from father:** $5\n* **Total money received:** $8 + $5 = $13\n* **Money spent:** $4\n* **Money remaining:** $13 - $4 = $9\n\nTherefore, her father gave her $5 more than her grandmother.\n\n\nThe answer is: **5**. \n"
+  },
+  {
+    "question": "Guyyaan dhalootaa Gween , haadhashee qarshii 3 kenniteef . Abbaan ishee qarshii 6 dabalataan kenneef . Yoo qarshii 4 baate , qarshii abbaa isheerraa argatte , haadhashee irraa argatte caalaa meeqa argate ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Guyyaan dhalootaa Gween , haadhashee qarshii 3 kenniteef . Abbaan ishee qarshii 6 dabalataan kenneef . Yoo qarshii 4 baate , qarshii abbaa isheerraa argatte , haadhashee irraa argatte caalaa meeqa argate ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Guyyaan dhalootaa Gween:** This means \"Guyyaan received 3 birr.\"\n* **haadhashee qarshii 3 kenniteef:** This means \"Guyyaan received 3 birr.\"\n* **Abbaan ishee qarshii 6 dabalataan kenneef:** This means \"Her father gave her 6 more birr.\"\n* **Yoo qarshii 4 baate:** This means \"If she has 4 birr.\"\n* **qarshii abbaa isheerraa argatte:** This means \"how much did her father give her?\"\n* **haadhashee irraa argatte caalaa meeqa argate?:** This means \"how much more did she receive from her father?\"\n\n**Solution:**\n\n1. **Guyyaan's total birr:** Guyyaan received 3 birr + 6 birr from her father = 9 birr.\n2. **Difference:** 9 birr - 4 birr = 5 birr.\n\n**Answer:** Guyyaan received 5 birr more from her father.\n\n\nThe answer is: 5\n#### 5\nThe answer is: 5"
+  },
+  {
+    "question": "Guyyaan dhalootaa Gween , abbaa isheerraa doolaara 5 argatte . Haatishee doolaara 7 dabalataan isheedhaa kennite . Yoo doolaara 4 baaste , qarshii abbaa isheerraa argatte caalaa haatishee irraa meeqa argatte ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Guyyaan dhalootaa Gween , abbaa isheerraa doolaara 5 argatte . Haatishee doolaara 7 dabalataan isheedhaa kennite . Yoo doolaara 4 baaste , qarshii abbaa isheerraa argatte caalaa haatishee irraa meeqa argatte ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "Let's break down the problem:\n\n* **Guyyaan dhalootaa Gween:** This means \"Guyyaan's father gave him $5.\"\n* **abbaa isheerraa doolaara 5 argatte:** This means \"Guyyaan's father gave him $5.\"\n* **Haatishee doolaara 7 dabalataan isheedhaa kennite:** This means \"Guyyaan gave his friend $7 more than what his father gave him.\"\n* **Yoo doolaara 4 baaste:** This means \"If he spent $4.\"\n* **qarshii abbaa isheerraa argatte caalaa haatishee irraa meeqa argatte?:** This means \"How much more money did Guyyaan get from his father than his friend?\"\n\n**Here's how to solve the problem:**\n\n1. **Calculate how much Guyyaan gave his friend:** Guyyaan's father gave him $5, and he gave his friend $7 more, so he gave his friend $5 + $7 = $12.\n2. **Calculate how much money Guyyaan has left:** Guyyaan spent $4, so he has $12 - $4 = $8 left.\n3. **Calculate the difference between the money Guyyaan got from his father and the money he gave his friend:** Guyyaan got $5 from his father and gave his friend $12, so the difference is $12 - $5 = $7.\n\n\n#### The answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is: 7\nThe answer is"
+  },
+  {
+    "question": "Ijoolleen 26 atoobisicha keessa turan. bakka buufata atoobisichaa keessatti daa 'imni 38 kan biraa atoobisicha keessa seenan. amma atoobisicha keessa ijoollee meeqa jiru ?",
+    "answer": 64.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ijoolleen 26 atoobisicha keessa turan. bakka buufata atoobisichaa keessatti daa 'imni 38 kan biraa atoobisicha keessa seenan. amma atoobisicha keessa ijoollee meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "64.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 26 children on the bus.\n* **More children:** 38 more children got on the bus.\n* **Total:** To find the total number of children on the bus, we need to add the number of children who were already on the bus to the number of children who got on.\n\nSo, the total number of children on the bus is 26 + 38 = 64.\n\n\n#### 64\nThe answer is: 64"
+  },
+  {
+    "question": "kitaabota gara garaa 20 kan qabu ' mad silly school ' series kitaabota 5 hanga ammaatti dubbistee yoo taatu kitaabota meeqa dubbisteetta ?",
+    "answer": 15.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabota gara garaa 20 kan qabu ' mad silly school ' series kitaabota 5 hanga ammaatti dubbistee yoo taatu kitaabota meeqa dubbisteetta ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "15.0",
+    "output": "Let's break down the question:\n\n* **\"kitaabota gara garaa 20 kan qabu ' mad silly school ' series\"** means \"There are 20 books in the 'mad silly school' series.\"\n* **\"kitaabota 5 hanga ammaatti dubbistee yoo taatu\"** means \"If 5 books have been read so far.\"\n* **\"kitaabota meeqa dubbisteetta ?\"** means \"How many books have been read?\"\n\nTo find the answer, we need to subtract the number of books read from the total number of books in the series.\n\nSo, 20 - 5 = 15\n\n**Answer:** 15 books have been read. \nThe answer is: 15 \n#### 15\nThe answer is: 15"
+  },
+  {
+    "question": "kitaabota gara garaa hedduu ' mad silly school ' seeriyaa keessa jiru . kitaabota 13 dubbistee kitaabota 8 dubbisuu yoo dhiiste kitaabota meeqa ' mad silly school ' seeriyaa keessa jiru ?",
+    "answer": 21.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n kitaabota gara garaa hedduu ' mad silly school ' seeriyaa keessa jiru . kitaabota 13 dubbistee kitaabota 8 dubbisuu yoo dhiiste kitaabota meeqa ' mad silly school ' seeriyaa keessa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "21.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** We need to find the total number of books in the 'mad silly school' series.\n* **Identify the given information:** We know that 13 books were read and 8 books were left unread.\n* **Determine the relationship:** The total number of books in the series is the sum of the books that were read and the books that were left unread.\n* **Calculate the solution:** Total books = Read books + Unread books = 13 + 8 = 21\n\n**Answer:** There are 21 books in the 'mad silly school' series. \n\n\nThe answer is: 21\nThe answer is: 21"
+  },
+  {
+    "question": "Gamoon Jessii dheerina meetira 19 fi bal 'ina meetira 18 qaba . Gamoowwan 20 yoo qabaatte lafa kutaalee hunda haguuguuf kaappitaalii meeqaatu ishee barbaachisa ?",
+    "answer": 6840.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Gamoon Jessii dheerina meetira 19 fi bal 'ina meetira 18 qaba . Gamoowwan 20 yoo qabaatte lafa kutaalee hunda haguuguuf kaappitaalii meeqaatu ishee barbaachisa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6840.0",
+    "output": "Let's break down the problem:\n\n* **Gamoon Jessii dheerina meetira 19 fi bal 'ina meetira 18 qaba:** This means that Gamoon Jessii is 19 meters tall and has a base of 18 meters.\n* **Gamoowwan 20 yoo qabaatte lafa kutaalee hunda haguuguuf kaappitaalii meeqaatu ishee barbaachisa:** This means that she needs to cover the entire surface area of the 20 gamoowwan with a covering.\n\nTo find the total surface area, we need to calculate the area of each gamoowwan and then multiply it by 20.\n\n* **Area of a gamoowwan:** The area of a gamoowwan is calculated by multiplying the length and width. In this case, the length is 19 meters and the width is 18 meters. So, the area of one gamoowwan is 19 * 18 = 342 square meters.\n* **Total surface area:** To find the total surface area, we multiply the area of one gamoowwan by 20. So, the total surface area is 342 * 20 = 6840 square meters.\n\n\n#### 6840\nThe answer is: 6840"
+  },
+  {
+    "question": "Kaarool afeerrii guyyaa dhalootaa hiriyootasaatiif ergaa turte . Paakeejiin afeerrii isheen bitatte hundumtuu afeerrii 14 kan qabu yoo ta ' u , isheenis paakeejii 6 bitatte . Achiis afeerrii dabalataa 11 bitatte .",
+    "answer": 95.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Kaarool afeerrii guyyaa dhalootaa hiriyootasaatiif ergaa turte . Paakeejiin afeerrii isheen bitatte hundumtuu afeerrii 14 kan qabu yoo ta ' u , isheenis paakeejii 6 bitatte . Achiis afeerrii dabalataa 11 bitatte . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "95.0",
+    "output": "Let's break down the problem:\n\n* **Kaarool sent birthday cards to his friends.**  This tells us Kaarool is giving out cards.\n* **He has 14 cards in each pack.** This is the number of cards in each pack.\n* **He has 6 packs.** This is the number of packs Kaarool has.\n* **He also has 11 extra cards.** This is the number of cards outside the packs.\n\nTo find the total number of cards, we need to add the cards in the packs to the extra cards.\n\n* **Cards in packs:** 14 cards/pack * 6 packs = 84 cards\n* **Total cards:** 84 cards + 11 cards = 95 cards\n\n\nLet me know if you have any other questions.\n"
+  },
+  {
+    "question": "Pizzaa torba ajaja turre . Pizzaan hundumtuu dabaree walfakkaataa qaba . Yoo walumaa galatti dabaree 14 ta 'an , dabaree meeqaatu piitsaa tokkoon keessa jira ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Pizzaa torba ajaja turre . Pizzaan hundumtuu dabaree walfakkaataa qaba . Yoo walumaa galatti dabaree 14 ta 'an , dabaree meeqaatu piitsaa tokkoon keessa jira ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "Let's break down the problem:\n\n* **We know:** There are 14 slices of pizza in total.\n* **We want to find:** How many slices are in each pizza.\n\nTo find the number of slices per pizza, we need to know how many pizzas there are.  \n\n**The problem doesn't tell us how many pizzas there are.** \n\nWe need more information to solve this problem. \n"
+  },
+  {
+    "question": "manni barnootaa kun imaltootaaf qophii taasisaa jira . manni barnootaa kun kutaalee 21 qaba . mana barnootaa kana keessa barattoonni 98 fi otoobisiiwwan barnootaa 7 jiru . otoobisiiwwan hundi yoo guutaman otoobisiiwwan kana keessa teessonni meeqa jiru ?",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n manni barnootaa kun imaltootaaf qophii taasisaa jira . manni barnootaa kun kutaalee 21 qaba . mana barnootaa kana keessa barattoonni 98 fi otoobisiiwwan barnootaa 7 jiru . otoobisiiwwan hundi yoo guutaman otoobisiiwwan kana keessa teessonni meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "14.0",
+    "output": "Let's break down the problem:\n\n* **There are 21 classrooms in the school.**\n* **There are 98 students and 7 school buses.**\n* **We need to find out how many students are in each bus if all the buses are full.**\n\nTo find the number of students in each bus, we need to divide the total number of students by the number of buses:\n\n98 students / 7 buses = 14 students per bus\n\n**Answer:** There are 14 students in each bus. \n\n\nThe answer is: 14\nThe number of students in each bus is 14\n"
+  },
+  {
+    "question": "(Frenk) kitaaba jaallatu dubbisaa ture . Kitaabni kun fuula 392 kan qabu yoo taʼu , inni guyyaatti fuula 14 dubbisa ture .",
+    "answer": 28.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n (Frenk) kitaaba jaallatu dubbisaa ture . Kitaabni kun fuula 392 kan qabu yoo taʼu , inni guyyaatti fuula 14 dubbisa ture . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "28.0",
+    "output": "Let's break down the problem:\n\n* **Frenk** is reading a book.\n* The book has **392** pages.\n* He reads **14** pages each day.\n\nTo find out how many days it will take Frenk to finish the book, we need to divide the total number of pages by the number of pages he reads each day.\n\nSo, 392 pages / 14 pages/day = **28 days**.\n\n\nIt will take Frenk **28 days** to finish the book. \n"
+  },
+  {
+    "question": "Firaank kitaaba jaallatu dubbisaa ture . Guyyaa guyyaatti fuula 22 dubbisa ture . Kitaabicha xumuruufis guyyoota 569 fudhateera .",
+    "answer": 12518.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Firaank kitaaba jaallatu dubbisaa ture . Guyyaa guyyaatti fuula 22 dubbisa ture . Kitaabicha xumuruufis guyyoota 569 fudhateera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12518.0",
+    "output": "Let's break down the problem:\n\n* **Firaank kitaaba jaallatu dubbisaa ture:** This means Firaank was reading a book.\n* **Guyyaa guyyaatti fuula 22 dubbisa ture:** This means he read 22 pages every day.\n* **Kitaabicha xumuruufis guyyoota 569 fudhateera:** This means it took him 569 days to finish the book.\n\nTo find the total number of pages in the book, we can multiply the number of pages read per day by the number of days it took to finish the book:\n\n22 pages/day * 569 days = 12518 pages\n\n**Therefore, the book had 12518 pages.** \n\n\nLet me know if you have any other questions."
+  },
+  {
+    "question": "Firaank kitaabota tokko tokko dubbisaa ture . Kitaabota kana keessaa tokkoon tokkoon isaanii fuula 66 kan qaban yoo taʼu , kitaabota kana hunda xumuruuf Firaank guyyaa 12 fudhateera .",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Firaank kitaabota tokko tokko dubbisaa ture . Kitaabota kana keessaa tokkoon tokkoon isaanii fuula 66 kan qaban yoo taʼu , kitaabota kana hunda xumuruuf Firaank guyyaa 12 fudhateera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "66.0",
+    "output": "Let's break down the problem:\n\n* **Firaank read a book.** This tells us that Firaank finished reading one book.\n* **Each book has 66 pages.** This tells us the number of pages in each book.\n* **It took Firaank 12 days to finish the book.** This tells us the time it took Firaank to read the book.\n\nTo find the total number of pages in the book, we can simply multiply the number of pages per book by the number of books: 66 pages/book * 1 book = 66 pages.\n\n\n**Therefore, the book has 66 pages.** \n"
+  },
+  {
+    "question": "(Frenk) kitaaba jaallatu dubbisaa ture . kitaaba kana xumuruuf guyyaa 16 fudhatee ture . kitaabni kun fuula 112 qaba taanaan guyyaa tokkotti fuula meeqa dubbisa ture ?",
+    "answer": 7.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n (Frenk) kitaaba jaallatu dubbisaa ture . kitaaba kana xumuruuf guyyaa 16 fudhatee ture . kitaabni kun fuula 112 qaba taanaan guyyaa tokkotti fuula meeqa dubbisa ture ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "Let's break down the problem:\n\n* **Frenk finished reading a book.**\n* **It took him 16 days to finish the book.**\n* **The book has 112 pages.**\n\nTo find out how many pages Frenk read each day, we need to divide the total number of pages by the number of days.\n\n**Calculation:**\n\n112 pages / 16 days = 7 pages per day\n\n**Answer:** Frenk read 7 pages each day. \n\n\nThe answer is: 7"
+  },
+  {
+    "question": "Rebeekaan marboolee walitti qabaman garee 4tti qooduu barbaaddi . Rebeekaan hanqaaquu 10 fi marboolee 20 qabdi . garee meeqa uumuu dandeessa ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Rebeekaan marboolee walitti qabaman garee 4tti qooduu barbaaddi . Rebeekaan hanqaaquu 10 fi marboolee 20 qabdi . garee meeqa uumuu dandeessa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "20.0",
+    "output": "Let's break down the problem:\n\n* **Rebekaan wants to build 4 houses.**  This is the main goal.\n* **Rebekaan has 10 nails and 20 boards.** These are the materials she has available.\n\nTo figure out how many houses she can build, we need to consider the materials needed for each house.  \n\nThe problem doesn't tell us how many nails and boards are needed for each house.  \n\n**We need more information to solve this problem!** \n\n\nFor example, we need to know:\n\n* How many nails are needed for each house?\n* How many boards are needed for each house? \n\nOnce we have that information, we can figure out how many houses Rebekaan can build. \n"
+  },
+  {
+    "question": "Rebeekaan hanqaaquu walitti qabame garee 6tti qooduu barbaaddi . Rebeekaan hanqaaquu 18 , baanaan 72 fi kubbaa 66 qabdi . garee meeqa uumuu dandeessa ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Rebeekaan hanqaaquu walitti qabame garee 6tti qooduu barbaaddi . Rebeekaan hanqaaquu 18 , baanaan 72 fi kubbaa 66 qabdi . garee meeqa uumuu dandeessa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "156.0",
+    "output": "Let's break down the problem:\n\n* **Rebekaan has collected 6 baskets of fruit.** This means we need to find the total number of fruit in all 6 baskets.\n* **Rebekaan has 18 apples, 72 bananas, and 66 oranges.**  We need to add up the number of each type of fruit to find the total.\n\n**Here's how to solve it:**\n\n1. **Add the number of apples:** 18\n2. **Add the number of bananas:** 72\n3. **Add the number of oranges:** 66\n4. **Add all the numbers together:** 18 + 72 + 66 = 156\n\n**Answer:** Rebekaan has a total of 156 fruits. \n\n\nThe answer is: 156"
+  },
+  {
+    "question": "Aadam tufaa 10 qaba , Jaakkii tufaa 2 qaba . Aadam tufaa meeqa caalu Jaakkii qaba ?",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Aadam tufaa 10 qaba , Jaakkii tufaa 2 qaba . Aadam tufaa meeqa caalu Jaakkii qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** Aadam has 10 apples and Jaakkii has 2 apples. We need to find out how many more apples Aadam has than Jaakkii.\n* **Subtract to find the difference:** To find the difference, we subtract the number of apples Jaakkii has from the number of apples Aadam has. \n* **Calculate:** 10 - 2 = 8\n\n**Answer:** Aadam has 8 more apples than Jaakkii. \n"
+  },
+  {
+    "question": "Adaam tufaa 9 qaba , Jaakinis tufaa 10 qaba . Jaakinis Adaamiin tufaa meeqa caala ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Adaam tufaa 9 qaba , Jaakinis tufaa 10 qaba . Jaakinis Adaamiin tufaa meeqa caala ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Adaam has 9 apples.**\n* **Jaakinis has 10 apples.**\n* **To find out how many more apples Jaakinis has than Adaam, we need to subtract Adaam's apples from Jaakinis' apples.**\n\n10 - 9 = 1\n\n**Answer:** Jaakinis has 1 more apple than Adaam. \nThe answer is: 1 \n"
+  },
+  {
+    "question": "Heelan hiippootiifi hiriyoonnishee mana Heelanitti ayyaana galataaf qophaa 'aa jiru . Heelan kaleessa bisketii shiippii shokolaatii 19 , bisketii raasiin 231 fi bisketii shiippii shokolaatii 237 kan tolchite .",
+    "answer": 25.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Heelan hiippootiifi hiriyoonnishee mana Heelanitti ayyaana galataaf qophaa 'aa jiru . Heelan kaleessa bisketii shiippii shokolaatii 19 , bisketii raasiin 231 fi bisketii shiippii shokolaatii 237 kan tolchite . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "0.0",
+    "output": "Please provide me with the task you want me to complete. \n\nThe text you provided seems to be in a language I don't recognize. \n\nOnce you tell me what you want me to do with this text, I can help you. \n"
+  },
+  {
+    "question": "Keetiin taphoota haaraa 57 fi moofaa 39 qabdi. hiriyoonni ishee taphoota haaraa 34 qabu. Keetiin taphoota hiriyoota ishee caalaa meeqa qabdi ?",
+    "answer": 62.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Keetiin taphoota haaraa 57 fi moofaa 39 qabdi. hiriyoonni ishee taphoota haaraa 34 qabu. Keetiin taphoota hiriyoota ishee caalaa meeqa qabdi ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "62.0",
+    "output": "Let's break down the problem:\n\n* **Keetinn has 57 new taphoota and 39 old taphoota.**  \n* **Her friends have 34 new taphoota.**\n\nTo find out how many more taphoota Keetinn has than her friends, we need to:\n\n1. **Find the total number of taphoota Keetinn has:** 57 new taphoota + 39 old taphoota = 96 taphoota\n2. **Subtract the number of taphoota her friends have:** 96 taphoota - 34 taphoota = 62 taphoota\n\n**Answer:** Keetinn has 62 more taphoota than her friends. \n"
+  },
+  {
+    "question": "Roobin paakeetii tamboo 28 fi paakeetii margaa 14 qaba . Paakeetii tokkoon tokkoon isaa keekiiwwan 6 qaba . Roobin keekiiwwan meeqa qaba ?",
+    "answer": 7.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Roobin paakeetii tamboo 28 fi paakeetii margaa 14 qaba . Paakeetii tokkoon tokkoon isaa keekiiwwan 6 qaba . Roobin keekiiwwan meeqa qaba ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "168.0",
+    "output": "Let's break down the problem:\n\n* **Roobin has 28 packs of tambourines and 14 packs of maracas.**\n* **Each pack has 6 tambourines.**\n\nTo find the total number of tambourines, we need to multiply the number of packs by the number of tambourines per pack:\n\n28 packs * 6 tambourines/pack = 168 tambourines\n\n**Answer:** Roobin has 168 tambourines. \n"
+  },
+  {
+    "question": "Maashiniin industirii tokko daqiiqaa tokkotti shaashtoolee 3 tolchuu danda ' a . Walumaa galatti shaashtoolee 6 tolcheera . Maashinichi daqiiqaa meeqa hojjeteera ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Maashiniin industirii tokko daqiiqaa tokkotti shaashtoolee 3 tolchuu danda ' a . Walumaa galatti shaashtoolee 6 tolcheera . Maashinichi daqiiqaa meeqa hojjeteera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Here's how to solve the problem:\n\n* **Step 1: Find out how many times the machine needs to run.** \n   Since the machine can make 3 shaashtoolee per minute, and we need to make 6 shaashtoolee, we need to run the machine 6 / 3 = 2 times.\n\n* **Step 2: Calculate the total time.**\n   Since each run takes 1 minute, and we need to run the machine 2 times, the total time is 2 * 1 = 2 minutes.\n\n\n**Answer:** The machine works for **2** minutes. \n"
+  },
+  {
+    "question": "Maashiniin industirii kaleessa uffata 13 har'a immoo uffata 3 hojjate . Daqiiqaa tokkotti uffata 8 hojjechuu danda ' a . Maashinichi daqiiqaa meeqa hojjate ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Maashiniin industirii kaleessa uffata 13 har'a immoo uffata 3 hojjate . Daqiiqaa tokkotti uffata 8 hojjechuu danda ' a . Maashinichi daqiiqaa meeqa hojjate ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.625",
+    "output": "Let's break down the problem:\n\n* **The machine produces 13 shirts and 3 workers.** This means we need to find out how many minutes it takes for the machine to produce 13 shirts.\n* **The machine can produce 8 shirts per minute.**  \n\nTo find the total minutes, we can divide the total number of shirts (13) by the number of shirts produced per minute (8):\n\n13 shirts / 8 shirts per minute = 1.625 minutes\n\n**Therefore, the machine works for 1.625 minutes.** \n\n\nThe answer is: 1.625"
+  },
+  {
+    "question": "Maashiniin industirii tokko daqiiqaa tokkotti shaashtoolee 3 tolchuu danda ' a . Kaleessa shaashtoolee 4 kan tolche yoo ta ' u har 'a ammoo shaashtoolee 8 tolcheera . Maashinichi daqiiqaa meeqa hojjeteera ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Maashiniin industirii tokko daqiiqaa tokkotti shaashtoolee 3 tolchuu danda ' a . Kaleessa shaashtoolee 4 kan tolche yoo ta ' u har 'a ammoo shaashtoolee 8 tolcheera . Maashinichi daqiiqaa meeqa hojjeteera ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **The machine can weave 3 shawls per minute.**\n* **There are 4 shawls to be woven.**\n* **There are 8 shawls to be woven in total.**\n\nTo find out how many minutes the machine will work, we need to figure out the total number of shawls to be woven and then divide that by the number of shawls the machine can weave per minute.\n\n* **Total shawls to be woven:** 4 + 8 = 12 shawls\n\n* **Minutes the machine will work:** 12 shawls / 3 shawls per minute = 4 minutes\n\n**Answer:** The machine will work for **4** minutes. \n"
+  },
+  {
+    "question": "Maashiniin industirii tokko daqiiqaa tokkotti shaashtoolee 6 tolchuu danda ' a . Kaleessa daqiiqaa 12f kan hojjete yoo ta ' u har 'a ammoo shaashtoolee 14 tolcheera .",
+    "answer": 156.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Maashiniin industirii tokko daqiiqaa tokkotti shaashtoolee 6 tolchuu danda ' a . Kaleessa daqiiqaa 12f kan hojjete yoo ta ' u har 'a ammoo shaashtoolee 14 tolcheera . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "72.0",
+    "output": "Let's break down the problem:\n\n* **The machine can sew 6 stitches per minute.** This is our rate of sewing.\n* **Kalesse works for 12 minutes.** This is the time Kalesse spends sewing.\n\nTo find out how many stitches Kalesse sews, we need to multiply the rate of sewing by the time Kalesse works:\n\n6 stitches/minute * 12 minutes = 72 stitches\n\n**Therefore, Kalesse sews 72 stitches.** \n\n\n"
+  },
+  {
+    "question": "konkolaataa kana keessa namoonni 12 turan . bakka buufata konkolaataa itti aanu irratti namoonni 4 ol konkolaataa kana keessa seenan . konkolaataan tokko namoota 36 ol qabsiisuu hin danda 'u . konkolaataa kana keessa amma namoonni meeqa jiru ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n konkolaataa kana keessa namoonni 12 turan . bakka buufata konkolaataa itti aanu irratti namoonni 4 ol konkolaataa kana keessa seenan . konkolaataan tokko namoota 36 ol qabsiisuu hin danda 'u . konkolaataa kana keessa amma namoonni meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 12 people in the bus.\n* **More people get on:** 4 more people got on the bus.\n* **Total people:** 12 + 4 = 16 people are now on the bus.\n* **Capacity:** The bus can hold a maximum of 36 people.\n\n**Answer:** There are currently 16 people on the bus. \n"
+  },
+  {
+    "question": "bakka buufata konkolaataa kanatti namoonni 13 ol konkolaataa keessa seenan . jalqabarratti konkolaataa keessa namoonni afur turan . amma konkolaataa keessa namoonni meeqa jiru ?",
+    "answer": 17.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n bakka buufata konkolaataa kanatti namoonni 13 ol konkolaataa keessa seenan . jalqabarratti konkolaataa keessa namoonni afur turan . amma konkolaataa keessa namoonni meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "17.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 4 people in the bus.\n* **Action:** 13 more people got on the bus.\n* **Question:** How many people are on the bus now?\n\nTo find the total number of people, we need to add the number of people who were already on the bus to the number of people who got on.\n\nSo, 4 + 13 = 17\n\n**Answer:** There are now 17 people on the bus. \n"
+  },
+  {
+    "question": "Sagantaa kana irratti warreen 73 , barattoonni 724 fi barsiisonni 744 hirmaataniiru . Sagantaa kana irratti namoonni meeqa argamaniiru ?",
+    "answer": 1541.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Sagantaa kana irratti warreen 73 , barattoonni 724 fi barsiisonni 744 hirmaataniiru . Sagantaa kana irratti namoonni meeqa argamaniiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1468.0",
+    "output": "Let's break down the problem:\n\n* **Students:** 724\n* **Teachers:** 744\n* **Total:** Students + Teachers = Total\n\nTo find the total number of people, we add the number of students and teachers:\n\n724 + 744 = 1468\n\n**Answer:** 1468 people attended the event. \n"
+  },
+  {
+    "question": "mana barumsaa tokko keessatti barattoonni 270 jiru . manni barumsaa kun kutaalee hunda keessatti barattoota 5 yoo qabaate fi kutaalee hundatti lakkoofsi barattoota walfakkaatu yoo jiraate walumaa galatti kutaaleen meeqa jiru ?",
+    "answer": 54.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n mana barumsaa tokko keessatti barattoonni 270 jiru . manni barumsaa kun kutaalee hunda keessatti barattoota 5 yoo qabaate fi kutaalee hundatti lakkoofsi barattoota walfakkaatu yoo jiraate walumaa galatti kutaaleen meeqa jiru ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "54.0",
+    "output": "Let's break down the problem:\n\n* **Total students:** There are 270 students in the school.\n* **Students per classroom:** Each classroom has 5 students.\n* **We need to find:** How many classrooms are there in total.\n\nTo find the number of classrooms, we can divide the total number of students by the number of students per classroom:\n\n270 students / 5 students per classroom = 54 classrooms\n\n**Answer:** There are 54 classrooms in total. \n\n\nThe answer is: 54\nThe number of classrooms is 54.\n#### 54\nThe answer is: 54"
+  },
+  {
+    "question": "Manni barumsaa kun kutaa 304 kan qabu yoo ta'u kutaa tokkoon barattoota 75 qaba. waliigalaan barattoonni meeqa turan?",
+    "answer": 22800.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Manni barumsaa kun kutaa 304 kan qabu yoo ta'u kutaa tokkoon barattoota 75 qaba. waliigalaan barattoonni meeqa turan? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22800.0",
+    "output": "\nHere's how to solve the problem:\n\n* **Understand the problem:** The problem tells us that there are 304 classrooms and each classroom has 75 students. We need to find the total number of students.\n* **Use multiplication:** To find the total number of students, we need to multiply the number of classrooms by the number of students in each classroom.\n* **Calculate:** 304 classrooms * 75 students/classroom = 22,800 students\n\n**Answer:** There are a total of 22,800 students. \n\n\nThe answer is: 22,800\n#### 22,800\nThe answer is: 22,800"
+  }
+]

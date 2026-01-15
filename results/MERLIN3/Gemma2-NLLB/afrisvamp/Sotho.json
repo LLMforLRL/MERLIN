@@ -1,0 +1,653 @@
+[
+  {
+    "question": "Allan o ile a tlisa libalune tse 5 ' me Jake a tlisa libalune tse 3 serapeng sa boikhathollo .",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan o ile a tlisa libalune tse 5 ' me Jake a tlisa libalune tse 3 serapeng sa boikhathollo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "\nLet's break down the problem:\n\n1. **Translation:** The instruction is in Sesotho, a language spoken in Lesotho and South Africa. It translates to: \"Allan brought 5 balloons and Jake brought 3 balloons to the park.\"\n\n2. **Task:** We need to figure out the total number of balloons brought to the park.\n\n3. **Calculation:** To find the total, we add the number of balloons brought by Allan and Jake: 5 + 3 = 8\n\n4. **Answer:** In total, there are 8 balloons in the park. \n\n\nLet me know if you have any other questions!\n"
+  },
+  {
+    "question": "Allan o ile a tlisa libalune tse 3 le libolo tse 20 ha Jake a ile a tlisa libalune tse 5 le libolo tse 59 serapeng sa boikhathollo .",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan o ile a tlisa libalune tse 3 le libolo tse 20 ha Jake a ile a tlisa libalune tse 5 le libolo tse 59 serapeng sa boikhathollo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "79.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n\n   * Allan brought 3 balloons and 20 balls.\n   * Jake brought 5 balloons and 59 balls.\n\n2. **Determine what we need to find:**\n\n   * We need to find the total number of balloons and balls brought to the park.\n\n3. **Calculate the total number of balloons:**\n\n   * Allan brought 3 balloons + Jake brought 5 balloons = 3 + 5 = 8 balloons.\n\n4. **Calculate the total number of balls:**\n\n   * Allan brought 20 balls + Jake brought 59 balls = 20 + 59 = 79 balls.\n\n5. **Combine the results:**\n\n   * In total, they brought 8 balloons and 79 balls.\n\n\nLet me know if you have any other questions. \n"
+  },
+  {
+    "question": "Allan o ile a tlisa libalune tse 7 le libolo tse 5 ha Jake a ile a tlisa libalune tse 6 le libolo tse 4 serapeng sa boikhathollo .",
+    "answer": 9.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Allan o ile a tlisa libalune tse 7 le libolo tse 5 ha Jake a ile a tlisa libalune tse 6 le libolo tse 4 serapeng sa boikhathollo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "9.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n\n   * Allan brought 7 balloons and 5 balls.\n   * Jake brought 6 balloons and 4 balls.\n\n2. **Determine what we need to find:**\n\n   * We need to find the total number of balloons and balls brought to the park.\n\n3. **Calculate the total:**\n\n   * Total balloons = 7 (Allan) + 6 (Jake) = 13 balloons\n   * Total balls = 5 (Allan) + 4 (Jake) = 9 balls\n\n4. **Combine the results:**\n\n   * In total, they brought 13 balloons and 9 balls to the park.\n\n\nLet me know if you have any other questions. \n"
+  },
+  {
+    "question": "Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane le tse peli a ithuta Sechaena .",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane le tse peli a ithuta Sechaena . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "\nLet's break down the instruction:\n\n1. **\"Letsatsi le leng le le leng\"** means \"every day\".\n\n2. **\"Ryan o qeta lihora tse 6 a ithuta Senyesemane\"** means \"Ryan spends 6 hours studying English\".\n\n3. **\"le tse peli a ithuta Sechaena\"** means \"and 2 hours studying Chinese\".\n\nTherefore, the complete sentence is: **Every day, Ryan spends 6 hours studying English and 2 hours studying Chinese.** \n\n\nLet me know if you have any other instructions you'd like me to complete! \n"
+  },
+  {
+    "question": "Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane le tse 7 a ithuta Sechaena .",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane le tse 7 a ithuta Sechaena . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "\nLet's break down the instruction:\n\n1. **\"Letsatsi le leng le le leng\"** means \"every day\".\n\n2. **\"Ryan o qeta lihora tse 6 a ithuta Senyesemane\"** means \"Ryan spends 6 hours studying English\".\n\n3. **\"le tse 7 a ithuta Sechaena\"** means \"and 7 hours studying Chinese\".\n\nTherefore, the complete sentence is: **Every day, Ryan spends 6 hours studying English and 7 hours studying Chinese.** \n\n\nLet me know if you have any other instructions you'd like me to complete! \n"
+  },
+  {
+    "question": "letsatsi le leng le le leng Ryan o qeta lihora tse 3 a ithuta Senyesemane le lihora tse ling tse ' maloa a ithuta Sechaena . haeba a qeta lihora tse 4 a ithuta Senyesemane le Sechaena letsatsi le leng le le leng o qeta lihora tse kae a ithuta Sechaena ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n letsatsi le leng le le leng Ryan o qeta lihora tse 3 a ithuta Senyesemane le lihora tse ling tse ' maloa a ithuta Sechaena . haeba a qeta lihora tse 4 a ithuta Senyesemane le Sechaena letsatsi le leng le le leng o qeta lihora tse kae a ithuta Sechaena ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **We know:** Ryan spends 3 hours learning English every day.\n* **We also know:** He spends some additional hours learning Chinese.\n* **We are given:** He spends a total of 4 hours learning both English and Chinese each day.\n\nTo find out how many hours he spends learning Chinese, we need to subtract the hours spent learning English from the total hours spent learning both languages.\n\nSo, the calculation is: 4 hours (total) - 3 hours (English) = 1 hour (Chinese)\n\n\n#### 1\nThe answer is: 1"
+  },
+  {
+    "question": "Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane lihora tse 7 a ithuta Sechaena le lihora tse 3 a ithuta Sepanishe .",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane lihora tse 7 a ithuta Sechaena le lihora tse 3 a ithuta Sepanishe . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the information given:**\n\n   - Ryan spends 6 hours studying English.\n   - Ryan spends 7 hours studying Chinese.\n   - Ryan spends 3 hours studying Spanish.\n\n2. **Determine the task:**\n\n   - We need to find the total number of hours Ryan spends studying.\n\n3. **Calculate the total time:**\n\n   - Add the number of hours spent on each subject: 6 + 7 + 3 = 16 hours.\n\n\nTherefore, Ryan spends a total of 16 hours studying. \n"
+  },
+  {
+    "question": "Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane lihora tse 3 a ithuta Sechaena le lihora tse 58 a ithuta Sepanishe .",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Letsatsi le leng le le leng Ryan o qeta lihora tse 6 a ithuta Senyesemane lihora tse 3 a ithuta Sechaena le lihora tse 58 a ithuta Sepanishe . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "67.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Identify the information given:**\n\n   - Ryan spends 6 hours studying English.\n   - Ryan spends 3 hours studying Chinese.\n   - Ryan spends 58 hours studying Spanish.\n\n2. **Determine what needs to be calculated:**\n\n   - We need to find the total number of hours Ryan spends studying.\n\n3. **Calculate the total time:**\n\n   - Add the number of hours spent studying each language: 6 + 3 + 58 = 67 hours.\n\n\nTherefore, Ryan spends a total of 67 hours studying. \n"
+  },
+  {
+    "question": "Letsatsi le leng le le leng Ryan o qeta lihora tse 7 a ithuta Senyesemane lihora tse 2 a ithuta Sechaena le lihora tse 4 a ithuta Sepanishe .",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Letsatsi le leng le le leng Ryan o qeta lihora tse 7 a ithuta Senyesemane lihora tse 2 a ithuta Sechaena le lihora tse 4 a ithuta Sepanishe . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "13.0",
+    "output": "Let's break down the information given:\n\n* **Ryan spends 7 hours studying English.**\n* **He spends 2 hours studying Chinese.**\n* **He spends 4 hours studying Spanish.**\n\nTo find the total number of hours Ryan spends studying, we need to add up the hours he spends on each subject.\n\n7 hours (English) + 2 hours (Chinese) + 4 hours (Spanish) = 13 hours\n\n**Therefore, Ryan spends a total of 13 hours studying each day.** \n"
+  },
+  {
+    "question": "Ryan o ithuta Senyesemane le Sechaena ka matsatsi a 7 . Letsatsi le leng le le leng o qeta lihora tse 4 a ithuta Senyesemane le tse 5 a ithuta Sechaena .",
+    "answer": 63.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ryan o ithuta Senyesemane le Sechaena ka matsatsi a 7 . Letsatsi le leng le le leng o qeta lihora tse 4 a ithuta Senyesemane le tse 5 a ithuta Sechaena . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "35.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n    * Ryan studies English and Chinese for 7 days.\n    * Each day, he spends 4 hours studying English and 5 hours studying Chinese.\n\n2. **Determine what needs to be calculated:**\n    * We need to find the total number of hours Ryan spends studying each subject over the 7 days.\n\n3. **Calculate the total hours for each subject:**\n    * **English:** 4 hours/day * 7 days = 28 hours\n    * **Chinese:** 5 hours/day * 7 days = 35 hours\n\n\nLet me know if you'd like to calculate anything else! \n"
+  },
+  {
+    "question": "buka e na le likhaolo tse 3 . Khaolo ea pele e na le maqephe a 66 , ea bobeli e na le maqephe a 35 ' me ea boraro e na le maqephe a 24 .",
+    "answer": 125.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n buka e na le likhaolo tse 3 . Khaolo ea pele e na le maqephe a 66 , ea bobeli e na le maqephe a 35 ' me ea boraro e na le maqephe a 24 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "125.0",
+    "output": "\nLet's break down the problem:\n\n1. **Identify the information given:**\n   - The book has 3 chapters.\n   - Chapter 1 has 66 pages.\n   - Chapter 2 has 35 pages.\n   - Chapter 3 has 24 pages.\n\n2. **Determine what needs to be found:**\n   - We need to find the total number of pages in the book.\n\n3. **Calculate the total number of pages:**\n   - Add the number of pages in each chapter: 66 + 35 + 24 = 125\n\n4. **State the answer:**\n   - The book has a total of 125 pages.\n\n\nLet me know if you have any other questions.\nThe answer is: 125 pages. \n"
+  },
+  {
+    "question": "buka e na le likhaolo tse 31 . khaolo ka ' ngoe e na le maqephe a 61 . buka e na le maqephe a makae ka kakaretso ?",
+    "answer": 1891.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n buka e na le likhaolo tse 31 . khaolo ka ' ngoe e na le maqephe a 61 . buka e na le maqephe a makae ka kakaretso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1891.0",
+    "output": "Let's break down the problem:\n\n* **The book has 31 chapters.**\n* **Each chapter has 61 pages.**\n\nTo find the total number of pages in the book, we need to multiply the number of chapters by the number of pages per chapter.\n\nSo, the total number of pages in the book is 31 * 61 = 1891 pages.\n\n\n#### 1891\nThe answer is: 1891"
+  },
+  {
+    "question": "Rachel o ile a nka liapole tse 4 sefateng sa hae . haeba sefate se ne se e-na le liapole tse 7 qalong . ho sa ntse ho e-na le liapole tse kae sefateng ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Rachel o ile a nka liapole tse 4 sefateng sa hae . haeba sefate se ne se e-na le liapole tse 7 qalong . ho sa ntse ho e-na le liapole tse kae sefateng ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Rachel picked 4 apples.** This means we need to subtract 4 from the original number of apples.\n* **The tree originally had 7 apples.** This is our starting number.\n\nTo find out how many apples are left, we subtract the number Rachel picked from the original number: 7 - 4 = 3\n\n**Answer:** There are 3 apples left on the tree. \n"
+  },
+  {
+    "question": "ka lebaka la qeto eo Sofia a ileng a e etsa , o ile a kōpa liithuti hore li hlahise mefuta e itseng ea lijo . haeba liithuti tse 218 li ile tsa fana ka tlhahiso ea hore ho kenngoe litapole tse halikiloeng hammoho le bacon ha tse 351 li ile tsa fana ka tlhahiso ea hore ho kenngoe bacon feela lenaneng la lijo , ke liithuti tse kae tse ileng tsa fana ka tlhahiso ea hore ho kenngoe bacon ?",
+    "answer": 569.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ka lebaka la qeto eo Sofia a ileng a e etsa , o ile a kōpa liithuti hore li hlahise mefuta e itseng ea lijo . haeba liithuti tse 218 li ile tsa fana ka tlhahiso ea hore ho kenngoe litapole tse halikiloeng hammoho le bacon ha tse 351 li ile tsa fana ka tlhahiso ea hore ho kenngoe bacon feela lenaneng la lijo , ke liithuti tse kae tse ileng tsa fana ka tlhahiso ea hore ho kenngoe bacon ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "569.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * 218 students chose potatoes and bacon.\n    * 351 students chose bacon only.\n\n* **We want to find:**\n    * The number of students who chose bacon.\n\n* **To find the answer, we need to consider that some students who chose bacon only are also included in the group who chose potatoes and bacon.**\n\n* **Therefore, to get the total number of students who chose bacon, we need to add the number of students who chose bacon only to the number of students who chose potatoes and bacon.**\n\n* **Calculation:** 351 + 218 = 569\n\n* **Answer:** 569 students chose bacon. \n\n\nThe answer is 569. \n"
+  },
+  {
+    "question": "sekolo se na le baithuti ba 485 . ho na le banana ba 232 ' me ba bang kaofela ke bashanyana . ho na le bashanyana ba bakae sekolong seo ?",
+    "answer": 253.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolo se na le baithuti ba 485 . ho na le banana ba 232 ' me ba bang kaofela ke bashanyana . ho na le bashanyana ba bakae sekolong seo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "253.0",
+    "output": "Let's break down the problem:\n\n* **The school has 485 students.** This is the total number of students in the school.\n* **There are 232 girls.** This is the number of female students.\n* **The rest are boys.** This means we need to subtract the number of girls from the total number of students to find the number of boys.\n\nTo find the number of boys, we can use the following equation:\n\nTotal number of students - number of girls = number of boys\n\n485 - 232 = 253\n\nTherefore, there are **253** boys in the school. \nThe answer is: 253 \n"
+  },
+  {
+    "question": "sekolong ho na le banana ba 868 ' me ba bang kaofela ke bashanyana . haeba ho na le banana ba 281 ho feta bashanyana ke baithuti ba bakae sekolong seo ?",
+    "answer": 1455.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolong ho na le banana ba 868 ' me ba bang kaofela ke bashanyana . haeba ho na le banana ba 281 ho feta bashanyana ke baithuti ba bakae sekolong seo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "293.5",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Understand the information given:**\n\n   - There are 868 girls in the school.\n   - The rest of the students are boys.\n\n2. **Find the number of boys:**\n\n   - To find the number of boys, we need to subtract the number of girls from the total number of students. \n   - We don't know the total number of students, so we can't directly calculate the number of boys.\n\n3. **Use the additional information:**\n\n   - We are told that there are 281 more girls than boys.\n\n4. **Set up an equation:**\n\n   - Let 'b' represent the number of boys.\n   - The number of girls is 'b + 281'.\n   - The total number of students is 'b + (b + 281)'.\n\n5. **Solve for the number of boys:**\n\n   - We know that the total number of students is 868, so we can set up the equation: b + (b + 281) = 868\n\n6. **Simplify and solve for 'b':**\n\n   - Combine like terms: 2b + 281 = 868\n   - Subtract 281 from both sides: 2b = 587\n   - Divide both sides by 2: b = 293.5\n\n7. **Interpret the result:**\n\n   - Since we can't have half a student, this problem doesn't have a realistic solution.\n\n\nLet me know if you'd like to try another problem!\nThe answer is: 293.5"
+  },
+  {
+    "question": "sekolong ho na le banana ba 700 ' me ba bang kaofela ke bashanyana . haeba ho na le bashanyana ba 142 ho feta banana ke baithuti ba bakae sekolong seo ?",
+    "answer": 1542.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolong ho na le banana ba 700 ' me ba bang kaofela ke bashanyana . haeba ho na le bashanyana ba 142 ho feta banana ke baithuti ba bakae sekolong seo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1542.0",
+    "output": "Let's break down the problem:\n\n* **We know:** There are 700 girls in the school.\n* **We also know:** There are 142 more boys than girls.\n\nTo find the total number of students, we need to find the number of boys first.\n\n* **Find the number of boys:** Add 142 to the number of girls: 700 + 142 = 842 boys\n* **Find the total number of students:** Add the number of girls and boys: 700 + 842 = 1542 students\n\n**Answer:** There are 1542 students in the school. \n"
+  },
+  {
+    "question": "sekolong ho na le banana ba 308 le bashanyana ba 318 . ho boetse ho na le matichere a 36 ke baithuti ba bakae ba leng sekolong seo ?",
+    "answer": 626.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolong ho na le banana ba 308 le bashanyana ba 318 . ho boetse ho na le matichere a 36 ke baithuti ba bakae ba leng sekolong seo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "626.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * There are 308 girls in the school.\n    * There are 318 boys in the school.\n    * There are 36 teachers in the school.\n\n* **We want to find:**\n    * The total number of students in the school.\n\n* **To find the total number of students, we need to add the number of girls and boys:** 308 + 318 = 626\n\n* **Therefore, there are 626 students in the school.**\n\n\nThe answer is: 626\n"
+  },
+  {
+    "question": "sekolong ho na le banana ba 315 le bashanyana ba 309 . ho boetse ho na le matichere a 772 ho na le batho ba bakae sekolong seo ?",
+    "answer": 1396.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolong ho na le banana ba 315 le bashanyana ba 309 . ho boetse ho na le matichere a 772 ho na le batho ba bakae sekolong seo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1396.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the given information:**\n   - There are 315 girls.\n   - There are 309 boys.\n   - There are 772 teachers.\n\n2. **Determine what we need to find:**\n   - We need to find the total number of people in the school.\n\n3. **Calculate the total number of students:**\n   - Add the number of girls and boys: 315 + 309 = 624 students\n\n4. **Calculate the total number of people in the school:**\n   - Add the number of students and teachers: 624 + 772 = 1396 people\n\n\nThe answer is 1396. There are 1396 people in the school. \nThe answer is: 1396"
+  },
+  {
+    "question": "sekolong ho na le banana ba 458 ho feta bashanyana . haeba ho na le banana ba 692 ho na le baithuti ba bakae sekolong seo ?",
+    "answer": 926.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolong ho na le banana ba 458 ho feta bashanyana . haeba ho na le banana ba 692 ho na le baithuti ba bakae sekolong seo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "926.0",
+    "output": "Let's break down the problem:\n\n* **Translation:** The instruction says \"There are 458 more girls than boys at school. If there are 692 girls, how many students are there at that school?\"\n\n* **Understanding the problem:** We know there are 692 girls and that there are 458 more girls than boys.\n\n* **Finding the number of boys:** To find the number of boys, we need to subtract the number of girls from the number of boys. So, 692 - 458 = 234 boys.\n\n* **Finding the total number of students:** To find the total number of students, we need to add the number of girls and the number of boys. So, 692 + 234 = 926 students.\n\n\n**Answer:** There are 926 students at that school. \nThe answer is: 926"
+  },
+  {
+    "question": "Edward o sebelisitse $ 16 ho reka libuka tse 92 tseo buka ka ' ngoe e neng e mo jella chelete e lekanang . Hona joale o na le $ 6 .",
+    "answer": 22.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Edward o sebelisitse $ 16 ho reka libuka tse 92 tseo buka ka ' ngoe e neng e mo jella chelete e lekanang . Hona joale o na le $ 6 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22.0",
+    "output": "Let's break down the problem:\n\n1. **Find the cost of one book:** Edward spent $16 on 92 books, so each book cost $16 / 92 = $0.17 (rounded to the nearest cent).\n\n2. **Calculate how much money Edward had before buying the books:**  He currently has $6 and spent $16, so he had $6 + $16 = $22 before buying the books. \n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Jack o ile a amohela di-imeile tse 4 hoseng le tse ding mantsiboya . haeba a ile a amohela di-imeile tse 5 ka letsatsi le leng le le leng ke di-imeile tse kae tseo Jack a di fumaneng thapama ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack o ile a amohela di-imeile tse 4 hoseng le tse ding mantsiboya . haeba a ile a amohela di-imeile tse 5 ka letsatsi le leng le le leng ke di-imeile tse kae tseo Jack a di fumaneng thapama ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Jack received 4 emails in the morning.**\n* **He received another set of emails in the afternoon.**\n* **He received a total of 5 emails each day.**\n\nTo find out how many emails Jack received in the afternoon, we can subtract the number of emails he received in the morning from the total number of emails he received each day.\n\nSo, Jack received 5 - 4 = 1 email in the afternoon.\n\n\n#### 1\nThe answer is: 1"
+  },
+  {
+    "question": "Jack o ile a amohela melaetsa e 6 hoseng , e 3 thapama le e 5 mantsiboea .",
+    "answer": 14.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack o ile a amohela melaetsa e 6 hoseng , e 3 thapama le e 5 mantsiboea . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "\nLet's break down the instruction:\n\n1. **\"Jack o ile a amohela melaetsa\"** means \"Jack received messages\".\n\n2. **\"e 6 hoseng\"** means \"at 6 in the morning\".\n\n3. **\"e 3 thapama\"** means \"at 3 in the afternoon\".\n\n4. **\"le e 5 mantsiboea\"** means \"and 5 in the evening\".\n\nSo, the instruction is asking us to calculate the total number of messages Jack received.\n\n\nLet me know if you want to calculate the total number of messages. \n"
+  },
+  {
+    "question": "Jack o ile a amohela melaetsa e 6 hoseng , e meraro thapama le e meng mantsiboea . haeba a ile a amohela melaetsa e 10 ka letsatsi , ke melaetsa e mekae eo Jack a ileng a e amohela thapama ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack o ile a amohela melaetsa e 6 hoseng , e meraro thapama le e meng mantsiboea . haeba a ile a amohela melaetsa e 10 ka letsatsi , ke melaetsa e mekae eo Jack a ileng a e amohela thapama ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **Jack received 6 messages in the morning.**\n* **He received 3 messages in the afternoon.**\n* **He received a total of 10 messages for the day.**\n\nTo find out how many messages Jack received in the afternoon, we can subtract the number of messages he received in the morning from the total number of messages.\n\n10 - 6 = 4\n\n**Answer:** Jack received 4 messages in the afternoon. \n"
+  },
+  {
+    "question": "Jack o ile a amohela li-imeile tse 9 ka letsatsi . haeba a ile a amohela li-imeile tse 7 hoseng ' me tse ling mantsiboea ke li-imeile tse kae tseo Jack a ileng a li amohela thapama ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Jack o ile a amohela li-imeile tse 9 ka letsatsi . haeba a ile a amohela li-imeile tse 7 hoseng ' me tse ling mantsiboea ke li-imeile tse kae tseo Jack a ileng a li amohela thapama ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Jack receives 9 emails a day.** This is our total number of emails.\n* **He received 7 emails in the morning.**  \n\nTo find out how many emails he received in the afternoon, we need to subtract the morning emails from the total number of emails.\n\n* **Total emails - Morning emails = Afternoon emails**\n\nSo, 9 - 7 = 2\n\n**Answer:** Jack received 2 emails in the afternoon. \n"
+  },
+  {
+    "question": "Paul o ile a fumana lebokose la likrayone tse 440 ka letsatsi la hae la tsoalo . Selemong sa sekolo o ile a fa metsoalle ea hae likrayone tse 111 ha a ne a lahlehetsoe ke likrayone tse 106 .",
+    "answer": 223.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul o ile a fumana lebokose la likrayone tse 440 ka letsatsi la hae la tsoalo . Selemong sa sekolo o ile a fa metsoalle ea hae likrayone tse 111 ha a ne a lahlehetsoe ke likrayone tse 106 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "223.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Start with the initial number of crayons:** Paul received 440 crayons on his birthday.\n\n2. **Subtract the lost crayons:** He lost 106 crayons, so we subtract that from the initial number: 440 - 106 = 334 crayons.\n\n3. **Subtract the crayons given away:** He gave away 111 crayons, so we subtract that from the remaining number: 334 - 111 = 223 crayons.\n\n\nLet me know if you'd like to try another problem! \nThe answer is 223"
+  },
+  {
+    "question": "Paul o ile a fumana lebokose la likrayone tse 589 bakeng sa letsatsi la hae la tsoalo . Selemong sa sekolo o ile a fa metsoalle ea hae likrayone tse 571 ha eena a ne a lahlehetsoe ke tse 161 .",
+    "answer": 410.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul o ile a fumana lebokose la likrayone tse 589 bakeng sa letsatsi la hae la tsoalo . Selemong sa sekolo o ile a fa metsoalle ea hae likrayone tse 571 ha eena a ne a lahlehetsoe ke tse 161 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "57.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Start with the total number of crayons Paul received:** Paul received 589 crayons.\n\n2. **Subtract the number of crayons he gave away:** He gave away 571 crayons.\n\n3. **Subtract the number of crayons he lost:** He lost 161 crayons.\n\n4. **Calculate the remaining number of crayons:**  589 - 571 - 161 = 57\n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Paul o fumane lebokose la likrayone tse 267 ka letsatsi la hae la tsoalo . Selemong sa sekolo o ile a lahleheloa ke likrayone tse 231 ha a ntse a fa metsoalle ea hae likrayone tse 308 . O file metsoalle ea hae likrayone tse kae ho feta tseo a li lahlehileng ?",
+    "answer": 77.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paul o fumane lebokose la likrayone tse 267 ka letsatsi la hae la tsoalo . Selemong sa sekolo o ile a lahleheloa ke likrayone tse 231 ha a ntse a fa metsoalle ea hae likrayone tse 308 . O file metsoalle ea hae likrayone tse kae ho feta tseo a li lahlehileng ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "41.0",
+    "output": "Let's break down the problem:\n\n* **Step 1: Find the difference between the number of crayons Paul received and the number he lost.** \n   267 (received) - 231 (lost) = 36 crayons\n\n* **Step 2: Find the difference between the number of crayons Paul gave away and the number he lost.**\n   308 (gave away) - 231 (lost) = 77 crayons\n\n* **Step 3:  Find the difference between the two differences.**\n   77 (gave away) - 36 (difference between received and lost) = 41 crayons\n\n\n**Answer:** Paul gave away 41 more crayons than he lost. \n"
+  },
+  {
+    "question": "Dan o na le $ 5 . O rekile ' chocolate bar ' ka $ 2 le chokolete ka $ 3 . O sebelisitse chelete e kae ho reka chokolete ho feta eo a e sebelisitseng ho reka ' chocolate bar ' ?",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan o na le $ 5 . O rekile ' chocolate bar ' ka $ 2 le chokolete ka $ 3 . O sebelisitse chelete e kae ho reka chokolete ho feta eo a e sebelisitseng ho reka ' chocolate bar ' ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n* **Dan has $5.** This is the total amount of money he has.\n* **He bought a 'chocolate bar' for $2.** This is the cost of the chocolate bar.\n* **He bought chocolate for $3.** This is the cost of the chocolate.\n\nTo find out how much more he spent on chocolate than on the chocolate bar, we need to subtract the cost of the chocolate bar from the cost of the chocolate.\n\n$3 - $2 = $1\n\n**Answer:** Dan spent $1 more on chocolate than he spent on the chocolate bar. \n"
+  },
+  {
+    "question": "Dan o na le $ 4 . O rekile chokolete ka $ 8 . Joale motsoalle oa hae o mo file $ 5 .",
+    "answer": 1.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Dan o na le $ 4 . O rekile chokolete ka $ 8 . Joale motsoalle oa hae o mo file $ 5 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break it down:\n\n1. **Dan starts with $4.**\n\n2. **He buys chocolate for $8.**  This means he spends $8, so we subtract that from his starting amount: $4 - $8 = -$4.\n\n3. **His friend gives him $5.** This means we add $5 to his current amount: -$4 + $5 = $1.\n\n\nSo, Dan has $1 left. \n"
+  },
+  {
+    "question": "Danny o bokella likatiba tsa libotlolo . o fumane likatiba tsa libotlolo tse 63 serapeng sa boikhathollo ha a ntse a lahlela tse ling tse 51 tsa khale . hona joale o na le likatiba tsa libotlolo tse 33 pokellong ea hae .",
+    "answer": 21.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Danny o bokella likatiba tsa libotlolo . o fumane likatiba tsa libotlolo tse 63 serapeng sa boikhathollo ha a ntse a lahlela tse ling tse 51 tsa khale . hona joale o na le likatiba tsa libotlolo tse 33 pokellong ea hae . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Danny found 63 bottle caps at the park.** This is the starting point.\n\n2. **He threw away 51 old bottle caps.** This means we need to subtract the number of old bottle caps from the number he found.\n\n3. **He now has 33 bottle caps in his collection.** This is the final number of bottle caps he has.\n\nTo find out how many bottle caps he has after throwing away the old ones, we need to subtract the number of old bottle caps from the number he found: 63 - 51 = 12\n\nSo, Danny has 12 bottle caps after throwing away the old ones. \n\n\n#### \n"
+  },
+  {
+    "question": "Danny o bokella likatiba tsa libotlolo le liphutheloana . o fumane likatiba tsa libotlolo tse 22 le liphutheloana tse 8 serapeng sa boikhathollo . hona joale o na le likatiba tsa libotlolo tse 28 le liphutheloana tse 63 pokellong ea hae .",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Danny o bokella likatiba tsa libotlolo le liphutheloana . o fumane likatiba tsa libotlolo tse 22 le liphutheloana tse 8 serapeng sa boikhathollo . hona joale o na le likatiba tsa libotlolo tse 28 le liphutheloana tse 63 pokellong ea hae . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "71.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Identify the given information:**\n\n   * Danny found 22 bottle caps and 8 packages at the park.\n   * He currently has 28 bottle caps and 63 packages in his collection.\n\n2. **Determine what we need to find:**\n\n   * We need to figure out how many bottle caps and packages Danny has in total in his collection.\n\n3. **Calculate the total number of bottle caps:**\n\n   * Danny found 22 bottle caps at the park and already had 28 bottle caps, so he has a total of 22 + 28 = 50 bottle caps.\n\n4. **Calculate the total number of packages:**\n\n   * Danny found 8 packages at the park and already had 63 packages, so he has a total of 8 + 63 = 71 packages.\n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Paco o ne a e-na le li-cookie tse 12 . O ile a ja li-cookie tse 16 ' me a fa motsoalle oa hae tse 21 tsa tsona . O ile a fa motsoalle oa hae li-cookie tse kae ho feta tseo a li jeleng ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paco o ne a e-na le li-cookie tse 12 . O ile a ja li-cookie tse 16 ' me a fa motsoalle oa hae tse 21 tsa tsona . O ile a fa motsoalle oa hae li-cookie tse kae ho feta tseo a li jeleng ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **Paco started with 12 cookies.**\n* **He ate 16 cookies.**  \n* **He gave 21 cookies to his friend.**\n\nTo find out how many more cookies he gave to his friend than he ate, we need to subtract the number of cookies he ate from the number of cookies he gave to his friend.\n\n21 - 16 = 5\n\n**Answer:** Paco gave his friend 5 more cookies than he ate. \n"
+  },
+  {
+    "question": "Josh o lahlehetsoe ke likotoana tse 11 . haeba a ne a e-na le likotoana tse 19 pokellong ea hae pejana o na le likotoana tse kae hona joale ?",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Josh o lahlehetsoe ke likotoana tse 11 . haeba a ne a e-na le likotoana tse 19 pokellong ea hae pejana o na le likotoana tse kae hona joale ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "Let's break down the problem:\n\n* **Josh lost 11 pieces.** This means we need to subtract 11 from his previous amount.\n* **He previously had 19 pieces.** This is the starting amount.\n\nTo find out how many pieces he has now, we subtract the number he lost from his previous amount: 19 - 11 = 8\n\n**Answer:** Josh now has 8 pieces. \n"
+  },
+  {
+    "question": "Marco le ntate oa hae ba ile ba ea kotula fragole . fragole ea hae e ne e le boima ba lik'hilograma tse 8 ha ea ntate oa hae e ne e le boima ba lik'hilograma tse 32 .",
+    "answer": 40.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Marco le ntate oa hae ba ile ba ea kotula fragole . fragole ea hae e ne e le boima ba lik'hilograma tse 8 ha ea ntate oa hae e ne e le boima ba lik'hilograma tse 32 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "40.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n\n* Marco and his father went strawberry picking.\n* Marco's strawberries weighed 8 kilograms.\n* His father's strawberries weighed 32 kilograms.\n\n2. **Determine what we need to find:**\n\n* We need to find the total weight of the strawberries they picked.\n\n3. **Calculate the total weight:**\n\n* Add the weight of Marco's strawberries to the weight of his father's strawberries: 8 kilograms + 32 kilograms = 40 kilograms.\n\n\n#### Answer: The total weight of the strawberries they picked is 40 kilograms. \n"
+  },
+  {
+    "question": "Moapehi o entse likuku tse 54 . O rekisitse tse ling tsa tsona . Haeba a ntse a e-na le likuku tse 13 tse setseng , Moapehi o rekisitse likuku tse kae ?",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Moapehi o entse likuku tse 54 . O rekisitse tse ling tsa tsona . Haeba a ntse a e-na le likuku tse 13 tse setseng , Moapehi o rekisitse likuku tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "41.0",
+    "output": "Let's break down the problem:\n\n* **Moapehi baked 54 cookies.** This is our starting point.\n* **He sold some of them.** We don't know how many he sold yet.\n* **He has 13 cookies left.** This is the number of cookies he has remaining.\n\nTo find out how many cookies he sold, we need to subtract the number of cookies he has left from the total number of cookies he baked.\n\nSo, the calculation is: 54 - 13 = 41\n\n**Answer:** Moapehi sold 41 cookies. \n"
+  },
+  {
+    "question": "Randy o na le li-block tse 58 . O sebelisa li-block tse 27 ho haha tora le li-block tse 53 ho haha ntlo . O sebelisitse li-block tse kae ho haha tora le ntlo ka kakaretso ?",
+    "answer": 80.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Randy o na le li-block tse 58 . O sebelisa li-block tse 27 ho haha tora le li-block tse 53 ho haha ntlo . O sebelisitse li-block tse kae ho haha tora le ntlo ka kakaretso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "80.0",
+    "output": "Let's break down the problem:\n\n* **Randy has 58 blocks.** This is our starting point.\n* **He uses 27 blocks to build a tower.**  \n* **He uses 53 blocks to build a house.**\n\nTo find out how many blocks he used in total, we need to add the number of blocks used for the tower and the number of blocks used for the house.\n\nSo, 27 + 53 = 80\n\n**Answer:** Randy used 80 blocks to build the tower and the house in total. \n"
+  },
+  {
+    "question": "Randy o na le li-block tse 37 . O sebelisa li-block tse 33 ho haha tora le li-block tse 13 ho haha ntlo . O sebelisitse li-block tse kae ho haha tora ho feta tseo a li sebelisitseng ho haha ntlo ?",
+    "answer": 20.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Randy o na le li-block tse 37 . O sebelisa li-block tse 33 ho haha tora le li-block tse 13 ho haha ntlo . O sebelisitse li-block tse kae ho haha tora ho feta tseo a li sebelisitseng ho haha ntlo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "20.0",
+    "output": "Let's break down the problem:\n\n* **Randy has 37 blocks.** This is our starting point.\n* **He used 33 blocks to build a tower.**\n* **He used 13 blocks to build a house.**\n\nTo find out how many more blocks he used to build the tower than the house, we need to subtract the number of blocks used for the house from the number of blocks used for the tower.\n\nSo, 33 - 13 = 20\n\n**Answer:** Randy used 20 more blocks to build the tower than he used to build the house. \n\n\nThe answer is: 20"
+  },
+  {
+    "question": "Randy o na le litene tse 86 . O sebelisa litene tse 79 ho haha tora le litene tse 82 ho haha ntlo . O sebelisitse litene tse kae ho haha ntlo ho feta tseo a li sebelisitseng ho haha tora ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Randy o na le litene tse 86 . O sebelisa litene tse 79 ho haha tora le litene tse 82 ho haha ntlo . O sebelisitse litene tse kae ho haha ntlo ho feta tseo a li sebelisitseng ho haha tora ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **Randy has 86 bricks.** This is the total number of bricks Randy has.\n* **He used 79 bricks to build a tower.** This is the number of bricks used for the tower.\n* **He used 82 bricks to build a house.** This is the number of bricks used for the house.\n\nTo find out how many more bricks he used to build the house than the tower, we need to subtract the number of bricks used for the tower from the number of bricks used for the house.\n\nSo, 82 - 79 = 3\n\n**Answer:** Randy used 3 more bricks to build the house than he used to build the tower. \n"
+  },
+  {
+    "question": "Randy o na le li-block tse 95 . O sebelisa li-block tse 20 ho haha ntlo le li-block tse 50 ho haha tora . O sebelisitse li-block tse kae ho haha tora ho feta tseo a li sebelisitseng ho haha ntlo ?",
+    "answer": 30.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Randy o na le li-block tse 95 . O sebelisa li-block tse 20 ho haha ntlo le li-block tse 50 ho haha tora . O sebelisitse li-block tse kae ho haha tora ho feta tseo a li sebelisitseng ho haha ntlo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "30.0",
+    "output": "Let's break down the problem:\n\n* **Randy has 95 blocks.** This is our starting point.\n* **He uses 20 blocks to build a house.**  \n* **He uses 50 blocks to build a tower.**\n\nTo find out how many more blocks he used to build the tower than the house, we need to subtract the number of blocks used for the house from the number of blocks used for the tower.\n\nSo, 50 - 20 = 30\n\n**Answer:** Randy used 30 more blocks to build the tower than he used to build the house. \n\n\nThe answer is: 30"
+  },
+  {
+    "question": "Randy o na le li-block tse 90 . O sebelisa li-block tse 89 ho haha ntlo le li-block tse 63 ho haha tora . O sebelisitse li-block tse kae ho haha ntlo ho feta tseo a li sebelisitseng ho haha tora ?",
+    "answer": 26.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Randy o na le li-block tse 90 . O sebelisa li-block tse 89 ho haha ntlo le li-block tse 63 ho haha tora . O sebelisitse li-block tse kae ho haha ntlo ho feta tseo a li sebelisitseng ho haha tora ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "26.0",
+    "output": "Let's break down the problem:\n\n* **Randy has 90 blocks.** This is our starting point.\n* **He used 89 blocks to build a house.**\n* **He used 63 blocks to build a tower.**\n\nTo find out how many more blocks he used to build the house than the tower, we need to subtract the number of blocks used for the tower from the number of blocks used for the house.\n\nSo, 89 - 63 = 26\n\n**Answer:** Randy used 26 more blocks to build the house than he used to build the tower. \n"
+  },
+  {
+    "question": "u se u balile libuka tse 8 tsa letoto la ' Crazy Silly School ' . haeba ho na le libuka tse 14 tse fapaneng letotong la ' Crazy Silly School ' u sa ntse u lokela ho bala tse ling tse kae ?",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n u se u balile libuka tse 8 tsa letoto la ' Crazy Silly School ' . haeba ho na le libuka tse 14 tse fapaneng letotong la ' Crazy Silly School ' u sa ntse u lokela ho bala tse ling tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break this down:\n\n* **You've read 8 books:** This is the starting point.\n* **There are 14 books in total:** This is the total number of books in the series.\n* **You need to find out how many more books you need to read:** This is the goal.\n\nTo find out how many more books you need to read, we need to subtract the number of books you've already read from the total number of books.\n\nSo, 14 - 8 = 6\n\n**Answer:** You still need to read 6 more books. \n"
+  },
+  {
+    "question": "O ile a ea bona ha ho kotuloa lilamunu . o ile a fumana hore ba kotula mekotla e 8 ka letsatsi . ho tla nka matsatsi a makae ho kotula mekotla e 24 ea lilamunu ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n O ile a ea bona ha ho kotuloa lilamunu . o ile a fumana hore ba kotula mekotla e 8 ka letsatsi . ho tla nka matsatsi a makae ho kotula mekotla e 24 ea lilamunu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "24.0",
+    "output": "Let's break this down:\n\n* **They harvest 8 bags of oranges per day.** This means that every day, they collect 8 bags of oranges.\n* **We want to know how many days it will take to harvest 24 bags of oranges.**  \n\nTo find out how many days it will take, we need to divide the total number of bags we want to harvest by the number of bags harvested per day.\n\nSo, 24 bags / 8 bags per day = 3 days.\n\n\nIt will take **3 days** to harvest 24 bags of oranges. \n"
+  },
+  {
+    "question": "o ile a ea bona lilamunu li kotuloa . o ile a fumana hore ba kotula mekotla e 16 ka letsatsi ' me mokotla ka mong o na le lilamunu tse 57 . ho tla nka matsatsi a makae ho kotula mekotla e 80 ea lilamunu ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n o ile a ea bona lilamunu li kotuloa . o ile a fumana hore ba kotula mekotla e 16 ka letsatsi ' me mokotla ka mong o na le lilamunu tse 57 . ho tla nka matsatsi a makae ho kotula mekotla e 80 ea lilamunu ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Find the total number of oranges harvested per day:**\n   - They harvest 16 baskets per day.\n   - Each basket contains 57 oranges.\n   - Total oranges harvested per day = 16 baskets * 57 oranges/basket = 912 oranges\n\n2. **Find the number of days needed to harvest 80 baskets:**\n   - They need to harvest 80 baskets.\n   - They harvest 16 baskets per day.\n   - Number of days needed = 80 baskets / 16 baskets/day = 5 days\n\n\nThe answer is 5. \n"
+  },
+  {
+    "question": "o ile a ea bona lilamunu li kotuloa . o ile a fumana hore ba kotutse mekotla e 54 ea lilamunu . ho ile ha nka matsatsi a makae ho li kotula haeba ba kotutse mekotla e 18 ea lilamunu ka letsatsi ?",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n o ile a ea bona lilamunu li kotuloa . o ile a fumana hore ba kotutse mekotla e 54 ea lilamunu . ho ile ha nka matsatsi a makae ho li kotula haeba ba kotutse mekotla e 18 ea lilamunu ka letsatsi ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n* **They harvested 54 bags of oranges.** This is the total amount of oranges they harvested.\n* **They harvested 18 bags of oranges per day.** This is the amount of oranges they harvested each day.\n\nTo find out how many days it took to harvest all the oranges, we need to divide the total amount of oranges harvested by the amount of oranges harvested per day.\n\nSo, 54 bags of oranges / 18 bags of oranges per day = 3 days.\n\n\nIt took them **3 days** to harvest all the oranges. \n"
+  },
+  {
+    "question": "Likamore tsa Jesse li bolelele ba limithara tse 19 le bophara ba limithara tse 18 . haeba a e - na le likamore tse 20 kaofela , o hloka k'hapete e kae ho koahela fatše likamoreng tsohle ?",
+    "answer": 6840.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Likamore tsa Jesse li bolelele ba limithara tse 19 le bophara ba limithara tse 18 . haeba a e - na le likamore tse 20 kaofela , o hloka k'hapete e kae ho koahela fatše likamoreng tsohle ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6840.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * Each room is 19 meters long and 18 meters wide.\n    * Jesse has a total of 20 rooms.\n\n* **We need to find:**\n    * How many carpets are needed to cover the floor of all the rooms.\n\n* **To find the answer, we need to calculate the area of each room and then multiply that by the number of rooms.**\n\nLet's calculate the area of one room:\n\n* Area of one room = length x width\n* Area of one room = 19 meters x 18 meters\n* Area of one room = 342 square meters\n\nNow, let's calculate the total area of all the rooms:\n\n* Total area = area of one room x number of rooms\n* Total area = 342 square meters x 20 rooms\n* Total area = 6840 square meters\n\nTherefore, Jesse needs 6840 carpets to cover the floor of all the rooms.\n\n\n#### 6840\nThe answer is: 6840"
+  },
+  {
+    "question": "ba ile ba etsa qeto ea ho tšoara mokete ka jareteng ea bona e ka morao . ba na le litafole tse peli tseo e ' ngoe le e ' ngoe ea tsona e nang le palo e lekanang ea litulo . haeba ho na le litulo tse 12 ka jareteng e ka morao ho na le litulo tse kae tafoleng ka ' ngoe ?",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ba ile ba etsa qeto ea ho tšoara mokete ka jareteng ea bona e ka morao . ba na le litafole tse peli tseo e ' ngoe le e ' ngoe ea tsona e nang le palo e lekanang ea litulo . haeba ho na le litulo tse 12 ka jareteng e ka morao ho na le litulo tse kae tafoleng ka ' ngoe ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break this problem down:\n\n* **They have two tables:** This means we need to divide the total number of chairs by 2.\n* **Equal number of chairs:** This means each table has the same number of chairs.\n* **12 chairs in the backyard:** This is the total number of chairs we need to divide.\n\nTo find the number of chairs at each table, we divide the total number of chairs by the number of tables: 12 chairs / 2 tables = 6 chairs per table.\n\n\n#### 6\nThe answer is: 6"
+  },
+  {
+    "question": "ba ile ba etsa qeto ea ho tšoara mokete ka jareteng ea bona ea ka morao . haeba ba e-na le litafole tse 11 ' me sete ka ' ngoe e e-na le litulo tse 13 ba na le litulo tse kae ka jareteng ea ka morao ?",
+    "answer": 143.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ba ile ba etsa qeto ea ho tšoara mokete ka jareteng ea bona ea ka morao . haeba ba e-na le litafole tse 11 ' me sete ka ' ngoe e e-na le litulo tse 13 ba na le litulo tse kae ka jareteng ea ka morao ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "143.0",
+    "output": "Let's break down the problem:\n\n* **They have 11 tables.**\n* **Each table has 13 chairs.**\n\nTo find the total number of chairs, we need to multiply the number of tables by the number of chairs per table.\n\n11 tables * 13 chairs/table = 143 chairs\n\n**Answer:** They have 143 chairs in the backyard. \n"
+  },
+  {
+    "question": "ba ile ba etsa qeto ea ho tšoara mokete ka jareteng ea bona e ka morao . ba na le litafole tse 4 ' me sete ka ' ngoe e na le litulo tse 3 . haeba ho tla ba le batho ba 14 moketeng oo ba tla tlameha ho reka litulo tse ling tse kae ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ba ile ba etsa qeto ea ho tšoara mokete ka jareteng ea bona e ka morao . ba na le litafole tse 4 ' me sete ka ' ngoe e na le litulo tse 3 . haeba ho tla ba le batho ba 14 moketeng oo ba tla tlameha ho reka litulo tse ling tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Tables:** They have 4 tables.\n* **Chairs per set:** Each set has 3 chairs.\n* **Total chairs:**  They have 4 tables * 3 chairs per table = 12 chairs.\n* **Guests:** They are expecting 14 guests.\n* **Additional chairs needed:** They need 14 guests - 12 chairs = 2 additional chairs.\n\n\nAnswer: They will need to buy 2 more chairs. \n"
+  },
+  {
+    "question": "Lewis o fumana $ 28 beke le beke nakong ea libeke tse 1091 tsa kotulo . o boetse o fumana $ 939 ka beke bakeng sa ho sebetsa nako e eketsehileng . haeba a sebetsa nako e eketsehileng beke le beke o fumana chelete e kae nakong ea kotulo ?",
+    "answer": 1054997.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis o fumana $ 28 beke le beke nakong ea libeke tse 1091 tsa kotulo . o boetse o fumana $ 939 ka beke bakeng sa ho sebetsa nako e eketsehileng . haeba a sebetsa nako e eketsehileng beke le beke o fumana chelete e kae nakong ea kotulo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1057517.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Calculate Lewis's weekly earnings from farming:**\n\n   Lewis earns $28 per week from farming.\n\n2. **Calculate Lewis's total earnings from farming over 1091 weeks:**\n\n   Total earnings from farming = $28/week * 1091 weeks = $30548\n\n3. **Calculate Lewis's total earnings from overtime work over 1091 weeks:**\n\n   Total earnings from overtime work = $939/week * 1091 weeks = $1026969\n\n4. **Calculate Lewis's total earnings over 1091 weeks:**\n\n   Total earnings = Total earnings from farming + Total earnings from overtime work\n   Total earnings = $30548 + $1026969 = $1057517\n\nTherefore, Lewis earns a total of $1057517 during the 1091 weeks of farming.\n\n\nThe answer is: 1057517"
+  },
+  {
+    "question": "Lewis o fumana $ 491 beke le beke libekeng tse 1181 tsa kotulo haeba a tlameha ho lefa $ 216 rente beke le beke chelete eo a tla ba le eona qetellong ea kotulo ke bokae ?",
+    "answer": 324775.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lewis o fumana $ 491 beke le beke libekeng tse 1181 tsa kotulo haeba a tlameha ho lefa $ 216 rente beke le beke chelete eo a tla ba le eona qetellong ea kotulo ke bokae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "324295.0",
+    "output": "Let's break down the problem step by step:\n\n**1. Calculate Lewis's total earnings:**\n\n* Lewis earns $491 per week.\n* He works for 1181 weeks.\n* Total earnings = $491 * 1181 = $579,991\n\n**2. Calculate Lewis's total rent payments:**\n\n* Lewis pays $216 in rent per week.\n* He works for 1181 weeks.\n* Total rent payments = $216 * 1181 = $255,696\n\n**3. Calculate Lewis's net earnings:**\n\n* Net earnings = Total earnings - Total rent payments\n* Net earnings = $579,991 - $255,696 = $324,295\n\n\n#### 324295\nThe answer is: 324295"
+  },
+  {
+    "question": "Brian o ile a sheba libuka le limakasine tsa hae . haeba a e-na le libuka tse 27 le limakasine tse 80 sehatsetsing se seng le se seng sa libuka tsa hae tse 23 o na le libuka tse kae ka kakaretso ?",
+    "answer": 621.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Brian o ile a sheba libuka le limakasine tsa hae . haeba a e-na le libuka tse 27 le limakasine tse 80 sehatsetsing se seng le se seng sa libuka tsa hae tse 23 o na le libuka tse kae ka kakaretso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Books and Magazines:** Brian has 27 books and 80 magazines.\n\n2. **Total Items:**  He has a total of 27 + 80 = 107 books and magazines.\n\n3. **Number of Bookcases:** He has 23 bookcases.\n\n4. **Items per Bookcase:**  To find out how many books he has in total, we need to divide the total number of items by the number of bookcases.\n\n5. **Total Books:** 107 items / 23 bookcases = 4.65 items per bookcase.\n\n\nSince we can't have fractions of books, this means Brian has an average of 4 books per bookcase. \n\n\nLet me know if you'd like to explore a different scenario! \n"
+  },
+  {
+    "question": "Lebili la Ferris Park le na le litulo tse ' nè . Haeba batho ba 20 ba ka palama lebili ka nako e le ' ngoe , setulo ka seng se ka tšoara batho ba bakae ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Lebili la Ferris Park le na le litulo tse ' nè . Haeba batho ba 20 ba ka palama lebili ka nako e le ' ngoe , setulo ka seng se ka tšoara batho ba bakae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem:\n\n* **The Ferris wheel has 4 seats.** This means there are 4 individual seats on the Ferris wheel.\n* **20 people can ride the Ferris wheel at once.** This means that all 4 seats are filled with people.\n\nTo find out how many people each seat can hold, we divide the total number of people by the number of seats:\n\n20 people / 4 seats = 5 people per seat\n\n**Answer:** Each seat can hold 5 people. \n"
+  },
+  {
+    "question": "lebili la ferris serapeng sa boikhathollo sa paradeise le na le litulo tse nyane tse 2 le litulo tse kholo tse 23 . setulo se seng le se seng se senyenyane se ka nka batho ba 14 ' me setulo se seholo se ka nka batho ba 54 . ke batho ba bakae ba ka palameng lebili la ferris litulong tse nyane ?",
+    "answer": 28.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n lebili la ferris serapeng sa boikhathollo sa paradeise le na le litulo tse nyane tse 2 le litulo tse kholo tse 23 . setulo se seng le se seng se senyenyane se ka nka batho ba 14 ' me setulo se seholo se ka nka batho ba 54 . ke batho ba bakae ba ka palameng lebili la ferris litulong tse nyane ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "28.0",
+    "output": "Let's break down the problem:\n\n* **Small seats:** There are 2 small seats.\n* **Capacity of each small seat:** Each small seat can hold 14 people.\n* **Total capacity of small seats:** 2 small seats * 14 people per seat = 28 people\n\nSo, a total of 28 people can ride on the Ferris wheel in the small seats. \n\n\nThe answer is: 28"
+  },
+  {
+    "question": "Batho ba 16 ba ka palama lebili la Ferris ka nako e le ' ngoe serapeng sa boikhathollo sa paradeise . haeba lebili la Ferris le na le litulo tse 4 , setulo ka seng se ka tšoara batho ba bakae ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Batho ba 16 ba ka palama lebili la Ferris ka nako e le ' ngoe serapeng sa boikhathollo sa paradeise . haeba lebili la Ferris le na le litulo tse 4 , setulo ka seng se ka tšoara batho ba bakae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's break down the problem:\n\n* **We know:** 16 people can fit on the Ferris wheel at once.\n* **We also know:** The Ferris wheel has 4 seats.\n\n* **We want to find:** How many people can fit in each seat.\n\nTo find this, we need to divide the total number of people (16) by the number of seats (4):\n\n16 people / 4 seats = 4 people per seat\n\n**Answer:** Each seat can hold 4 people. \n"
+  },
+  {
+    "question": "re laetse li-pizza tse 17 . pizza ka ' ngoe e na le likotoana tse 4 . haeba re le 25 ho na le likotoana tse kae tsa pizza ka kakaretso ?",
+    "answer": 68.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n re laetse li-pizza tse 17 . pizza ka ' ngoe e na le likotoana tse 4 . haeba re le 25 ho na le likotoana tse kae tsa pizza ka kakaretso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "68.0",
+    "output": "Let's break this down:\n\n* **We ordered 17 pizzas.**\n* **Each pizza has 4 slices.**\n* **There are 25 of us.**\n\nTo find the total number of pizza slices, we need to multiply the number of pizzas by the number of slices per pizza:\n\n17 pizzas * 4 slices/pizza = 68 slices\n\nSo, there are a total of **68** slices of pizza. \n"
+  },
+  {
+    "question": "re laetse li-pizza tse 9 . pizza ka ' ngoe e na le likotoana tse 10 . haeba re le babeli ke likotoana tse kae tsa pizza tseo e mong le e mong oa rōna a li fumanang haeba li arotsoe ka ho lekana ?",
+    "answer": 45.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n re laetse li-pizza tse 9 . pizza ka ' ngoe e na le likotoana tse 10 . haeba re le babeli ke likotoana tse kae tsa pizza tseo e mong le e mong oa rōna a li fumanang haeba li arotsoe ka ho lekana ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "45.0",
+    "output": "Let's break it down:\n\n1. **We ordered 9 pizzas.**\n2. **Each pizza has 10 slices.**\n3. **We are 2 people.**\n\nTo find out how many slices each person gets, we need to find the total number of slices and then divide it by the number of people.\n\n* **Total slices:** 9 pizzas * 10 slices/pizza = 90 slices\n* **Slices per person:** 90 slices / 2 people = 45 slices/person\n\nSo, each person gets 45 slices of pizza.\n\n\nThe answer is: 45"
+  },
+  {
+    "question": "Paige o ne a thusa ' mè oa hae ho lema lipalesa ' me ba lema lipeo tse 36 hammoho . ba beha lipeo tse 12 sefateng ka seng sa lipalesa ' me ke lipeo tse 58 feela tse ileng tsa hōla ho ba lipalesa sefateng ka seng sa lipalesa .",
+    "answer": 3.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige o ne a thusa ' mè oa hae ho lema lipalesa ' me ba lema lipeo tse 36 hammoho . ba beha lipeo tse 12 sefateng ka seng sa lipalesa ' me ke lipeo tse 58 feela tse ileng tsa hōla ho ba lipalesa sefateng ka seng sa lipalesa . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "5.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Identify the key information:**\n    * Paige and her mom planted 36 seeds together.\n    * They planted 12 seeds in each flower pot.\n    * Only 58 seeds grew into flowers in each flower pot.\n\n2. **Determine what we need to find:**\n    * We need to find out how many flower pots they planted.\n\n3. **Set up an equation:**\n    * Let 'x' represent the number of flower pots.\n    * We know that they planted 12 seeds in each pot, so the total number of seeds planted is 12x.\n    * We also know that only 58 seeds grew into flowers in each pot.\n\n4. **Solve for 'x':**\n    * We can set up the equation: 12x = 58\n    * To solve for 'x', we divide both sides of the equation by 12: x = 58/12\n    * Simplifying the fraction, we get x = 4.83\n\n5. **Interpret the result:**\n    * Since we can't have a fraction of a flower pot, we round up to the nearest whole number.\n\n\n    Therefore, Paige and her mom planted 5 flower pots. \n"
+  },
+  {
+    "question": "Paige o ne a thusa ' mè oa hae ho lema lipalesa ' me ba lema lipeo tse 55 hammoho . ba beha lipeo tse 15 sefateng ka seng sa lipalesa ' me ke lipeo tse 60 feela tse ileng tsa hōla ho ba lipalesa sefateng ka seng sa lipalesa . lipalesa tse kae tseo ba ileng ba li hlahisa ?",
+    "answer": 220.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige o ne a thusa ' mè oa hae ho lema lipalesa ' me ba lema lipeo tse 55 hammoho . ba beha lipeo tse 15 sefateng ka seng sa lipalesa ' me ke lipeo tse 60 feela tse ileng tsa hōla ho ba lipalesa sefateng ka seng sa lipalesa . lipalesa tse kae tseo ba ileng ba li hlahisa ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "180.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mom planted 55 seeds together.**\n* **They planted 15 seeds in each flower pot.**\n* **Only 60 seeds grew into flowers in each flower pot.**\n\nTo find out how many flowers they grew, we need to figure out how many flower pots they planted in total.  \n\n* **Divide the total number of seeds by the number of seeds per flower pot:** 55 seeds / 15 seeds per pot = 3.67 flower pots.\n\nSince we can't have a fraction of a flower pot, we know they planted 3 flower pots.\n\n* **Multiply the number of flower pots by the number of flowers that grew in each pot:** 3 flower pots * 60 flowers per pot = 180 flowers.\n\n\n**Answer:** They grew 180 flowers. \n"
+  },
+  {
+    "question": "Paige o ne a thusa ' mè oa hae ho lema lipalesa ' me ba beha lipeo tse 10 sefateng ka seng sa lipalesa . haeba ba ne ba lema lipeo tse 60 kaofela ha tsona ba ne ba e - na le lipalesa tse kae ?",
+    "answer": 6.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Paige o ne a thusa ' mè oa hae ho lema lipalesa ' me ba beha lipeo tse 10 sefateng ka seng sa lipalesa . haeba ba ne ba lema lipeo tse 60 kaofela ha tsona ba ne ba e - na le lipalesa tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "6.0",
+    "output": "Let's break down the problem:\n\n* **Paige and her mom planted 10 seeds in each flower pot.** This means that each flower pot will have 10 flowers.\n* **They planted a total of 60 seeds.**  \n\nTo find out how many flower pots they had, we need to divide the total number of seeds by the number of seeds per pot:\n\n60 seeds / 10 seeds per pot = 6 flower pots\n\n**Answer:** They had 6 flower pots. \n"
+  },
+  {
+    "question": "Matthew o ne a e-na le li-cracker tse 22 le likuku tse 34 . haeba Matthew a ne a fa metsoalle ea hae e 11 palo e lekanang ea li-cracker le likuku , motho ka mong o ne a ja li-cracker tse kae ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Matthew o ne a e-na le li-cracker tse 22 le likuku tse 34 . haeba Matthew a ne a fa metsoalle ea hae e 11 palo e lekanang ea li-cracker le likuku , motho ka mong o ne a ja li-cracker tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n1. **Total crackers:** Matthew had 22 crackers.\n2. **Total cookies:** Matthew had 34 cookies.\n3. **Number of friends:** Matthew gave to 11 friends.\n4. **Equal distribution:** He gave an equal number of crackers and cookies to each friend.\n\nTo find out how many crackers each friend received, we need to divide the total number of crackers by the number of friends:\n\n22 crackers / 11 friends = 2 crackers per friend\n\n**Answer:** Each friend ate 2 crackers. \n"
+  },
+  {
+    "question": "Matthew o ne a e-na le li-cracker tse 14 le likuku tse 21 . haeba Matthew a ne a fa metsoalle ea hae e 7 palo e lekanang ea li-cracker le likuku , motho ka mong o ne a ja li-cracker le likuku tse kae ?",
+    "answer": 5.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Matthew o ne a e-na le li-cracker tse 14 le likuku tse 21 . haeba Matthew a ne a fa metsoalle ea hae e 7 palo e lekanang ea li-cracker le likuku , motho ka mong o ne a ja li-cracker le likuku tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "3.0",
+    "output": "Let's break down the problem:\n\n1. **Total crackers:** Matthew had 14 crackers.\n2. **Total cookies:** Matthew had 21 cookies.\n3. **Number of friends:** Matthew gave to 7 friends.\n\nTo find out how many crackers and cookies each friend received, we need to divide the total number of crackers and cookies by the number of friends.\n\n4. **Crackers per friend:** 14 crackers / 7 friends = 2 crackers per friend.\n5. **Cookies per friend:** 21 cookies / 7 friends = 3 cookies per friend.\n\n\nTherefore, each friend received 2 crackers and 3 cookies. \n"
+  },
+  {
+    "question": "Matthew o ile a fa metsoalle ea hae e 18 palo e lekanang ea li-cracker . haeba a ne a e-na le li-cracker tse 36 motho ka mong o ne a ja li-cracker tse kae ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Matthew o ile a fa metsoalle ea hae e 18 palo e lekanang ea li-cracker . haeba a ne a e-na le li-cracker tse 36 motho ka mong o ne a ja li-cracker tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **Matthew gave out crackers to 18 friends.** This means he divided his crackers equally among his friends.\n* **He had 36 crackers in total.** This is the total number of crackers he started with.\n\nTo find out how many crackers each friend ate, we need to divide the total number of crackers by the number of friends:\n\n36 crackers / 18 friends = 2 crackers per friend\n\n**Answer:** Each friend ate 2 crackers. \n"
+  },
+  {
+    "question": "Matthew o ile a fa metsoalle ea hae e mene palo e lekanang ea li-cracker le likuku . haeba qalong a ne a e-na le li-cracker tse 32 le likuku tse 98 motho ka mong o ne a ja li-cracker tse kae ?",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Matthew o ile a fa metsoalle ea hae e mene palo e lekanang ea li-cracker le likuku . haeba qalong a ne a e-na le li-cracker tse 32 le likuku tse 98 motho ka mong o ne a ja li-cracker tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "8.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Identify the key information:**\n\n* Matthew gave an equal number of crackers and cookies to his four friends.\n* He initially had 32 crackers.\n* He had 98 cookies.\n\n2. **Determine the number of crackers and cookies given to each friend:**\n\n* Since he gave an equal number of crackers and cookies, he gave each friend 32 crackers / 4 friends = 8 crackers.\n* He also gave each friend 98 cookies / 4 friends = 24.5 cookies.\n\n3. **Focus on the question:**\n\n* The question asks how many crackers each friend ate.\n\n4. **Answer:**\n\n* Each friend ate 8 crackers.\n\n\nThe answer is: 8"
+  },
+  {
+    "question": "sekolo se rera leeto la sekolo . Sekolo sena se na le litlelase tse 66 . Ho na le baithuti ba 102 sekolong ' me ho na le litulo tse 8 ka bese e ' ngoe le e ' ngoe ea sekolo . haeba baithuti ba 22 ba sa batle ho ea leetong leo , ho hlokahala libese tse kae ho ea leetong leo ?",
+    "answer": 10.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolo se rera leeto la sekolo . Sekolo sena se na le litlelase tse 66 . Ho na le baithuti ba 102 sekolong ' me ho na le litulo tse 8 ka bese e ' ngoe le e ' ngoe ea sekolo . haeba baithuti ba 22 ba sa batle ho ea leetong leo , ho hlokahala libese tse kae ho ea leetong leo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Calculate the total number of students going on the trip:**\n   - Start with the total number of students: 102\n   - Subtract the number of students who don't want to go: 22\n   - Total students going on the trip: 102 - 22 = 80\n\n2. **Calculate the number of buses needed:**\n   - Divide the total number of students going on the trip by the number of seats per bus: 80 / 8 = 10\n\n3. **Answer:**\n   - It will take **10** buses to take all the students on the trip.\n\n\n#### 10\nThe answer is: 10"
+  },
+  {
+    "question": "sekolo se rera leeto la sekolo . Sekolo se na le litlelase tse 72 . Ho na le litulo tse 3 ka bese e ' ngoe le e ' ngoe ea sekolo . haeba ho na le baithuti ba 111 sekolong ka kakaretso ho hlokahala libese tse kae ho nka leeto leo ?",
+    "answer": 37.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolo se rera leeto la sekolo . Sekolo se na le litlelase tse 72 . Ho na le litulo tse 3 ka bese e ' ngoe le e ' ngoe ea sekolo . haeba ho na le baithuti ba 111 sekolong ka kakaretso ho hlokahala libese tse kae ho nka leeto leo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "37.0",
+    "output": "Let's break down the problem:\n\n* **The school has 72 classrooms.** This information is not directly relevant to the number of buses needed.\n* **There are 3 seats on each school bus.** This is important information because it tells us how many students can fit on each bus.\n* **There are 111 students in the school in total.** This is the number of students we need to transport.\n\nTo find out how many buses are needed, we need to divide the total number of students by the number of seats on each bus:\n\n111 students / 3 seats per bus = 37 buses\n\n**Answer:** The school needs 37 buses to take the trip. \n\n\nThe answer is: 37"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le maqephe a 392 ' me o ne a bala maqephe a 14 ka letsatsi .",
+    "answer": 28.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le maqephe a 392 ' me o ne a bala maqephe a 14 ka letsatsi . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "28.0",
+    "output": "Let's break down the problem:\n\n1. **Identify the key information:**\n\n* Frank is reading a book.\n* The book has 392 pages.\n* He reads 14 pages per day.\n\n2. **Determine what we need to find:**\n\n* We need to find out how many days it will take Frank to finish the book.\n\n3. **Set up the calculation:**\n\n* To find the number of days, we need to divide the total number of pages by the number of pages read per day.\n\n4. **Calculate:**\n\n* 392 pages / 14 pages/day = 28 days\n\n\nLet me know if you'd like to try another problem! \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . O ne a bala maqephe a 22 ka letsatsi ' me ho mo nkile matsatsi a 569 ho qeta buka eo .",
+    "answer": 12518.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . O ne a bala maqephe a 22 ka letsatsi ' me ho mo nkile matsatsi a 569 ho qeta buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12518.0",
+    "output": "Let's break down the problem:\n\n* **We know:**\n    * Frank read 22 pages per day.\n    * It took him 569 days to finish the book.\n\n* **We want to find:**\n    * The total number of pages in the book.\n\n* **To solve this, we can use the following formula:**\n    * Total pages = Pages per day * Number of days\n\nLet's plug in the values:\n\n* Total pages = 22 pages/day * 569 days\n\nNow, let's calculate:\n\n* Total pages = 12518 pages\n\n\nLet me know if you have any other questions. \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le maqephe a 612 a arohaneng ka ho lekana likhaolong tse 24 . Ho ile ha nka Frank matsatsi a 6 ho qeta buka eo .",
+    "answer": 102.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le maqephe a 612 a arohaneng ka ho lekana likhaolong tse 24 . Ho ile ha nka Frank matsatsi a 6 ho qeta buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "102.0",
+    "output": "Let's break down the problem:\n\n1. **Find the number of pages per chapter:**  The book has 612 pages divided into 24 chapters, so each chapter has 612 / 24 = 25.5 pages.\n\n2. **Calculate the number of pages read per day:** Frank finished the book in 6 days, so he read 612 / 6 = 102 pages per day.\n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le maqephe a 555 a arohaneng ka ho lekana likhaolong tse 5 . Ho ile ha nka Frank matsatsi a 220 ho qeta buka eo .",
+    "answer": 111.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le maqephe a 555 a arohaneng ka ho lekana likhaolong tse 5 . Ho ile ha nka Frank matsatsi a 220 ho qeta buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.0",
+    "output": "Let's break down the problem:\n\n1. **Find the number of pages per chapter:** The book has 555 pages divided into 5 chapters, so each chapter has 555 / 5 = 111 pages.\n\n2. **Calculate the number of chapters read per day:** Frank finished the book in 220 days, so he read 1 chapter per day (220 days / 220 days = 1 chapter).\n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka ena e ne e e-na le maqephe a 193 a arotsoe ka ho lekana likhaolong tse 15 . Ho ile ha nka Frank matsatsi a 660 ho qeta buka eo .",
+    "answer": 44.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka ena e ne e e-na le maqephe a 193 a arotsoe ka ho lekana likhaolong tse 15 . Ho ile ha nka Frank matsatsi a 660 ho qeta buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12.87",
+    "output": "Let's break down the problem:\n\n1. **Find the number of pages per chapter:**  The book has 193 pages divided into 15 chapters, so each chapter has 193 / 15 = 12.87 pages (approximately).\n\n2. **Calculate the number of chapters read per day:** Frank finished the book in 660 days, so he read an average of 1 chapter per day (660 days / 15 chapters = 44 days per chapter).\n\n3. **Determine the total number of pages read per day:** Since each chapter has approximately 12.87 pages, Frank read approximately 12.87 pages per day.\n\n\nLet me know if you'd like me to elaborate on any of these steps! \n"
+  },
+  {
+    "question": "Frank o ne a bala libuka tse ling . Buka ka ' ngoe e ne e e - na le maqephe a 249 ' me ho ile ha nka Frank matsatsi a mararo ho qeta buka ka ' ngoe .",
+    "answer": 83.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala libuka tse ling . Buka ka ' ngoe e ne e e - na le maqephe a 249 ' me ho ile ha nka Frank matsatsi a mararo ho qeta buka ka ' ngoe . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "249.0",
+    "output": "Let's break down the problem:\n\n* **Frank read some books.** This tells us that Frank read more than one book.\n* **Each book had 249 pages.** This is the number of pages in each book.\n* **It took Frank three days to finish each book.** This is the time it took Frank to read each book.\n\n\nLet me know what you want to calculate. For example, do you want to know:\n\n* The total number of pages Frank read?\n* The total number of days it took Frank to read all the books?\n* The number of books Frank read? \n\n\nLet me know and I can help you calculate it! \n"
+  },
+  {
+    "question": "Frank o ne a bala libuka tse ling . Buka ka ' ngoe e ne e e - na le maqephe a 66 ' me ho ile ha nka Frank matsatsi a 12 ho qeta buka ka ' ngoe .",
+    "answer": 41.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala libuka tse ling . Buka ka ' ngoe e ne e e - na le maqephe a 66 ' me ho ile ha nka Frank matsatsi a 12 ho qeta buka ka ' ngoe . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "12.0",
+    "output": "Let's break down the problem:\n\n* **Frank read some books.**  This tells us we're dealing with multiple books.\n* **Each book had 66 pages.** This is the number of pages in each book.\n* **It took Frank 12 days to finish each book.** This is the time it took him to read one book.\n\n\nLet me know what you want to find out about Frank's reading. For example, do you want to know:\n\n* How many books did Frank read?\n* How many pages did Frank read in total?\n* How many days did it take Frank to read all the books? \n\nLet me know and I can help you calculate the answer! \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Ho ile ha mo nka matsatsi a 16 ho e qeta . Haeba buka eo e ne e e - na le maqephe a 112 o ne a bala maqephe a makae ka letsatsi ?",
+    "answer": 7.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Ho ile ha mo nka matsatsi a 16 ho e qeta . Haeba buka eo e ne e e - na le maqephe a 112 o ne a bala maqephe a makae ka letsatsi ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "7.0",
+    "output": "Let's break down the problem:\n\n* **Frank finished reading a book he loved.** This tells us that Frank completed the book.\n* **It took him 16 days to finish it.** This is the total number of days Frank spent reading.\n* **The book had 112 pages.** This is the total number of pages in the book.\n\nTo find out how many pages Frank read per day, we need to divide the total number of pages by the total number of days.\n\nSo, 112 pages / 16 days = 7 pages per day.\n\n**Answer:** Frank read 7 pages per day. \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . o ne a bala maqephe a 8 ka letsatsi . haeba buka eo e ne e e-na le maqephe a 576 o ile a nka matsatsi a makae ho qeta buka eo ?",
+    "answer": 72.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . o ne a bala maqephe a 8 ka letsatsi . haeba buka eo e ne e e-na le maqephe a 576 o ile a nka matsatsi a makae ho qeta buka eo ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "72.0",
+    "output": "Let's break down the problem:\n\n* **Frank read 8 pages per day.** This means he reads 8 pages every day.\n* **The book had 576 pages.** This is the total number of pages in the book.\n\nTo find out how many days it took Frank to finish the book, we need to divide the total number of pages by the number of pages he read per day.\n\nSo, 576 pages / 8 pages per day = 72 days.\n\n\n#### 72\nThe answer is: 72"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e - na le likhaolo tse 41 ' me e ' ngoe le e ' ngoe e na le maqephe a 450 . Ho ile ha nka Frank matsatsi a 30 hore a qete buka eo .",
+    "answer": 15.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e - na le likhaolo tse 41 ' me e ' ngoe le e ' ngoe e na le maqephe a 450 . Ho ile ha nka Frank matsatsi a 30 hore a qete buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "615.0",
+    "output": "Let's break down the problem:\n\n1. **Calculate the total number of pages:** 41 chapters * 450 pages/chapter = 18450 pages\n\n2. **Calculate the number of pages read per day:** 18450 pages / 30 days = 615 pages/day\n\n\nLet me know if you'd like to explore any other aspects of this problem! \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le likhaolo tse 3 , e ' ngoe le e ' ngoe e e-na le maqephe a 594 . Ho ile ha nka Frank matsatsi a 607 hore a qete buka eo .",
+    "answer": 198.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e-na le likhaolo tse 3 , e ' ngoe le e ' ngoe e e-na le maqephe a 594 . Ho ile ha nka Frank matsatsi a 607 hore a qete buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.94",
+    "output": "Let's break down the problem:\n\n1. **Calculate the total number of pages:** Since each chapter has 594 pages, and there are 3 chapters, the total number of pages in the book is 594 * 3 = 1782 pages.\n\n2. **Calculate the number of pages read per day:** To find out how many pages Frank read per day, we divide the total number of pages by the number of days it took him to finish the book: 1782 pages / 607 days = 2.94 pages per day (approximately).\n\n\nLet me know if you'd like me to elaborate on any of these steps! \n"
+  },
+  {
+    "question": "Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e - na le likhaolo tse peli , e ' ngoe le e ' ngoe e le maqephe a 405 . Ho ile ha nka Frank matsatsi a 664 ho qeta buka eo .",
+    "answer": 332.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Frank o ne a bala buka eo a e ratang haholo . Buka eo e ne e e - na le likhaolo tse peli , e ' ngoe le e ' ngoe e le maqephe a 405 . Ho ile ha nka Frank matsatsi a 664 ho qeta buka eo . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "1.22",
+    "output": "Let's break down the problem:\n\n1. **Calculate the total number of pages:** Since the book has two parts, each with 405 pages, the total number of pages is 2 * 405 = 810 pages.\n\n2. **Calculate the number of pages read per day:** To find out how many pages Frank read per day, we divide the total number of pages by the number of days it took him to finish the book: 810 pages / 664 days = 1.22 pages per day (approximately).\n\n\nLet me know if you'd like me to elaborate on any of these steps! \n"
+  },
+  {
+    "question": "haeba pakete ka ' ngoe e bitsa lidolara tse 81 ho tla ja bokae ho reka lipakete tse 33 tsa li - DVD ?",
+    "answer": 2673.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n haeba pakete ka ' ngoe e bitsa lidolara tse 81 ho tla ja bokae ho reka lipakete tse 33 tsa li - DVD ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2673.0",
+    "output": "Let's break this down:\n\n* **We know:** Each DVD pack costs $81.\n* **We want to find:** The total cost of buying 33 DVD packs.\n\nTo find the total cost, we need to multiply the cost of one pack by the number of packs we want to buy.\n\nSo, the total cost would be $81 * 33 = $2673.\n\n\n#### 2673\nThe answer is: 2673"
+  },
+  {
+    "question": "pakete e ' ngoe le e ' ngoe ea li-DVD e bitsa lidolara tse 76 . haeba ho na le theolelo ea lidolara tse 25 paketeng ka ' ngoe u lokela ho lefa bokae ho reka pakete ka ' ngoe ?",
+    "answer": 51.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n pakete e ' ngoe le e ' ngoe ea li-DVD e bitsa lidolara tse 76 . haeba ho na le theolelo ea lidolara tse 25 paketeng ka ' ngoe u lokela ho lefa bokae ho reka pakete ka ' ngoe ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "51.0",
+    "output": "Let's break this down:\n\n* **The price of each DVD pack is $76.** This is our starting point.\n* **There is a $25 discount on each pack.** This means we need to subtract the discount from the original price.\n\nTo find out how much you need to pay for each pack after the discount, we subtract the discount amount from the original price:\n\n$76 - $25 = $51\n\n**Answer:** You should pay $51 to buy each pack. \n"
+  },
+  {
+    "question": "U na le lidolara tse 104 . U ka reka liphutheloana tse kae tsa li - DVD haeba sephutheloana ka seng se bitsa lidolara tse 26 ?",
+    "answer": 4.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n U na le lidolara tse 104 . U ka reka liphutheloana tse kae tsa li - DVD haeba sephutheloana ka seng se bitsa lidolara tse 26 ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "4.0",
+    "output": "Let's think step by step.\n\n1. **We know you have $104.**\n2. **We know each DVD pack costs $26.**\n3. **To find out how many packs you can buy, we need to divide the total amount of money you have by the cost of each pack.**\n\nSo, $104 / $26 = 4\n\nYou can buy **4** packs of DVDs. \nThe answer is: 4"
+  },
+  {
+    "question": "Ho na le libanana tse 18 pokellong ea libanana ea Philip . haeba libanana li hlophisitsoe ka lihlopha tsa boholo ba 2 ho na le lihlopha tse kae ?",
+    "answer": 9.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ho na le libanana tse 18 pokellong ea libanana ea Philip . haeba libanana li hlophisitsoe ka lihlopha tsa boholo ba 2 ho na le lihlopha tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "9.0",
+    "output": "Let's think step by step:\n\n1. **We know there are 18 bananas.**\n\n2. **We need to divide the bananas into groups of size 2.**\n\n3. **To find the number of groups, we divide the total number of bananas by the size of each group.**\n\nSo, 18 bananas / 2 bananas per group = 9 groups.\n\n\n#### 9\nThe answer is: 9"
+  },
+  {
+    "question": "Ho na le libanana tse 203 le lilamunu tse 63 pokellong ea Philip . haeba libanana li hlophisitsoe ka lihlopha tse 7 ' me lilamunu li hlophisitsoe ka lihlopha tse 95 sehlopha ka seng sa libanana se boholo bo bokae ?",
+    "answer": 29.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ho na le libanana tse 203 le lilamunu tse 63 pokellong ea Philip . haeba libanana li hlophisitsoe ka lihlopha tse 7 ' me lilamunu li hlophisitsoe ka lihlopha tse 95 sehlopha ka seng sa libanana se boholo bo bokae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "29.0",
+    "output": "Let's break down the problem step by step:\n\n1. **We know the total number of bananas and oranges:**\n   - Bananas: 203\n   - Oranges: 63\n\n2. **We know the number of groups for each fruit:**\n   - Bananas: 7 groups\n   - Oranges: 95 groups\n\n3. **We need to find the size of each banana group:**\n   - This means we need to divide the total number of bananas by the number of banana groups.\n\n4. **Calculation:**\n   - 203 bananas / 7 groups = 29 bananas per group\n\n5. **Answer:**\n   - Each banana group has 29 bananas.\n\n\nThe answer is: 29"
+  },
+  {
+    "question": "Ho na le libanana tse 142 le lilamunu tse 356 pokellong ea Philip . haeba libanana li hlophisitsoe ka lihlopha tse 47 ' me lilamunu li hlophisitsoe ka lihlopha tse 178 sehlopha ka seng sa lilamunu se boholo bo bokae ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Ho na le libanana tse 142 le lilamunu tse 356 pokellong ea Philip . haeba libanana li hlophisitsoe ka lihlopha tse 47 ' me lilamunu li hlophisitsoe ka lihlopha tse 178 sehlopha ka seng sa lilamunu se boholo bo bokae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem step by step:\n\n1. **We know the number of bananas and oranges:**\n   - Bananas: 142\n   - Oranges: 356\n\n2. **We know the number of groups for each fruit:**\n   - Bananas: 47 groups\n   - Oranges: 178 groups\n\n3. **We need to find the size of each orange group:**\n   - To do this, we need to divide the total number of oranges by the number of orange groups.\n\n4. **Calculation:**\n   - Size of each orange group = Total number of oranges / Number of orange groups\n   - Size of each orange group = 356 / 178\n   - Size of each orange group = 2\n\n5. **Answer:**\n   - Each orange group has a size of 2.\n\n\nThe answer is: 2"
+  },
+  {
+    "question": "haeba u e-na le li-cookie tse 14 ka kakaretso le mekotla e 7 e nang le palo e lekanang ea li-cookie mokotla ka mong o na le li-cookie tse kae ?",
+    "answer": 2.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n haeba u e-na le li-cookie tse 14 ka kakaretso le mekotla e 7 e nang le palo e lekanang ea li-cookie mokotla ka mong o na le li-cookie tse kae ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "2.0",
+    "output": "Let's break down the problem:\n\n* **You have 14 cookies in total.**\n* **You have 7 bags.**\n* **You want to find out how many cookies are in each bag.**\n\nTo find out how many cookies are in each bag, we need to divide the total number of cookies by the number of bags.\n\nSo, 14 cookies / 7 bags = 2 cookies per bag.\n\n**Answer:** Each bag has 2 cookies. \n"
+  },
+  {
+    "question": "Nakong ea phomolo ea lehlabula bana ba 34044 ba tsoang seterekeng sa Lawrence ba ea kampong ' me bana ba bang ba 134867 ba lula hae . Bana ba eketsehileng ba 424944 ba tsoang ka ntle ho setereke ba bile teng kampong .",
+    "answer": 458988.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Nakong ea phomolo ea lehlabula bana ba 34044 ba tsoang seterekeng sa Lawrence ba ea kampong ' me bana ba bang ba 134867 ba lula hae . Bana ba eketsehileng ba 424944 ba tsoang ka ntle ho setereke ba bile teng kampong . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "593855.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Identify the total number of children who went to camp:** \n   - 34044 children from Lawrence County + 134867 children who stayed home = 168911 children\n\n2. **Add the number of children from outside the county:**\n   - 168911 children + 424944 children = 593855 children\n\n3. **The answer:**\n   - A total of 593855 children went to camp. \n\n\nLet me know if you have any other questions. \n"
+  },
+  {
+    "question": "Adama o na le liapole tse 10 . Jackie o na le liapole tse peli .",
+    "answer": 8.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Adama o na le liapole tse 10 . Jackie o na le liapole tse peli . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "20.0",
+    "output": "\nLet's break down the problem:\n\n* **Adama has 10 apples.** This is our starting point.\n* **Jackie has twice as many apples as Adama.** This means we need to multiply Adama's number of apples by 2.\n\nSo, to find out how many apples Jackie has, we multiply 10 by 2: 10 * 2 = 20\n\n**Answer:** Jackie has 20 apples. \n"
+  },
+  {
+    "question": "Bekeng e fetileng Fred o ne a e-na le lidolara tse 19 ' me Jason o ne a e-na le lidolara tse 16 . ba hlatsoitse likoloi mafelo-bekeng ' me hona joale Fred o na le lidolara tse 40 ' me Jason o na le lidolara tse 69 .",
+    "answer": 21.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n Bekeng e fetileng Fred o ne a e-na le lidolara tse 19 ' me Jason o ne a e-na le lidolara tse 16 . ba hlatsoitse likoloi mafelo-bekeng ' me hona joale Fred o na le lidolara tse 40 ' me Jason o na le lidolara tse 69 . \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "53.0",
+    "output": "Let's break down the problem step-by-step:\n\n1. **Identify the knowns:**\n    * Fred had $19 last week.\n    * Jason had $16 last week.\n    * Fred has $40 now.\n    * Jason has $69 now.\n\n2. **Identify the unknown:**\n    * We need to figure out how much money Fred and Jason earned by washing cars.\n\n3. **Set up the equations:**\n    * Fred's earnings: $40 (current amount) - $19 (last week's amount) = $21\n    * Jason's earnings: $69 (current amount) - $16 (last week's amount) = $53\n\n4. **Answer:**\n    * Fred earned $21 by washing cars.\n    * Jason earned $53 by washing cars.\n\n\nLet me know if you have any other questions. \n"
+  },
+  {
+    "question": "ho ne ho e-na le batho ba 12 ka beseng . seteisheneng se latelang batho ba bang ba 4 ba ile ba kena ka beseng . bese ka ' ngoe e ke ke ea nka batho ba fetang 36 . hona joale ho na le batho ba bakae ka beseng ?",
+    "answer": 16.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ho ne ho e-na le batho ba 12 ka beseng . seteisheneng se latelang batho ba bang ba 4 ba ile ba kena ka beseng . bese ka ' ngoe e ke ke ea nka batho ba fetang 36 . hona joale ho na le batho ba bakae ka beseng ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "16.0",
+    "output": "Let's break down the problem:\n\n* **Start:** There were 12 people on the bus.\n* **Next stop:** 4 more people got on the bus.\n* **Capacity:** The bus can hold a maximum of 36 people.\n\nTo find the total number of people on the bus now, we need to add the number of people who got on at the next stop to the initial number of people on the bus.\n\n12 + 4 = 16\n\nSo, there are now **16** people on the bus. \n"
+  },
+  {
+    "question": "ho na le lipitsa tse 544 serapeng ka seng sa lirapa tse 10 . pitsa ka ' ngoe e na le lipalesa tse 32 ho eona . ho na le lipalesa tse kae kaofela ?",
+    "answer": 174080.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ho na le lipitsa tse 544 serapeng ka seng sa lirapa tse 10 . pitsa ka ' ngoe e na le lipalesa tse 32 ho eona . ho na le lipalesa tse kae kaofela ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "173760.0",
+    "output": "Let's break down the problem:\n\n* **Step 1: Find the total number of pots.**\n\nThere are 544 pots in each of the 10 gardens, so the total number of pots is 544 * 10 = 5440 pots.\n\n* **Step 2: Find the total number of flowers.**\n\nEach pot has 32 flowers, so the total number of flowers is 5440 * 32 = 173,760 flowers.\n\n\n#### 173,760\nThe answer is: 173,760"
+  },
+  {
+    "question": "ho na le lipitsa tse 466 . pitsa ka ' ngoe e na le lipalesa tse 53 le lithupa tse 181 ho eona . ho na le lipalesa le lithupa tse kae kaofela ?",
+    "answer": 109044.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ho na le lipitsa tse 466 . pitsa ka ' ngoe e na le lipalesa tse 53 le lithupa tse 181 ho eona . ho na le lipalesa le lithupa tse kae kaofela ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "109104.0",
+    "output": "Let's break down the problem:\n\n* **We know there are 466 pots.**\n* **Each pot has 53 flowers.**\n* **Each pot also has 181 sticks.**\n\nTo find the total number of flowers and sticks, we need to do the following:\n\n1. **Calculate the total number of flowers:** Multiply the number of pots by the number of flowers per pot: 466 pots * 53 flowers/pot = 24,618 flowers\n2. **Calculate the total number of sticks:** Multiply the number of pots by the number of sticks per pot: 466 pots * 181 sticks/pot = 84,486 sticks\n3. **Add the total number of flowers and sticks:** 24,618 flowers + 84,486 sticks = 109,104 flowers and sticks\n\n\n#### 109,104\nThe answer is: 109,104"
+  },
+  {
+    "question": "ho na le lipitsa tse 141 . pitsa ka ' ngoe e na le lipalesa tse 71 le lithupa tse 91 ho eona . ho na le lipalesa tse kae kaofela ?",
+    "answer": 10011.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n ho na le lipitsa tse 141 . pitsa ka ' ngoe e na le lipalesa tse 71 le lithupa tse 91 ho eona . ho na le lipalesa tse kae kaofela ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "10031.0",
+    "output": "Let's break down the problem:\n\n* **We know there are 141 pots.**\n* **Each pot has 71 flowers.**\n\nTo find the total number of flowers, we need to multiply the number of pots by the number of flowers in each pot.\n\nSo, the total number of flowers is 141 * 71 = 10031.\n\n\n#### 10031\nThe answer is: 10031"
+  },
+  {
+    "question": "sekolo sena se na le limaraka tse 304 ' me sehlopha ka seng se na le liithuti tse 75 ke liithuti tse kae tse neng li le teng ka kakaretso ?",
+    "answer": 22800.0,
+    "prompt": "<bos><start_of_turn>userBelow is an instruction that describes a task. Write a response that appropriately completes the request. \n\n sekolo sena se na le limaraka tse 304 ' me sehlopha ka seng se na le liithuti tse 75 ke liithuti tse kae tse neng li le teng ka kakaretso ? \n\n Let's think step by step. <end_of_turn><start_of_turn>model",
+    "prediction": "22800.0",
+    "output": "Let's break down the problem:\n\n* **The school has 304 grades.** This means there are 304 different classes.\n* **Each class has 75 students.**  \n\nTo find the total number of students, we need to multiply the number of grades by the number of students in each grade.\n\nSo, the total number of students is 304 grades * 75 students/grade = 22,800 students.\n\n\n#### 22800\nThe answer is: 22800"
+  }
+]
