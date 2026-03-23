@@ -1,5 +1,7 @@
+import ast
+
+
 def construct_prompt_math(query):
-    # return query
     prompt_no_input = (
         "Below is an instruction that describes a task. "
         "Write a response that appropriately completes the request.\n\n"
@@ -38,63 +40,25 @@ def construct_prompt_xnli(sample):
     source = f'Premise: {sentence1}\nHypothesis: {sentence2}\nLabel:'
     return source
 
-def construct_prompt_xnli_base(sample):
-    sentence1 = sample['sentence1']
-    sentence2 = sample['sentence2']
-    source = f'Determine the relationship between the premise and the hypothesis. Respond with **exactly one word**—entailment, neutral, or contradiction.\n\n Premise: {sentence1}\nHypothesis: {sentence2}\nLabel:'
-    return source
-
-def construct_prompt_xnli_gemma2(sample):
-    """
-    Gemma-2 chat-style prompt for XNLI / AmericasNLI.
-
-    • Uses Gemma’s <bos><start_of_turn>… tokens
-    • Ends with “Answer:” so the evaluator can still append its
-      own `Answer:` if you keep that line, or you can drop it there.
-    • Model must reply with ONE word: entailment / neutral / contradiction
-      (no extra text).
-    """
-    premise    = sample["sentence1"]
-    hypothesis = sample["sentence2"]
-
-    return (
-        "<bos><start_of_turn>user\n"
-        "Determine the relationship between the premise and the hypothesis. "
-        "Respond with **exactly one word**—entailment, neutral, or contradiction.\n\n"
-        f"Premise: {premise}\n"
-        f"Hypothesis: {hypothesis}\n"
-        "Answer:"
-        "<end_of_turn>\n"
-        "<start_of_turn>model"
-    )
-
-
-
-import ast
-
 def construct_prompt_mmlu(sample):
     question = sample['question']
     choices = sample['choices']
 
-    # Ensure choices is a list (parse if it's a string)
     if isinstance(choices, str):
         try:
-            choices = ast.literal_eval(choices)  # Safely parse the string to a list
+            choices = ast.literal_eval(choices)
         except (ValueError, SyntaxError):
             raise ValueError("Invalid format for choices. Ensure it is a list or a string representing a list.")
     
-    # Define the index-to-letter mapping
     index_to_letter = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 
                        'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
     
-    # Format the choices with letters (A, B, C, D, ...)
     formatted_choices = '\n'.join(
         f"{index_to_letter[i]}. {choice}" for i, choice in enumerate(choices)
     )
 
-    subject = sample.get('subject', 'general knowledge')  # Default subject if missing
+    subject = sample.get('subject', 'general knowledge')
 
-    # Construct the prompt
     prompt_no_input = (
         "Below is an instruction that describes a task. "
         "Write a response that appropriately completes the request.\n\n"
@@ -108,30 +72,24 @@ def construct_prompt_mmlu(sample):
     return prompt_no_input
 
 
-
-import ast
-
 def construct_prompt_mmlu_gemma2(sample):
     question = sample['question']
     choices = sample['choices']
 
-    # Ensure choices is a list (parse if it's a string)
     if isinstance(choices, str):
         try:
-            choices = ast.literal_eval(choices)  # Safely parse the string to a list
+            choices = ast.literal_eval(choices)
         except (ValueError, SyntaxError):
             raise ValueError("Invalid format for choices. Ensure it is a list or a string representing a list.")
     
-    # Define the index-to-letter mapping
     index_to_letter = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 
                        'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
     
-    # Format the choices with letters (A, B, C, D, ...)
     formatted_choices = '\n'.join(
         f"{index_to_letter[i]}. {choice}" for i, choice in enumerate(choices)
     )
 
-    subject = sample.get('subject', 'general knowledge')  # Default subject if missing
+    subject = sample.get('subject', 'general knowledge')
 
     prompt_no_input = (
         "<bos><start_of_turn>user "
@@ -150,7 +108,7 @@ def construct_prompt_global_mmlu(sample):
     """
     Global-MMLU has the same question/option structure as canonical MMLU, but
     uses keys:
-        question · option_a … option_d  · answer (letter) · subject
+        question / option_a ... option_d / answer (letter) / subject
     We just map them into the generic construct_prompt_mmlu().
     """
     sample_std = {
@@ -166,15 +124,14 @@ def construct_prompt_global_mmlu(sample):
 
 def construct_prompt_mmlu_prox(sample):
     """
-    li-lab/MMLU-ProX exports      answer_index (int)  AND  answer (letter/str).
+    li-lab/MMLU-ProX exports answer_index (int) AND answer (letter/str).
     We keep only the letter to remain consistent with the existing evaluator.
     """
-    # Some splits keep only 'answer_index'. Create the missing 'answer'.
     if "answer" not in sample or sample["answer"] == "":
         idx = sample["answer_index"]
-        sample["answer"] = chr(65 + idx)       # 0 → 'A', 1 → 'B', …
+        sample["answer"] = chr(65 + idx)
 
-    choices = [sample[f"option_{i}"] for i in range(10)       # file always has 10 cols
+    choices = [sample[f"option_{i}"] for i in range(10)
                if f"option_{i}" in sample and sample[f"option_{i}"] != ""]
     sample_std = {
         "question": sample["question"],
@@ -192,25 +149,9 @@ def construct_prompt_x_csqa(sample):
     return source
 
 def construct_prompt_x_csqa_gemma2(sample):
-    """
-    Build a Gemma-2 prompt for an X-CSQA example.
-
-    Expected sample format:
-        {
-            "question": {
-                "stem": "…",
-                "choices": [
-                    {"text": "…"},
-                    {"text": "…"},
-                    …
-                ]
-            }
-        }
-    """
-    # Extract the question stem
+    """Build a Gemma-2 prompt for an X-CSQA example."""
     question = sample["question"]["stem"]
 
-    # Build the multiple-choice list (A, B, C…)
     choices = sample["question"]["choices"]
     choice_lines = [
         f"{chr(ord('A') + i)}. {choice['text']}"
@@ -218,7 +159,6 @@ def construct_prompt_x_csqa_gemma2(sample):
     ]
     formatted_choices = "\n".join(choice_lines)
 
-    # Compose the Gemma-2 prompt
     prompt_no_input = (
         "<bos><start_of_turn>user "
         "Below is an instruction that describes a task. "
@@ -280,17 +220,6 @@ def construct_prompt_code_reasoning_gemma2(query):
         "- Start directly with code so it can be executed as-is."
         "<end_of_turn>"
         "<start_of_turn>model"
-    )
-    return prompt_no_input
-
-def construct_prompt_code_reasoning_phi4(query):
-    """Phi-4 style prompt for code reasoning."""
-    prompt_no_input = (
-        "<|im_start|>system<|im_sep|>You are a helpful programming assistant. "
-        "Return only executable Python code, with no markdown or explanations.<|im_end|>"
-        f"<|im_start|>user<|im_sep|>{query}\n\n"
-        "Output ONLY Python code. Do NOT include code fences or commentary.<|im_end|>"
-        "<|im_start|>assistant<|im_sep|>"
     )
     return prompt_no_input
 

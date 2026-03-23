@@ -61,7 +61,6 @@ class Gemma2MathDataset(Dataset):
             sample['source'] = sample['prompt'] = construct_prompt_x_csqa_gemma2(sample)
         elif 'nli' in self.task:
             sample['source'] = sample['prompt'] = construct_prompt_xnli(sample)
-            # sample['source'] = sample['prompt'] = construct_prompt_xnli_gemma2(sample)
         elif 'global_mmlu' in self.task:
             sample['source'] = sample['prompt'] = construct_prompt_global_mmlu(sample)
         elif 'prox_mmlu' in self.task:
@@ -280,28 +279,6 @@ def read_lego(train_num, languages):
     random.shuffle(dataset_train)
     return dataset_train
 
-def read_lego_xcsqa(train_num, languages):
-    # languages = ['Swahili', 'Urdu', 'Hindi', 'Thai', 'Arabic', 'Turkish', 'Greek', 'Vietnamese',
-    #              'Chinese', 'Russian', 'Bulgarian', 'German', 'French', 'Spanish', 'Japanese',
-    #              'Polish', 'Flemish', 'Italian', 'Portuguese', 'Bengali']
-    dataset_train = []
-    for train_name in languages:
-        train_name_map = langs_map[train_name]
-        path_base = f'./datas/bilingual_pairs_10k_xcsqa/en-{train_name_map}'
-        path_src = f'{path_base}/train_10k.{train_name_map}'
-        path_trg = f'{path_base}/train_10k.en'
-        sources = read_dataset(path_src)[:train_num]
-        targets = read_dataset(path_trg)[:train_num]
-        train_set = [(source, target) for source, target in zip(sources, targets)]
-        for source, target in train_set:
-            dataset_train.append({
-                'source': source,
-                'target': target,
-                'source_language': train_name,
-                'target_language': 'English'
-            })
-    random.shuffle(dataset_train)
-    return dataset_train
 
 def read_americas_lego(train_num, languages):
     dataset_train = []
@@ -324,16 +301,11 @@ def read_americas_lego(train_num, languages):
     return dataset_train
 
 
-
-
-
 # ---------------------------------------------------------------------------
 #  Question-Translation loader  (per-language sampling版)
 # ---------------------------------------------------------------------------
 _MGSM_QT_PATH      = "/home/mila/u/uemurak/projects/MindMerger/datas/metamathqa_full_mgsm.jsonl"
 _AFRI_MGSM_QT_PATH = "/home/mila/u/uemurak/projects/MindMerger/datas/metamathqa_full_afrimgsm.jsonl"
-_AFRI_MGSM_QT_PATH_QE = "/home/mila/u/uemurak/projects/MindMerger/datas/metamathqa_full_afrimgsm.filtered.jsonl"
-_MGSM_QT_PATH_QE = "/home/mila/u/uemurak/projects/MindMerger/datas/metamathqa_full_mgsm.filtered.jsonl"
 
 def _read_qt_generic(jsonl_path: str, train_num: int | None):
     """
@@ -374,139 +346,10 @@ def _read_qt_generic(jsonl_path: str, train_num: int | None):
     random.shuffle(data)
     return data
 
-def read_qt_mgsm(train_num: int | None = None):
-    """Question-Translation dataset loader for MGSM."""
-    return _read_qt_generic(_MGSM_QT_PATH, train_num)
 
 def read_qt_afrimgsm(train_num: int | None = None):
     """Question-Translation dataset loader for AfriMGSM."""
     return _read_qt_generic(_AFRI_MGSM_QT_PATH, train_num)
-
-def read_qt_afrimgsm_qe(train_num: int | None = None):
-    """Question-Translation dataset loader for AfriMGSM (filtered)."""
-    return _read_qt_generic(_AFRI_MGSM_QT_PATH_QE, train_num)
-
-
-def read_qt_mgsm_qe(train_num: int | None = None):
-    """Question-Translation dataset loader for AfriMGSM (filtered)."""
-    return _read_qt_generic(_MGSM_QT_PATH_QE, train_num)
-
-# ---------------------------------------------------------------------------
-
-
-
-
-# # ---------------------------------------------------------------------------
-# #  Question-Translation loader for XNLI  (sentence-pair packed version)
-# # ---------------------------------------------------------------------------
-# _QT_XNLI_PATH = "/home/mila/u/uemurak/projects/MindMerger/datas/xnli_multilingual_train.jsonl"   # update if needed
-
-# def read_qt_xnli(train_num: int | None = None,
-#                  sep: str = " ||| ") -> list[dict]:
-#     """
-#     Build a question-translation set where *each data point contains the pair*:
-
-#         source = sentence1_src  + sep + sentence2_src
-#         target = sentence1      + sep + sentence2
-
-#     Args
-#     ----
-#     train_num : keep at most this many *rows* per target language
-#                 (None = no cap).  One row → one packed training item.
-#     sep       : string that separates the two sentences.
-
-#     Returns
-#     -------
-#     data : list of dicts with keys
-#            • source
-#            • target
-#            • source_language
-#            • target_language
-#     """
-#     import json, random, collections
-
-#     # 1) bucket rows by target language
-#     buckets = collections.defaultdict(list)
-#     with open(_QT_XNLI_PATH, "r", encoding="utf-8") as f:
-#         for line in f:
-#             itm = json.loads(line)
-#             lang = itm.get("lang") or itm.get("language")            # be forgiving
-#             buckets[lang].append(itm)
-
-#     # 2) take ≤ N rows per language and convert
-#     data = []
-#     for lang, rows in buckets.items():
-#         rows = rows if train_num is None else rows[:train_num]
-
-#         for row in rows:
-#             packed_src = f"{row['sentence1_src']}{sep}{row['sentence2_src']}"
-#             packed_tgt = f"{row['sentence1']}{sep}{row['sentence2']}"
-
-#             data.append({
-#                 "source"          : packed_src,
-#                 "target"          : packed_tgt,
-#                 "source_language" : "English",      # adjust if _src side isn’t always English
-#                 "target_language" : lang,
-#             })
-
-#     random.shuffle(data)
-#     return data
-
-# ---------------------------------------------------------------------------
-#  Question-Translation loader for XNLI  (sentence-pair packed version)
-# ---------------------------------------------------------------------------
-_QT_XNLI_PATH = "/home/mila/u/uemurak/projects/MindMerger/datas/xnli_multilingual_train.jsonl"   # update if needed
-
-def read_qt_xnli(train_num: int | None = None,
-                 sep: str = " ||| ") -> list[dict]:
-    """
-    Build a question-translation set where *each data point contains the pair*:
-
-        source = sentence1_src  + sep + sentence2_src
-        target = sentence1      + sep + sentence2
-
-    Args
-    ----
-    train_num : keep at most this many *rows* per target language
-                (None = no cap).  One row → one packed training item.
-    sep       : string that separates the two sentences.
-
-    Returns
-    -------
-    data : list of dicts with keys
-           • source
-           • target
-           • source_language
-           • target_language
-    """
-    import json, random, collections
-
-    # 1) bucket rows by target language
-    buckets = collections.defaultdict(list)
-    with open(_QT_XNLI_PATH, "r", encoding="utf-8") as f:
-        for line in f:
-            itm = json.loads(line)
-            lang = itm.get("lang") or itm.get("language")            # be forgiving
-            buckets[lang].append(itm)
-
-    # 2) take ≤ N rows per language and convert
-    data = []
-    for lang, rows in buckets.items():
-        rows = rows if train_num is None else rows[:train_num]
-
-        for row in rows:
-            packed_src = f"{row['sentence1_src']}{sep}{row['sentence2_src']}"
-            packed_tgt = f"{row['sentence1']}{sep}{row['sentence2']}"
-
-            data.append({
-                "source"          : packed_tgt,
-                "target"          : packed_src,
-                "source_language" : lang,      
-                "target_language" : "English",
-            })
-
-    random.shuffle(data)
-    return data
 
 
 # ---------------------------------------------------------------------------
@@ -623,8 +466,6 @@ def read_qt_americasnli(train_num: int | None = None,
     return data
 
 
-
-
 # ---------------------------------------------------------------------------
 #  Question-Translation loader for x-CSQA (packed stem + 5 choices)
 # ---------------------------------------------------------------------------
@@ -693,10 +534,6 @@ def read_qt_x_csqa(train_num: int | None = None) -> list[dict]:
     return data
 
 
-
-
-
-
 def read_x_csqa_train():
     dataset_names = ['Urdu', 'Swahili', 'Hindi', 'Arabic', 'Vietnamese', 'Japanese', 'Polish',
                      'Chinese', 'Flemish', 'Russian', 'Italian', 'German', 'Portuguese', 'French',
@@ -713,18 +550,6 @@ def read_x_csqa_train():
     random.shuffle(dataset_train)
     return dataset_train
 
-def read_xnli_train():
-    dataset = read_dataset(f'./datas/query_translation/xnli_dev.json')
-    # dataset = read_dataset("/home/mila/u/uemurak/projects/MindMerger/datas/afrixnli_full.jsonl")
-    train_set = []
-    for sample in dataset:
-        sample['target'] = sample['label']
-        sample['source_language'] = sample['language']
-        sample['target_language'] = 'English'
-        train_set.append(sample)
-    random.shuffle(train_set)
-    return train_set
-
 def read_afrixnli_train():
     # dataset = read_dataset(f'./datas/query_translation/xnli_dev.json')
     dataset = read_dataset("/home/mila/u/uemurak/projects/MindMerger/datas/afrixnli_full.jsonl")
@@ -737,24 +562,6 @@ def read_afrixnli_train():
     random.shuffle(train_set)
     return train_set
 
-# def read_americas_xnli_train():
-#     # dataset = read_dataset(f'./datas/americas_query_translation/AmericasNLI.json')
-#     dataset = read_dataset("/home/mila/u/uemurak/projects/MindMerger/datas/americasnli_full_10000.jsonl")
-#     train_set = []
-#     for sample in dataset:
-#         # sample['sentence1'] = sample["premise"]
-#         # sample['sentence2'] = sample["hypothesis"]
-#         # sample['target'] = sample['response']
-#         sample['sentence1'] = sample["sentence1"]
-#         sample['sentence2'] = sample["sentence2"]
-#         sample['target'] = sample['label']
-#         sample['source_language'] = sample['language']
-#         sample['target_language'] = 'English'
-#         train_set.append(sample)
-#     random.shuffle(train_set)
-#     return train_set
-
-import random
 
 def read_americas_xnli_train(num_samples: int = None):
     """
@@ -783,17 +590,6 @@ def read_americas_xnli_train(num_samples: int = None):
     
     return train_set
 
-
-def read_xnli_train_original():
-    dataset = read_dataset(f'./datas/query_translation/xnli_dev.json')
-    train_set = []
-    for sample in dataset:
-        sample['target'] = sample['label']
-        sample['source_language'] = sample['language']
-        sample['target_language'] = 'English'
-        train_set.append(sample)
-    random.shuffle(train_set)
-    return train_set
 
 def read_americas_xnli():
     dataset = read_dataset(f'./datas/evaluation/americasnli/test.json')
@@ -1299,76 +1095,14 @@ def read_afrimmlu_train():
     return train_set
 
 
-# def read_afrixnli_train():
-#     dataset = read_dataset(f'./datas/african_query_translation/xnli_dev.json')
-#     train_set = []
-#     for sample in dataset:
-#         sample['target'] = sample['label']
-#         sample['source_language'] = sample['language']
-#         sample['target_language'] = 'English'
-#         train_set.append(sample)
-#     random.shuffle(train_set)
-#     return train_set
-
-
-def read_direct_train(dataset_path, train_num):
-    train_set = load_dataset(dataset_path, split='train')
-    dataset_train = []
-    
-    # Collect samples up to the number specified by train_num
-    for i, sample in enumerate(train_set):
-        if i >= train_num:
-            break
-        formatted_sample = {
-            'source': sample['query'],
-            'target': sample['response'],
-        }
-        dataset_train.append(formatted_sample)
-    
-    random.shuffle(dataset_train)
-    return dataset_train
-
-def read_metamath_train(dataset_path, train_num, sample_type):
-    train_set = load_dataset(dataset_path, split='train')
-    dataset_train = []
-    
-    # Collect samples up to the number specified by train_num and filter by type
-    for i, sample in enumerate(train_set):
-        if i >= train_num:
-            break
-        
-        # Check if the sample's type matches the specified sample_type
-        if sample['type'] == sample_type:
-            formatted_sample = {
-                'source': sample['query'],
-                'target': sample['response'],
-            }
-            dataset_train.append(formatted_sample)
-    
-    # Shuffle the filtered dataset
-    random.shuffle(dataset_train)
-    return dataset_train
-
-
-
-
-GLOBAL_MMLU_LANGS  = {"am", "en", "fr", "ig", "ha", "sn", "sw", "yo"}
 MMLU_PROX_LANGS    = {"en", "fr", "sw", "wo", "yo", "zu"}
 
 MMLU_PROX_CATEGORIES = {"math"}
-from datasets import get_dataset_config_names   # add this import
 
 def _pretty_lang_name(config_code: str, mapping: dict) -> str:
     """Convert dataset-specific language code to a human-readable name."""
     return next(k for k, v in mapping.items() if v == config_code)
 
-
-
-
-
-
-from collections import defaultdict
-from datasets import load_dataset, get_dataset_config_names
 
 # Languages you actually want to keep
 GLOBAL_MMLU_LANGS = {
@@ -1501,16 +1235,6 @@ def read_mmlu_prox(
             counts[lang_name] += 1
 
     return lang_sets
-
-
-
-
-
-
-
-
-
-
 
 
 # --------------------------------------------------------------------------- #
@@ -1658,158 +1382,6 @@ def read_mmlu_prox_m(
     return lang_sets
 
 
-
-
-
-
-
-
-def read_mmlu_train():
-    dataset = read_dataset('./datas/african_query_translation/afrimmlu.json')
-    train_set = []
-    
-    # Define index-to-letter mapping
-    index_to_letter = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L',
-                       'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
-
-    for sample in dataset:
-        # Convert numeric answer to alphabet
-        correct_choice_alphabet = index_to_letter[sample['answer']]
-
-        sample['target'] = correct_choice_alphabet
-        sample['source_language'] = sample['language']
-        sample['target_language'] = 'English'
-        
-        train_set.append(sample)
-
-    random.shuffle(train_set)
-    return train_set
-
-def read_mmlu():
-    dataset = read_dataset(f'./datas/evaluation/afrimmlu/test.json')
-    test_sets = {}
-    for sample in dataset:
-        sample['target'] = sample['answer']
-        language = sample['language']
-        sample['source_language'] = sample['language']
-        sample['target_language'] = 'English'
-        if language not in test_sets:
-            test_sets[language] = [sample]
-        else:
-            test_sets[language].append(sample)
-    return test_sets
-
-
-
-
-
-# def read_math_train(train_num):
-#     train_set = read_dataset('./datas/query_translation/math.json')
-#     train_sets = {}
-#     for sample in train_set:
-#         lang = sample['lang']
-#         sample = {
-#             'source': sample['query'],
-#             'target': sample['response'],
-#             'source_language': lang,
-#             'target_language': 'English'
-#         }
-#         if lang not in train_sets:
-#             train_sets[lang] = [sample]
-#         else:
-#             if len(train_sets[lang]) < train_num:
-#                 train_sets[lang].append(sample)
-#     dataset_train = []
-#     for lang in train_sets:
-#         dataset = train_sets[lang]
-#         for sample in dataset:
-#             dataset_train.append(sample)
-#     random.shuffle(dataset_train)
-#     return dataset_train
-
-
-
-# def read_afri_math_train(train_num):
-#     train_set = read_dataset('./datas/african_query_translation/math.json')
-#     train_sets = {}
-#     for sample in train_set:
-#         lang = sample['lang']
-#         sample = {
-#             'source': sample['query'],
-#             'target': sample['response'],
-#             'source_language': lang,
-#             'target_language': 'English'
-#         }
-#         if lang not in train_sets:
-#             train_sets[lang] = [sample]
-#         else:
-#             if len(train_sets[lang]) < train_num:
-#                 train_sets[lang].append(sample)
-#     dataset_train = []
-#     for lang in train_sets:
-#         dataset = train_sets[lang]
-#         for sample in dataset:
-#             dataset_train.append(sample)
-#     random.shuffle(dataset_train)
-#     return dataset_train
-
-
-
-def read_math_train(train_num: int):
-    path = "./datas/metamathqa_full_mgsm.jsonl"
-    train_set = read_dataset(path)              # すべて読み込み
-
-    # ---------- 言語ごとにまとめる ----------
-    buckets = defaultdict(list)
-    for itm in train_set:
-        buckets[itm["lang"]].append(itm)
-
-    # ---------- 各言語からランダム抽出 ----------
-    dataset_train = []
-    for lang, items in buckets.items():
-        picked = random.sample(items, k=min(train_num, len(items)))
-        for s in picked:
-            dataset_train.append({
-                "source": s["query"],
-                "target": s["response"],
-                "source_language": lang,
-                "target_language": "English"
-            })
-
-    random.shuffle(dataset_train)               # 全体をもう一度シャッフル
-    return dataset_train
-
-
-
-def read_math_train_qe(train_num: int):
-    path = "./datas/metamathqa_full_mgsm.filtered.jsonl"
-    train_set = read_dataset(path)              # すべて読み込み
-
-    # ---------- 言語ごとにまとめる ----------
-    buckets = defaultdict(list)
-    for itm in train_set:
-        buckets[itm["lang"]].append(itm)
-
-    # ---------- 各言語からランダム抽出 ----------
-    dataset_train = []
-    for lang, items in buckets.items():
-        picked = random.sample(items, k=min(train_num, len(items)))
-        for s in picked:
-            dataset_train.append({
-                "source": s["query"],
-                "target": s["response"],
-                "source_language": lang,
-                "target_language": "English"
-            })
-
-    random.shuffle(dataset_train)               # 全体をもう一度シャッフル
-    return dataset_train
-
-def read_afri_math_train_qe(train_num: int):
-    path = "./datas/metamathqa_full_afrimgsm.filtered.jsonl"
-    train_set = read_dataset(path)
-    return train_set
-
 def read_afri_math_train(train_num: int):
     path = "./datas/metamathqa_full_afrimgsm.jsonl"
     train_set = read_dataset(path)
@@ -1832,196 +1404,6 @@ def read_afri_math_train(train_num: int):
     random.shuffle(dataset_train)
     return dataset_train
 
-def read_afri_math_train_qe(train_num: int):
-    path = "./datas/metamathqa_full_afrimgsm.filtered.jsonl"
-    train_set = read_dataset(path)
-
-    buckets = defaultdict(list)
-    for itm in train_set:
-        buckets[itm["lang"]].append(itm)
-
-    dataset_train = []
-    for lang, items in buckets.items():
-        picked = random.sample(items, k=min(train_num, len(items)))
-        for s in picked:
-            dataset_train.append({
-                "source": s["query"],
-                "target": s["response"],
-                "source_language": lang,
-                "target_language": "English"
-            })
-
-    random.shuffle(dataset_train)
-    return dataset_train
-
-
-def read_afri_math_train_lmh2(train_num):
-    """
-    Reads a dataset (presumably from 'metamathqa_lrl_mrl.json') where each record looks like:
-        {
-            "english_query": ...,
-            "lrl_query": ...,
-            "mrl_query": ...,
-            "lrl_language": ...,
-            "mrl_language": ...,
-            "response": ...,
-            "type": ...
-        }
-    For each record, we produce:
-       1) LRL -> English
-       2) LRL -> MRL
-
-    We then cap the number of samples per LRL to train_num * 2 (because each example yields 2 entries).
-    Finally, we shuffle and return a combined list of these samples.
-    """
-    
-    # 1) Load the data (adjust the path to your actual JSON file)
-    with open('./datas/african_query_translation/metamathqa_lrl_mrl.json', 'r', encoding='utf-8') as f:
-        train_set = json.load(f)
-    
-    # 2) Collect records by language (LRL) in a dict
-    train_sets = {}
-    
-    for sample in train_set:
-        lrl_lang = sample['lrl_language']  # e.g. "Amharic"
-        
-        # 2a) Construct LRL -> English
-        sample_lrl_en = {
-            'source': sample['lrl_query'],
-            'target': sample['response'],
-            'source_language': lrl_lang,
-            'target_language': 'English'
-        }
-        
-        # 2b) Construct LRL -> MRL
-        sample_lrl_mrl = {
-            'source': sample['lrl_query'],
-            'target': sample['mrl_query'],
-            'source_language': lrl_lang,
-            'target_language': sample['mrl_language']
-        }
-        
-        # 2c) Keep them in a list for each LRL
-        if lrl_lang not in train_sets:
-            train_sets[lrl_lang] = []
-        
-        # If you'd like to limit the number of items per LRL
-        # so that we don't exceed (train_num * 2) total (L->E + L->M),
-        # we check length before adding:
-        
-        if len(train_sets[lrl_lang]) < train_num * 2:
-            train_sets[lrl_lang].append(sample_lrl_en)
-            train_sets[lrl_lang].append(sample_lrl_mrl)
-    
-    # 3) Flatten and shuffle the final dataset
-    dataset_train = []
-    for lang, samples in train_sets.items():
-        dataset_train.extend(samples)
-    
-    random.shuffle(dataset_train)
-    return dataset_train
-
-
-def read_afri_math_train_lmh(train_num):
-    """
-    Reads a JSON dataset (produced by your translation code) and builds
-    a translation training set. Each item in the returned list has:
-      {
-        'source': <text in low-resource language or intermediate language>,
-        'target': <text in English or middle language>,
-        'source_language': <name of source lang>,
-        'target_language': <name of target lang>
-      } 
-    :param dataset_path: Path to the combined_data_list JSON, e.g. "metamathqa_additional.json"
-    :param train_num: Max number of items per language(-pair).
-    :return: A shuffled list of training samples.
-    """
-    full_data = read_dataset('./datas/african_query_translation/metamathqa_additional.json')
-
-    # 2) Organize data by unique "lang" field
-    train_sets = {}
-
-    for sample in full_data:
-        lang_field = sample["lang"]  # Could be e.g. "Amharic" or "Amharic->Oromo"
-
-        # ----------------------------
-        # Case A: Single language => L→English
-        # ----------------------------
-        if "->" not in lang_field:
-            # For single-lang data, your code stored "query" in L
-            # and "response" is (usually) in English.
-            source_lang = lang_field
-            target_lang = "English"
-
-            new_sample = {
-                "source": sample["query"],       # L text
-                "target": sample["response"],    # English answer (you could also do sample["query_en"] if you want the English question)
-                "source_language": source_lang,
-                "target_language": target_lang
-            }
-
-        # ----------------------------
-        # Case B: Dual language => L→M
-        # ----------------------------
-        else:
-            # The pattern is "Amharic->Oromo" etc.
-            source_lang, target_lang = lang_field.split("->")
-            source_lang = source_lang.strip()
-            target_lang = target_lang.strip()
-
-            # In your L->M logic, the final "query" is M,
-            # and "intermediate_L_text" is the original L text.
-            # So for a true L→M training pair:
-            #   source = sample["intermediate_L_text"]
-            #   target = sample["query"]
-            # Make sure "intermediate_L_text" is present (it should be for L->M).
-            if "intermediate_L_text" not in sample:
-                # If it's missing, skip or handle differently
-                continue
-
-            new_sample = {
-                "source": sample["intermediate_L_text"],
-                "target": sample["query"],                
-                "source_language": source_lang,
-                "target_language": target_lang
-            }
-        
-        # 3) Collect them, respecting the max items (train_num) per language(-pair)
-        if lang_field not in train_sets:
-            train_sets[lang_field] = [new_sample]
-        else:
-            if len(train_sets[lang_field]) < train_num:
-                train_sets[lang_field].append(new_sample)
-
-    # 4) Flatten and shuffle
-    dataset_train = []
-    for lang_key, samples in train_sets.items():
-        dataset_train.extend(samples)
-
-    random.shuffle(dataset_train)
-    return dataset_train
-
-
-
-def read_metamath(train_num):
-    train_set = read_dataset('./datas/query_translation/math.json')
-    train_sets = {}
-    for sample in train_set:
-        sample = {
-            'source': sample['query'],
-        }
-        if lang not in train_sets:
-            train_sets[lang] = [sample]
-        else:
-            if len(train_sets[lang]) < train_num:
-                train_sets[lang].append(sample)
-    dataset_train = []
-    for lang in train_sets:
-        dataset = train_sets[lang]
-        for sample in dataset:
-            dataset_train.append(sample)
-    random.shuffle(dataset_train)
-    return dataset_train
 
 def read_msvamp():
     datasets_test = {}
@@ -2187,7 +1569,6 @@ def read_x_csqa():
     return dataset_tests
 
 
-
 def read_xnli():
     dataset = read_dataset(f'./datas/evaluation/xnli/test.json')
     test_sets = {}
@@ -2203,8 +1584,6 @@ def read_xnli():
     return test_sets
 
 
-
-
 def read_afrixnli():
     dataset = read_dataset(f'./datas/evaluation/afrixnli/test.json')
     test_sets = {}
@@ -2218,219 +1597,6 @@ def read_afrixnli():
         else:
             test_sets[language].append(sample)
     return test_sets
-
-
-# ---------------------------------------------------------------------------
-#  Stage 3 Dataset Loader for HERMES (Mixed-Mode Training)
-# ---------------------------------------------------------------------------
-_AFRIMGSM_TRANSLATED_FULL_PATH = "/home/mila/u/uemurak/projects/MindMerger/datas/afrimgsm_translated_full_10000.jsonl"
-_MGSM_TRANSLATED_FULL_PATH = "/home/mila/u/uemurak/projects/MindMerger/datas/mgsm_translated_full_10000.jsonl"
-
-
-def read_hermes_stage3_mixed(
-    train_num_per_mode: int = 3000,
-    jsonl_path: str = _AFRIMGSM_TRANSLATED_FULL_PATH,
-) -> list[dict]:
-    """
-    Load mixed-mode training data for HERMES Stage 3.
-    
-    Creates two types of training samples:
-        Mode 1 (output_mode='english'): 
-            Input: target language question (query)
-            Output: English response (response_en)
-            Uses LLM decoder
-            
-        Mode 2 (output_mode='target_language'):
-            Input: target language question (query)
-            Output: target language response (response)
-            Uses NLLB decoder
-    
-    Args:
-        train_num_per_mode: Number of samples per mode per language
-        jsonl_path: Path to the translated JSONL file
-    
-    Returns:
-        List of training samples with 'output_mode' field indicating which
-        forward pass to use ('english' or 'target_language')
-    
-    Dataset format expected:
-        {
-            "query": "translated question (target lang)",
-            "query_en": "original English question",
-            "response": "translated response (target lang)",
-            "response_en": "original English response",
-            "lang": "language name",
-            "type": "question type"
-        }
-    """
-    import json, random, collections
-    
-    # Group by language
-    buckets = collections.defaultdict(list)
-    with open(jsonl_path, "r", encoding="utf-8") as f:
-        for line in f:
-            try:
-                item = json.loads(line)
-                buckets[item["lang"]].append(item)
-            except json.JSONDecodeError:
-                continue
-    
-    data = []
-    
-    for lang, items in buckets.items():
-        # Shuffle items for this language
-        random.shuffle(items)
-        
-        # Split items for two modes
-        mode1_items = items[:train_num_per_mode]
-        mode2_items = items[train_num_per_mode:train_num_per_mode * 2]
-        
-        # Mode 1: Target language input → English output (LLM)
-        for item in mode1_items:
-            query = item.get("query")
-            response_en = item.get("response_en")
-            if not query or not response_en:
-                continue
-            
-            data.append({
-                "source": query,                    # Target language question
-                "target": response_en,              # English response
-                "target_en": "",                    # Not used for english mode, but needed for batch collation
-                "source_language": lang,
-                "target_language": "English",
-                "output_mode": "english",           # Use forward_stage1 (LLM output)
-                "lang": lang,
-                "type": item.get("type", "metamath"),
-            })
-        
-        # Mode 2: Target language input → Target language output (NLLB Decoder)
-        # LaMaTE-style: Also include English response for LLM teacher forcing
-        for item in mode2_items:
-            query = item.get("query")
-            response = item.get("response")
-            response_en = item.get("response_en")  # English response for LLM
-            if not query or not response:
-                continue
-            
-            data.append({
-                "source": query,                    # Target language question
-                "target": response,                 # Target language response (for NLLB decoder)
-                "target_en": response_en,           # English response (for LLM teacher forcing)
-                "source_language": lang,
-                "target_language": lang,            # Same as source (target lang output)
-                "output_mode": "target_language",   # Use forward_stage2 (NLLB decoder)
-                "lang": lang,
-                "type": item.get("type", "metamath"),
-            })
-    
-    random.shuffle(data)
-    return data
-
-
-def read_hermes_stage3_english_only(
-    train_num: int = 3000,
-    jsonl_path: str = _AFRIMGSM_TRANSLATED_FULL_PATH,
-) -> list[dict]:
-    """
-    Load English-output-only training data for HERMES Stage 3.
-    Input: target language, Output: English (via LLM)
-    """
-    import json, random, collections
-    
-    buckets = collections.defaultdict(list)
-    with open(jsonl_path, "r", encoding="utf-8") as f:
-        for line in f:
-            try:
-                item = json.loads(line)
-                buckets[item["lang"]].append(item)
-            except json.JSONDecodeError:
-                continue
-    
-    data = []
-    for lang, items in buckets.items():
-        slice_items = items[:train_num]
-        for item in slice_items:
-            query = item.get("query")
-            response_en = item.get("response_en")
-            if not query or not response_en:
-                continue
-            
-            data.append({
-                "source": query,
-                "target": response_en,
-                "source_language": lang,
-                "target_language": "English",
-                "output_mode": "english",
-                "lang": lang,
-                "type": item.get("type", "metamath"),
-            })
-    
-    random.shuffle(data)
-    return data
-
-
-def read_hermes_stage3_target_lang_only(
-    train_num: int = 3000,
-    jsonl_path: str = _AFRIMGSM_TRANSLATED_FULL_PATH,
-) -> list[dict]:
-    """
-    Load target-language-output-only training data for HERMES Stage 3.
-    Input: target language, Output: target language (via NLLB decoder)
-    
-    LaMaTE-style: Includes English response for LLM teacher forcing.
-    The LLM learns to generate English reasoning, NLLB decoder translates to target language.
-    """
-    import json, random, collections
-    
-    buckets = collections.defaultdict(list)
-    with open(jsonl_path, "r", encoding="utf-8") as f:
-        for line in f:
-            try:
-                item = json.loads(line)
-                buckets[item["lang"]].append(item)
-            except json.JSONDecodeError:
-                continue
-    
-    data = []
-    for lang, items in buckets.items():
-        slice_items = items[:train_num]
-        for item in slice_items:
-            query = item.get("query")
-            response = item.get("response")
-            response_en = item.get("response_en")  # English for LLM teacher forcing
-            if not query or not response:
-                continue
-            
-            data.append({
-                "source": query,                    # Target language question
-                "target": response,                 # Target language response (for NLLB decoder)
-                "target_en": response_en or "",     # English response (for LLM teacher forcing)
-                "source_language": lang,
-                "target_language": lang,
-                "output_mode": "target_language",
-                "lang": lang,
-                "type": item.get("type", "metamath"),
-            })
-    
-    random.shuffle(data)
-    return data
-
-
-
-def read_xnli_original():
-    dataset = read_dataset(f'./datas/evaluation/xnli/test.json')
-    test_sets = {}
-    for sample in dataset:
-        sample['target'] = sample['label']
-        language = sample['language']
-        sample['source_language'] = sample['language']
-        sample['target_language'] = 'English'
-        if language not in test_sets:
-            test_sets[language] = [sample]
-        else:
-            test_sets[language].append(sample)
-    return test_sets
-
 
 
 def read_afrimmlu():

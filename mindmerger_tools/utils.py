@@ -14,14 +14,6 @@ def extract_last_num(text: str) -> float:
     else:
         return 0.0
 
-# def save_model(output_model_file, model, model_name='pytorch_model.bin'):
-#     os.makedirs(output_model_file, exist_ok=True)
-#     output_model_file += model_name
-#     torch.save({
-#         'model_state_dict': model.state_dict(),
-#     }, output_model_file, _use_new_zipfile_serialization=False)
-
-
 def save_aligner_model(
     output_dir: str,
     mapping_layer,
